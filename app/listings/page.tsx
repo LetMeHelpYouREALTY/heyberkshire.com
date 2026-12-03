@@ -24,7 +24,7 @@ export const metadata: Metadata = pageMetadata({
   title:
     "Las Vegas Homes for Sale | MLS Property Search | Dr. Jan Duffy, REALTOR®",
   description:
-    "Browse all Las Vegas and Henderson homes for sale with live MLS listings. Search by neighborhood, price, and features.  Dr. Jan Duffy. Call (702) 500-1955.",
+    "Browse all Las Vegas and Henderson homes for sale with live MLS listings. Search by neighborhood, price, and features.  Dr. Jan Duffy.",
   path: "/listings",
   keywords: [
     "Las Vegas homes for sale",
@@ -171,7 +171,7 @@ export default function ListingsPage() {
               Each card is a live GLVAR MLS slice: Summerlin, Henderson, Green
               Valley, The Ridges, 55+ campuses, and new construction. Palo Verde
               High School and Coronado High School commutes are mapped by
-              address at ccsd.net/zoning, not as a slogan. Call (702) 500-1955.
+              address at ccsd.net/zoning, not as a slogan.
             </p>
             <div className="grid md:grid-cols-3 gap-4">
               {popularSearches.map((search) => (
@@ -202,8 +202,8 @@ export default function ListingsPage() {
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
               Nevada has no state income tax. Confirm the week you tour: under
               $400K condos and townhomes, $400K–$600K at 1,800–2,400 sq ft
-              typical, $1M+ guard-gated product. Call (702) 500-1955 from 9406 W
-              Lake Mead Blvd, Suite 100.
+              typical, $1M+ guard-gated product. Call the office from the
+              office.
             </p>
             <div className="space-y-4">
               {priceRanges.map((price, index) => (
@@ -235,12 +235,11 @@ export default function ListingsPage() {
           {/* Why Use an Agent Section */}
           <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-6xl mx-auto">
             <h2 className="scroll-mt-32 text-3xl font-bold mb-6 text-center">
-              Live MLS from Suite 100, then the first two ZIP loops
+              Live MLS from the office, then the first two ZIP loops
             </h2>
             <p className="text-slate-300 text-center max-w-3xl mx-auto mb-8">
-              Search is opened at 9406 W Lake Mead Blvd. Dr. Jan Duffy sequences
-              Summerlin 10–15 minutes west, then a Henderson loop if that is the
-              brief. Call (702) 500-1955.
+              Search is opened at the office. Dr. Jan Duffy sequences Summerlin
+              10–15 minutes west, then a Henderson loop if that is the brief.
             </p>
             <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
               <div className="text-center">
@@ -260,7 +259,7 @@ export default function ListingsPage() {
                   <TrendingUp className="h-6 w-6" />
                 </div>
                 <h3 className="font-bold mb-2">
-                  Escalation language written at Suite 100
+                  Escalation language written at the office
                 </h3>
                 <p className="text-slate-400 text-sm">
                   $127M+ in Dr. Duffy Group career sales. Inspection and
@@ -330,7 +329,7 @@ export default function ListingsPage() {
           {/* CTA */}
           <section className="text-center bg-blue-600 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              Search live MLS from Suite 100, then drive the first two ZIPs
+              Search live MLS from the office, then drive the first two ZIPs
             </h2>
             <p className="text-xl text-blue-100 mb-8">
               Contact Dr. Jan Duffy for personalized guidance, off-market

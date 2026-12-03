@@ -13,7 +13,6 @@ import {
 } from "lucide-react";
 import {
   ctaPhone,
-  officePhone,
   nap,
   businessHours,
   maps,
@@ -31,18 +30,11 @@ export default function Footer() {
       <div className="container mx-auto px-4 py-12 md:py-16">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12">
           <div>
-            <h2 className="font-bold text-xl mb-4">
-              Dr. Jan Duffy, REALTOR®
-            </h2>
+            <h2 className="font-bold text-xl mb-4">Dr. Jan Duffy, REALTOR®</h2>
             <p className="text-slate-300 mb-4 text-sm">
-              Buying, selling, and
-              relocating in Las Vegas, Henderson, and Summerlin.
+              Buying, selling, and relocating in Las Vegas, Henderson, and
+              Summerlin.
             </p>
-            <address className="not-italic text-slate-300 text-sm mb-4">
-              {nap.street}
-              <br />
-              {nap.city}, {nap.state} {nap.zip}
-            </address>
             <div className="flex space-x-3">
               <a
                 href={socialProfiles.facebook}
@@ -173,9 +165,6 @@ export default function Footer() {
                   Call or text {ctaPhone.display}
                 </a>
               </li>
-              <li className="flex items-center text-slate-400 text-xs pl-8">
-                Office (GBP): {officePhone.display}
-              </li>
               <li className="flex items-center">
                 <Mail
                   className="h-5 w-5 mr-3 text-blue-400 flex-shrink-0"
@@ -211,7 +200,7 @@ export default function Footer() {
                 href={ctaPhone.href}
                 className="inline-flex items-center justify-center bg-blue-600 hover:bg-blue-500 text-white px-4 py-2 rounded-md text-sm font-semibold"
               >
-                Call {ctaPhone.display}
+                Call Dr. Jan
               </a>
               <a
                 href={maps.directionsUrl}
@@ -237,7 +226,7 @@ export default function Footer() {
 
         <div className="mt-10 rounded-lg overflow-hidden border border-slate-800">
           <iframe
-            title={`Map to the office at ${nap.fullAddress}`}
+            title="Map to the Dr. Jan Duffy office in Las Vegas"
             src={maps.embedSrc}
             className="w-full h-56"
             loading="lazy"
@@ -278,11 +267,8 @@ export default function Footer() {
             </div>
           </div>
           <p className="text-slate-500 text-xs mt-4 text-center">
-            Berkshire Hathaway HomeServices Nevada Properties since September 2008 · License S.0197614.LLC
-          </p>
-          <p className="text-slate-500 text-xs mt-2 text-center">
-            {nap.fullAddress} · Office {officePhone.display} · Call or text{" "}
-            {ctaPhone.display}
+            Berkshire Hathaway HomeServices Nevada Properties since September
+            2008 · License S.0197614.LLC
           </p>
           <MlsDisclaimer className="mt-4 text-center max-w-4xl mx-auto text-slate-600" />
           <p className="text-slate-600 text-xs mt-3 text-center">

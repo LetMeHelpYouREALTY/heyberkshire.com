@@ -22,7 +22,7 @@ export const metadata: Metadata = pageMetadata({
   path: "/new-construction",
   title: "New Construction Las Vegas | Buyer's Guide",
   description:
-    "Free buyer representation on new construction homes in Las Vegas. Dr. Jan Duffy helps you navigate builder contracts, negotiate upgrades, and secure incentives. Call (702) 500-1955.",
+    "Free buyer representation on new construction homes in Las Vegas. Dr. Jan Duffy helps you navigate builder contracts, negotiate upgrades, and secure incentives.",
   keywords: [
     "Berkshire Hathaway HomeServices new construction Las Vegas",
     "new homes Las Vegas",
@@ -468,12 +468,12 @@ export default function NewConstructionPage() {
           {/* CTA */}
           <section className="text-center bg-blue-600 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              Register Dr. Jan at Suite 100 before any Skye Canyon or Inspirada
+              Register Dr. Jan at the office before any Skye Canyon or Inspirada
               model
             </h2>
             <p className="text-xl text-blue-100 mb-8">
-              Call <strong>(702) 500-1955</strong> to register Dr. Jan Duffy as
-              your buyer's agent
+              Call <strong>Dr. Jan</strong> to register Dr. Jan Duffy as your
+              buyer's agent
               <strong> before</strong> visiting any model home—or you may lose
               your right to free professional representation. Current incentive
               information available.

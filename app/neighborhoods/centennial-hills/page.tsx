@@ -20,7 +20,7 @@ export const metadata: Metadata = pageMetadata({
   path: "/neighborhoods/centennial-hills",
   title: "Centennial Hills Real Estate | Las Vegas Homes",
   description:
-    "Find Centennial Hills homes with a local expert. Dr. Jan Duffy covers this northwest Las Vegas area near Arbor View High School and Centennial Hills Park. Median price $495K. Call (702) 500-1955.",
+    "Find Centennial Hills homes with a local expert. Dr. Jan Duffy covers this northwest Las Vegas area near Arbor View High School and Centennial Hills Park. Median price $495K.",
   keywords: [
     "Berkshire Hathaway HomeServices Centennial Hills",
     "Centennial Hills homes for sale",
@@ -47,7 +47,7 @@ export default function CentennialHillsPage() {
 
             <p className="text-xl text-slate-600">
               Arbor View High School commute and Centennial Hills Park, 15–20
-              minutes from Suite 100. $495K median, 25 DOM, 203 listings with
+              minutes from the office. $495K median, 25 DOM, 203 listings with
               Dr. Jan Duffy.
             </p>
             <div className="mt-8">

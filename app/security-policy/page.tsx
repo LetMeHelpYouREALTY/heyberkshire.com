@@ -134,8 +134,8 @@ export default function SecurityPolicyPage() {
           {/* Third-Party Services */}
           <section className="mb-12">
             <p className="text-gray-700 mb-4">
-              Vendors named on this URL. Keys and wire instructions stay at
-              Suite 100:
+              Vendors named on this URL. Keys and wire instructions stay at the
+              office:
             </p>
             <ul className="list-disc pl-6 text-gray-700 space-y-2">
               <li>
@@ -236,7 +236,7 @@ export default function SecurityPolicyPage() {
                 Dr. Jan Duffy — Berkshire Hathaway HomeServices Nevada
                 Properties
                 <br />
-                9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134
+                the Lake Mead Blvd office
               </address>
             </div>
             <div className="mt-8">

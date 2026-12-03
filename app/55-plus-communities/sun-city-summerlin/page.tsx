@@ -1,7 +1,6 @@
 import RealScoutListings from "@/components/realscout/RealScoutListings";
 import Link from "next/link";
 import {
-  Phone,
   MapPin,
   Home as HomeIcon,
   DollarSign,
@@ -28,7 +27,7 @@ export const metadata: Metadata = pageMetadata({
   path: "/55-plus-communities/sun-city-summerlin",
   title: "Sun City Summerlin Homes for Sale | Dr. Jan Duffy, REALTOR®",
   description:
-    "Nevada's largest 55+ community. Sun City Summerlin homes from $320K-$850K. 3 golf courses, 4 rec centers, 100+ clubs. Dr. Jan Duffy, 55+ specialist. Call (702) 500-1955.",
+    "Nevada's largest 55+ community. Sun City Summerlin homes from $320K-$850K. 3 golf courses, 4 rec centers, 100+ clubs. Dr. Jan Duffy, 55+ specialist.",
   keywords: [
     "Sun City Summerlin homes for sale",
     "Sun City Summerlin Las Vegas",
@@ -190,13 +189,13 @@ export default function SunCitySummerlinPage() {
           {/* CTA */}
           <section className="text-center bg-amber-600 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              Walk one rec building and one course — 10–15 minutes from Suite
-              100
+              Walk one rec building and one course — 10–15 minutes from the
+              office
             </h2>
             <p className="text-xl text-amber-100 mb-8">
               Highland Falls, Palm Valley, and Eagle Crest plus four rec
-              campuses. Pick one course and one rec building per visit. Call
-              (702) 500-1955.
+              campuses. Pick one course and one rec building per visit. Call Dr.
+              Jan.
             </p>
             <CtaActions variant="onDark" />
           </section>

@@ -1,5 +1,5 @@
 import { Navigation, Star } from "lucide-react";
-import { nap, maps, googleReviewsUrl } from "@/lib/contact";
+import { maps, googleReviewsUrl } from "@/lib/contact";
 import CtaActions from "@/components/sections/CtaActions";
 
 type PageCTAProps = {
@@ -21,10 +21,6 @@ export default function PageCTA({
           {subheadline}
         </p>
         <CtaActions variant="onDark" />
-        <p className="mt-6 text-blue-200 text-sm">
-          {nap.shortName} | Las Vegas REALTOR®
-        </p>
-        <p className="mt-2 text-blue-200 text-sm">{nap.fullAddress}</p>
         <div className="mt-4 flex flex-wrap justify-center gap-4 text-sm">
           <a
             href={maps.directionsUrl}

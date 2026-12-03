@@ -1,6 +1,6 @@
 import HeadingPhoto from "@/components/sections/HeadingPhoto";
 import CtaActions from "@/components/sections/CtaActions";
-import { ctaPhone, nap } from "@/lib/contact";
+
 import { fiftyFiveAmenityPhotoForPath } from "@/lib/media";
 import { fiftyFiveAmenities } from "@/lib/fifty-five-amenities";
 
@@ -40,9 +40,6 @@ export default function FiftyFiveAmenities({ path }: FiftyFiveAmenitiesProps) {
           </div>
         ))}
       </div>
-      <p className="text-sm text-slate-600 mt-8 mb-6 text-center">
-        {nap.shortName} · {nap.fullAddress} · Call or text {ctaPhone.display}.
-      </p>
       <CtaActions variant="onLight" />
     </section>
   );

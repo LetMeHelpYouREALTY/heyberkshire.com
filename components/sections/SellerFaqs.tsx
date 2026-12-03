@@ -2,7 +2,7 @@ import CtaActions from "@/components/sections/CtaActions";
 import FaqAccordion from "@/components/sections/FaqAccordion";
 import HeadingPhoto from "@/components/sections/HeadingPhoto";
 import SchemaScript from "@/components/SchemaScript";
-import { ctaPhone, nap } from "@/lib/contact";
+
 import { sellerFaqPhotoForPath } from "@/lib/media";
 import { sellerFaqs } from "@/lib/seller-faqs";
 import { generateFAQSchema } from "@/lib/schema";
@@ -35,9 +35,6 @@ export default function SellerFaqs({ path }: SellerFaqsProps) {
         priority
       />
       <FaqAccordion items={[...copy.items]} />
-      <p className="text-sm text-slate-600 mt-8 mb-6 text-center">
-        {nap.shortName} · {nap.fullAddress} · Call or text {ctaPhone.display}.
-      </p>
       <CtaActions variant="onLight" />
     </section>
   );

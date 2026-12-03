@@ -20,7 +20,7 @@ export const metadata: Metadata = pageMetadata({
   path: "/neighborhoods/mountains-edge",
   title: "Mountains Edge Real Estate | Southwest Las Vegas",
   description:
-    "Find Mountains Edge homes with a local expert. Dr. Jan Duffy specializes in this southwest Las Vegas community. Median price $475K. Call (702) 500-1955.",
+    "Find Mountains Edge homes with a local expert. Dr. Jan Duffy specializes in this southwest Las Vegas community. Median price $475K.",
   keywords: [
     "Berkshire Hathaway HomeServices Mountains Edge",
     "Mountains Edge homes for sale",
@@ -46,8 +46,8 @@ export default function MountainsEdgePage() {
             <HeadingPhoto path="/neighborhoods/mountains-edge" />
 
             <p className="text-xl text-slate-600">
-              Exploration Peak then I-15/Blue Diamond, 20–30 minutes from Suite
-              100. $475K median, 27 DOM, 234 listings with Dr. Jan Duffy.
+              Exploration Peak then I-15/Blue Diamond, 20–30 minutes from the
+              office. $475K median, 27 DOM, 234 listings with Dr. Jan Duffy.
             </p>
             <div className="mt-8">
               <CtaActions variant="onLight" />
@@ -127,8 +127,8 @@ export default function MountainsEdgePage() {
                 markets. She understands that value doesn't mean compromise—it
                 means finding the right home at the right price. For buyers
                 priced out of Summerlin or Henderson, Mountains Edge is compared
-                by square footage, HOA dues, and minutes from Suite 100 — not as
-                a swapped Summerlin caption.
+                by square footage, HOA dues, and minutes from the office — not
+                as a swapped Summerlin caption.
               </p>
 
               <CommunityHighlights path="/neighborhoods/mountains-edge" />

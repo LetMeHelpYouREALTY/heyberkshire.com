@@ -1,7 +1,6 @@
 import RealScoutListings from "@/components/realscout/RealScoutListings";
 import Link from "next/link";
 import {
-  Phone,
   Plane,
   MapPin,
   Users,
@@ -30,7 +29,7 @@ export const metadata: Metadata = pageMetadata({
   path: "/relocation",
   title: "Relocating to Las Vegas | Dr. Jan Duffy, REALTOR®",
   description:
-    "Moving to Las Vegas? Dr. Jan Duffy provides comprehensive relocation services. Named campuses, commute times, cost of living. Call (702) 500-1955.",
+    "Moving to Las Vegas? Dr. Jan Duffy provides comprehensive relocation services. Named campuses, commute times, cost of living.",
   keywords: [
     "relocating to Las Vegas",
     "moving to Las Vegas",
@@ -187,10 +186,10 @@ export default function RelocationPage() {
               Summerlin, Henderson, or 55+ — one ZIP per inbound afternoon
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              Inbound itineraries start at 9406 W Lake Mead Blvd, Suite 100.
-              Named campuses, commute minutes, trailheads, and HOA packets are
-              compared at the desk, then we drive one ZIP. Call (702) 500-1955.
-              We will not tour twelve ZIPs the day you land.
+              Inbound itineraries start at the office. Named campuses, commute
+              minutes, trailheads, and HOA packets are compared at the desk,
+              then we drive one ZIP. We will not tour twelve ZIPs the day you
+              land.
             </p>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
               {popularRelocationAreas.map((area) => (
@@ -289,13 +288,13 @@ export default function RelocationPage() {
           {/* Coming From California */}
           <section className="mb-16 bg-blue-600 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-2xl font-bold mb-4 text-center">
-              California paycheck, Nevada PITI — run the net at Suite 100
+              California paycheck, Nevada PITI — run the net at the office
             </h2>
             <p className="text-blue-100 text-center max-w-3xl mx-auto mb-8">
-              California to Nevada inbound files start at 9406 W Lake Mead Blvd,
-              Suite 100. Housing prices 40–60% below many California coastal
-              cities is a comparison, not a guarantee. Call (702) 500-1955. No
-              Nevada state income tax is a line item on the net sheet.
+              California to Nevada inbound files start at the office, the
+              office. Housing prices 40–60% below many California coastal cities
+              is a comparison, not a guarantee. No Nevada state income tax is a
+              line item on the net sheet.
             </p>
             <div className="grid md:grid-cols-2 gap-8">
               <div>
@@ -358,7 +357,7 @@ export default function RelocationPage() {
           {/* Referral Network */}
           <section className="mb-16 max-w-5xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-4 text-center">
-              50,000-agent referral, then a dated calendar at Suite 100
+              50,000-agent referral, then a dated calendar at the office
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
               A nationwide referral network provides seamless coordination for
@@ -400,7 +399,7 @@ export default function RelocationPage() {
           {/* CTA */}
           <section className="text-center bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              Book Suite 100 before the first inbound ZIP — (702) 500-1955
+              Book the office before the first inbound ZIP
             </h2>
             <p className="text-xl text-slate-300 mb-8">
               Let Dr. Jan Duffy make your relocation stress-free. Whether you're

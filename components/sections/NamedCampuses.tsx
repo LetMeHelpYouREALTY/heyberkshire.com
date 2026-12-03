@@ -1,5 +1,5 @@
 import HeadingPhoto from "@/components/sections/HeadingPhoto";
-import { ctaPhone, nap } from "@/lib/contact";
+
 import { campusPhotoForPath } from "@/lib/media";
 import { namedCampuses } from "@/lib/named-campuses";
 
@@ -41,8 +41,7 @@ export default function NamedCampuses({ path }: NamedCampusesProps) {
           >
             CCSD Zoning Search
           </a>
-          . Call or text {ctaPhone.display} and we will map drive time from{" "}
-          {nap.fullAddress}.
+          . Call or text Dr. Jan and we will map drive time from the office.
         </p>
       </div>
     </div>

@@ -20,7 +20,7 @@ export const metadata: Metadata = pageMetadata({
   path: "/neighborhoods/north-las-vegas",
   title: "North Las Vegas Real Estate | Affordable Homes",
   description:
-    "Find North Las Vegas homes with a local expert. January 2026 median $385K. Named campuses and commute minutes from Suite 100. Call (702) 500-1955.",
+    "Find North Las Vegas homes with a local expert. January 2026 median $385K. Named campuses and commute minutes from the office.",
   keywords: [
     "Berkshire Hathaway HomeServices North Las Vegas",
     "North Las Vegas homes for sale",
@@ -47,7 +47,7 @@ export default function NorthLasVegasPage() {
 
             <p className="text-xl text-slate-600">
               $385K median, 32 DOM, 892 listings — Aliante rec vs Craig Road,
-              20–25 minutes from Suite 100 with Dr. Jan Duffy.
+              20–25 minutes from the office with Dr. Jan Duffy.
             </p>
             <div className="mt-8">
               <CtaActions variant="onLight" />
@@ -107,7 +107,7 @@ export default function NorthLasVegasPage() {
                 transformation over the past decade. What was once considered a
                 distant suburb is now a thriving city with new master-planned
                 communities, major employers, and infrastructure improvements
-                that make it an inventory band to compare at Suite 100. Dr. Jan
+                that make it an inventory band to compare at the office. Dr. Jan
                 Duffy compares $385K median listings, named campuses, and
                 commute minutes on this north clock.
               </p>

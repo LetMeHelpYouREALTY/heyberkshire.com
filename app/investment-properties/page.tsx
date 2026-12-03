@@ -1,7 +1,6 @@
 import RealScoutListings from "@/components/realscout/RealScoutListings";
 import Link from "next/link";
 import {
-  Phone,
   TrendingUp,
   DollarSign,
   Building,
@@ -23,7 +22,7 @@ export const metadata: Metadata = pageMetadata({
   path: "/investment-properties",
   title: "Las Vegas Investment Properties | Dr. Jan Duffy, REALTOR®",
   description:
-    "Invest in Las Vegas real estate with Dr. Jan Duffy. Rental properties, ROI analysis, 1031 exchanges. No state income tax. Call (702) 500-1955.",
+    "Invest in Las Vegas real estate with Dr. Jan Duffy. Rental properties, ROI analysis, 1031 exchanges. No state income tax.",
   keywords: [
     "Las Vegas investment property",
     "Las Vegas rental property",
@@ -234,7 +233,7 @@ export default function InvestmentPropertiesPage() {
                 <p className="text-slate-600 text-sm mb-4">
                   Net Operating Income ÷ Property Value. Las Vegas cap rates
                   range from 4-6%, Higher cap rates typically mean more HOA or
-                  vacancy variables — we date them at Suite 100.
+                  vacancy variables — we date them at the office.
                 </p>
                 <div className="bg-slate-50 rounded p-3 text-sm">
                   <strong>Example:</strong> $485K Henderson home renting at
@@ -369,7 +368,7 @@ export default function InvestmentPropertiesPage() {
           {/* 1031 Exchange Section */}
           <section className="mb-16 max-w-5xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-8 text-center">
-              1031 identification window dated at Suite 100 — bring the APN
+              1031 identification window dated at the office — bring the APN
             </h2>
             <div className="bg-white border border-slate-200 rounded-xl p-8">
               <p className="text-slate-700 mb-6">
@@ -428,7 +427,7 @@ export default function InvestmentPropertiesPage() {
                     <li className="flex items-start">
                       <CheckCircle className="h-5 w-5 text-blue-500 mr-2 mt-0.5 flex-shrink-0" />
                       <div>
-                        Cash flow is dated against the rent roll at Suite 100
+                        Cash flow is dated against the rent roll at the office
                       </div>
                     </li>
                   </ul>
@@ -447,7 +446,7 @@ export default function InvestmentPropertiesPage() {
           {/* CTA */}
           <section className="text-center bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              Bring the APN and rent roll to Suite 100 — (702) 500-1955
+              Bring the APN and rent roll to the office
             </h2>
             <p className="text-xl text-slate-300 mb-8">
               Get expert guidance on Las Vegas investment properties from Dr.

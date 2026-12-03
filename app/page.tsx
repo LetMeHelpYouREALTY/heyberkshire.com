@@ -101,8 +101,8 @@ export default async function Home() {
           </h2>
           <HeadingPhoto path="/" level="h2" photo={photos.summerlin} priority />
           <p className="text-lg text-slate-600 mb-8 text-center">
-            Same west-valley start at 9406 W Lake Mead Blvd, Suite 100. We pick
-            two contrasting pins so you are not averaging the whole valley.
+            Same west-valley start at the office. We pick two contrasting pins
+            so you are not averaging the whole valley.
           </p>
           <div className="grid md:grid-cols-3 gap-6">
             <div className="rounded-xl border border-slate-200 p-6">

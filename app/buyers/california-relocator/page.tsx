@@ -10,7 +10,7 @@ import {
 } from "lucide-react";
 import type { Metadata } from "next";
 import { pageMetadata, absoluteUrl } from "@/lib/seo";
-import { nap } from "@/lib/contact";
+
 import CtaActions from "@/components/sections/CtaActions";
 import OfficeProximity from "@/components/sections/OfficeProximity";
 import UniqueInterior from "@/components/sections/UniqueInterior";
@@ -23,7 +23,7 @@ export const metadata: Metadata = pageMetadata({
   path: "/buyers/california-relocator",
   title: "Relocating from California to Las Vegas | Dr. Jan Duffy, REALTOR®",
   description:
-    "Moving from California to Las Vegas? Zero state income tax, 40-60% lower home prices. Dr. Jan Duffy compares California proceeds to Summerlin and Henderson ZIPs. Call (702) 500-1955.",
+    "Moving from California to Las Vegas? Zero state income tax, 40-60% lower home prices. Dr. Jan Duffy compares California proceeds to Summerlin and Henderson ZIPs.",
   keywords: [
     "California to Las Vegas relocation",
     "moving from California to Nevada",
@@ -262,7 +262,7 @@ export default function CaliforniaRelocatorPage() {
                 <div className="p-6">
                   <p className="text-slate-600 mb-4">
                     Guard-gated lots with Strip or Red Rock views, custom home
-                    sites, and a gate list from Suite 100.
+                    sites, and a gate list from the office.
                   </p>
                   <div className="text-sm text-slate-500 mb-4">
                     <strong>Best for:</strong> Beverly Hills/Newport Beach
@@ -298,7 +298,7 @@ export default function CaliforniaRelocatorPage() {
             <div className="flex items-center mb-6">
               <Briefcase className="h-8 w-8 text-blue-600 mr-3" />
               <h2 className="text-3xl font-bold text-slate-900">
-                Keep the California paycheck — run Nevada tax math at Suite 100
+                Keep the California paycheck — run Nevada tax math at the office
               </h2>
             </div>
             <div className="grid md:grid-cols-2 gap-8">

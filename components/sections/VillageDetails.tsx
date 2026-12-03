@@ -1,5 +1,5 @@
 import HeadingPhoto from "@/components/sections/HeadingPhoto";
-import { ctaPhone, nap } from "@/lib/contact";
+
 import { villageDetailPhotoForPath } from "@/lib/media";
 import { villageDetails } from "@/lib/village-details";
 
@@ -41,9 +41,6 @@ export default function VillageDetails({
           </div>
         ))}
       </div>
-      <p className="text-slate-600 text-sm mt-4">
-        {nap.shortName} · {nap.fullAddress} · Call or text {ctaPhone.display}.
-      </p>
     </div>
   );
 }

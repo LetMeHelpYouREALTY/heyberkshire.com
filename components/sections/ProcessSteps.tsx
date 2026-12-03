@@ -1,6 +1,6 @@
 import CtaActions from "@/components/sections/CtaActions";
 import HeadingPhoto from "@/components/sections/HeadingPhoto";
-import { ctaPhone, nap } from "@/lib/contact";
+
 import { processPhotoForPath } from "@/lib/media";
 import { processSteps } from "@/lib/process-steps";
 
@@ -50,9 +50,6 @@ export default function ProcessSteps({ path, slot = 0 }: ProcessStepsProps) {
           </div>
         ))}
       </div>
-      <p className="text-sm text-slate-600 mt-6 mb-6 text-center">
-        {nap.shortName} · {nap.fullAddress} · Call or text {ctaPhone.display}.
-      </p>
       <CtaActions variant="onLight" />
     </section>
   );

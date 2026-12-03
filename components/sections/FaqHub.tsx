@@ -1,7 +1,7 @@
 import CtaActions from "@/components/sections/CtaActions";
 import FaqAccordion from "@/components/sections/FaqAccordion";
 import HeadingPhoto from "@/components/sections/HeadingPhoto";
-import { ctaPhone, nap } from "@/lib/contact";
+
 import { faqHubPhotoForCategory } from "@/lib/media";
 import { faqHubCategories } from "@/lib/faq-hub";
 
@@ -21,9 +21,6 @@ export default function FaqHub() {
           <FaqAccordion items={category.items} />
         </section>
       ))}
-      <p className="text-sm text-slate-600 mt-8 mb-6 text-center">
-        {nap.shortName} · {nap.fullAddress} · Call or text {ctaPhone.display}.
-      </p>
       <CtaActions variant="onLight" />
     </div>
   );

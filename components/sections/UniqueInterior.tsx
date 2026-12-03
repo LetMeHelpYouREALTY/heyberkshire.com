@@ -1,6 +1,6 @@
 import CtaActions from "@/components/sections/CtaActions";
 import HeadingPhoto from "@/components/sections/HeadingPhoto";
-import { ctaPhone, nap } from "@/lib/contact";
+
 import { uniqueInteriors } from "@/lib/unique-interiors";
 
 type UniqueInteriorProps = {
@@ -15,11 +15,9 @@ export default function UniqueInterior({
   const copy = uniqueInteriors[path];
   if (!copy) return null;
 
-  const h2 = listingId
-    ? `Showing plan for MLS ${listingId} from ${nap.street}`
-    : copy.h2;
+  const h2 = listingId ? `Showing plan for MLS ${listingId}` : copy.h2;
   const body = listingId
-    ? `Live MLS reference ${listingId} is routed from ${nap.fullAddress} unless we meet at the property. ${copy.body}`
+    ? `Live MLS reference ${listingId} is routed from our west-valley office unless we meet at the property. ${copy.body}`
     : copy.body;
 
   return (
@@ -42,9 +40,6 @@ export default function UniqueInterior({
       </h3>
       <HeadingPhoto path={path} level="h3" />
       <p className="text-slate-700 mb-6">{copy.h3Body}</p>
-      <p className="text-sm text-slate-600 mb-6">
-        {nap.shortName} · {nap.fullAddress} · Call or text {ctaPhone.display}.
-      </p>
       <CtaActions variant="onLight" />
     </section>
   );

@@ -19,7 +19,7 @@ export const metadata: Metadata = pageMetadata({
   path: "/neighborhoods/green-valley",
   title: "Green Valley Real Estate | Henderson Real Estate",
   description:
-    "Find Green Valley homes with a local expert. Dr. Jan Duffy specializes in this Henderson community with parks, shopping, and Green Valley High School nearby. Median price $520K. Call (702) 500-1955.",
+    "Find Green Valley homes with a local expert. Dr. Jan Duffy specializes in this Henderson community with parks, shopping, and Green Valley High School nearby. Median price $520K.",
   keywords: [
     "Berkshire Hathaway HomeServices Green Valley",
     "Green Valley homes for sale",
@@ -45,8 +45,8 @@ export default function GreenValleyPage() {
             <HeadingPhoto path="/neighborhoods/green-valley" />
 
             <p className="text-xl text-slate-600">
-              1988 tree canopy, The District midpoint, 25–35 minutes from Suite
-              100. $520K median, 26 DOM with Dr. Jan Duffy.
+              1988 tree canopy, The District midpoint, 25–35 minutes from the
+              office. $520K median, 26 DOM with Dr. Jan Duffy.
             </p>
             <div className="mt-8">
               <CtaActions variant="onLight" />
@@ -106,9 +106,9 @@ export default function GreenValleyPage() {
                 Henderson&apos;s first large-scale plat with HOA streets, parks,
                 and golf. Three decades later the comparison is canopy age and
                 lot size vs newer Henderson rec campuses. Today, Dr. Jan Duffy
-                sequences Green Valley tours from Suite 100: The District first,
-                then golf-course HOAs and interior streets on a 25–35 minute
-                I-215 east clock.
+                sequences Green Valley tours from the office: The District
+                first, then golf-course HOAs and interior streets on a 25–35
+                minute I-215 east clock.
               </p>
               <p>
                 What makes Green Valley unique is something that can't be
@@ -149,7 +149,7 @@ export default function GreenValleyPage() {
                 the subtle differences between Green Valley proper, Green Valley
                 Ranch, and Green Valley South. Each area is compared by tree
                 canopy age, golf-course adjacency, The District retail, and
-                commute minutes from Suite 100. Call (702) 500-1955.
+                commute minutes from the office.
               </p>
             </div>
           </section>

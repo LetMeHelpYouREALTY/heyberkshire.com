@@ -18,7 +18,7 @@ export const metadata: Metadata = pageMetadata({
   title:
     "Free Home Valuation Las Vegas | What's Your Home Worth? | Dr. Jan Duffy, REALTOR®",
   description:
-    "Get a free, accurate home valuation in Las Vegas from Dr. Jan Duffy. Expert CMA analysis for Summerlin, Henderson, Green Valley & all Las Vegas neighborhoods. Call (702) 500-1955.",
+    "Get a free, accurate home valuation in Las Vegas from Dr. Jan Duffy. Expert CMA analysis for Summerlin, Henderson, Green Valley & all Las Vegas neighborhoods.",
   keywords: [
     "home valuation Las Vegas",
     "what is my home worth Las Vegas",
@@ -59,7 +59,7 @@ export default function HomeValuationPage() {
 
           <section className="max-w-4xl mx-auto mb-16">
             <h2 className="text-2xl font-bold text-slate-900 mb-3 text-center">
-              RealScout estimate first, then a dated CMA at Suite 100
+              RealScout estimate first, then a dated CMA at the office
             </h2>
             <p className="text-slate-600 text-center mb-6">
               Enter your Las Vegas or Henderson address for a live estimate,
@@ -74,7 +74,7 @@ export default function HomeValuationPage() {
             <div className="bg-white border border-slate-200 rounded-lg overflow-hidden">
               <div className="bg-blue-600 text-white p-4 text-center">
                 <h2 className="text-2xl font-bold">
-                  Book the CMA at Suite 100 — Calendly on this column
+                  Book the CMA at the office — Calendly on this column
                 </h2>
                 <p className="text-blue-100 text-sm mt-1">
                   Book a consultation with Dr. Jan Duffy
@@ -91,7 +91,7 @@ export default function HomeValuationPage() {
             <div className="space-y-8">
               <div className="bg-slate-900 text-white rounded-lg p-8">
                 <h2 className="text-2xl font-bold mb-4">
-                  APN at Suite 100 — comps, not a portal screenshot
+                  APN at the office — comps, not a portal screenshot
                 </h2>
                 <p className="text-slate-300 mb-6">
                   Online estimators like Zillow's "Zestimate" can be off by 10%
@@ -268,7 +268,7 @@ export default function HomeValuationPage() {
           {/* The Valuation Process */}
           <section className="max-w-5xl mx-auto mb-16">
             <h2 className="text-3xl font-bold text-slate-900 mb-8 text-center">
-              APN, street comps, then a dated CMA at Suite 100 — four steps
+              APN, street comps, then a dated CMA at the office — four steps
             </h2>
             <div className="space-y-6">
               <div className="flex items-start">
@@ -342,7 +342,7 @@ export default function HomeValuationPage() {
           {/* CTA */}
           <section className="text-center bg-blue-600 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              Bring the APN to Suite 100 — (702) 500-1955 or Calendly
+              Bring the APN to the office or Calendly
             </h2>
             <p className="text-xl text-blue-100 mb-8">
               Get a free, no-obligation home valuation from Dr. Jan Duffy.

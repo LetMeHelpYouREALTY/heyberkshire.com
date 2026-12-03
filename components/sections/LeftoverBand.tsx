@@ -1,6 +1,6 @@
+import Link from "next/link";
 import CtaActions from "@/components/sections/CtaActions";
 import HeadingPhoto from "@/components/sections/HeadingPhoto";
-import { ctaPhone, nap } from "@/lib/contact";
 import { leftoverBands } from "@/lib/leftover-bands";
 import { leftoverPhotoForPath } from "@/lib/media";
 
@@ -8,6 +8,24 @@ type LeftoverBandProps = {
   path: string;
   slot?: number;
 };
+
+const linkLabels: Record<string, string> = {
+  "/buyers": "Buyer guide",
+  "/sellers": "Seller guide",
+  "/home-valuation": "Home valuation",
+  "/55-plus-communities": "55+ communities",
+  "/buyers/california-relocator": "California relocation guide",
+  "/investment-properties": "Investment properties",
+  "/new-construction": "New construction",
+  "/relocation": "Relocation to Las Vegas",
+  "/about": "About Dr. Jan Duffy",
+  "/neighborhoods/green-valley": "Green Valley homes",
+  "/55-plus-communities/heritage-stonebridge": "Heritage at Stonebridge",
+};
+
+function linkLabel(href: string): string {
+  return linkLabels[href] ?? "Learn more";
+}
 
 export default function LeftoverBand({ path, slot = 0 }: LeftoverBandProps) {
   const copy = leftoverBands[path]?.[slot];
@@ -38,12 +56,17 @@ export default function LeftoverBand({ path, slot = 0 }: LeftoverBandProps) {
           >
             <h3 className="font-bold text-slate-900 mb-2">{pin.name}</h3>
             <p className="text-slate-600 text-sm">{pin.note}</p>
+            {pin.href ? (
+              <Link
+                href={pin.href}
+                className="mt-3 inline-block text-sm font-semibold text-blue-700 hover:text-blue-800 underline underline-offset-4"
+              >
+                {linkLabel(pin.href)}
+              </Link>
+            ) : null}
           </div>
         ))}
       </div>
-      <p className="text-sm text-slate-600 mt-6 mb-6 text-center">
-        {nap.shortName} · {nap.fullAddress} · Call or text {ctaPhone.display}.
-      </p>
       <CtaActions variant="onLight" />
     </section>
   );

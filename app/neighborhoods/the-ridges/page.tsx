@@ -20,7 +20,7 @@ export const metadata: Metadata = pageMetadata({
   path: "/neighborhoods/the-ridges",
   title: "The Ridges Real Estate | Las Vegas Luxury Real Estate",
   description:
-    "Find The Ridges homes with a local expert. Guard-gated Summerlin ridge lots, 15–20 minutes from Suite 100. Median $2.5M, 42 listings, 67 DOM (January 2026). Call (702) 500-1955.",
+    "Find The Ridges homes with a local expert. Guard-gated Summerlin ridge lots, 15–20 minutes from the office. Median $2.5M, 42 listings, 67 DOM (January 2026).",
   keywords: [
     "Berkshire Hathaway HomeServices The Ridges",
     "The Ridges homes for sale",
@@ -46,7 +46,7 @@ export default function TheRidgesPage() {
             <HeadingPhoto path="/neighborhoods/the-ridges" />
 
             <p className="text-xl text-slate-600">
-              Guard-gated ridge lots, 15–20 minutes from Suite 100. $2.5M
+              Guard-gated ridge lots, 15–20 minutes from the office. $2.5M
               median, 67 DOM, 42 listings (January 2026) with Dr. Jan Duffy.
             </p>
             <div className="mt-8">
@@ -107,22 +107,21 @@ export default function TheRidgesPage() {
                 staffed gate, and ridge-top lots with Strip, mountain, and
                 desert views. When buyers compare ridge-top lots to Downtown
                 Summerlin retail, they start with Dr. Jan Duffy so gate lists
-                and showing windows are confirmed from Suite 100.
+                and showing windows are confirmed from the office.
               </p>
               <p>
                 Six villages—Bear&apos;s Best, Falcon Ridge, Azure, Talon Ridge,
                 Silver Ridge, and Eagle Hills—share architectural guidelines.
                 Square footage, lot elevation, and golf-club access vary by
-                village. Compare those numbers at 9406 W Lake Mead Blvd, Suite
-                100 instead of a slogan. Photography and access are scheduled,
-                not improvised.
+                village. Compare those numbers at the office, the office instead
+                of a slogan. Photography and access are scheduled, not
+                improvised.
               </p>
               <p>
                 Dr. Jan Duffy understands that luxury transactions require gate
                 lists, photography scoped in writing, and addresses kept off
-                group texts. The office connects Ridges appointments from 9406 W
-                Lake Mead Blvd, Suite 100 — typically 15–20 minutes to the
-                guardhouse.
+                group texts. The office connects Ridges appointments from the
+                office — typically 15–20 minutes to the guardhouse.
               </p>
 
               <CommunityHighlights path="/neighborhoods/the-ridges" />
@@ -149,10 +148,10 @@ export default function TheRidgesPage() {
               <p>
                 Working with Dr. Jan Duffy in The Ridges means working with
                 agents who schedule gate lists, photography, and off-market
-                windows from Suite 100. Dr. Jan Duffy coordinates access with
+                windows from the office. Dr. Jan Duffy coordinates access with
                 architects, designers, and property managers when the brief
                 includes those vendors. When the list price is measured in
-                millions, the paperwork is handled at 9406 W Lake Mead Blvd.
+                millions, the paperwork is handled at the office.
               </p>
             </div>
           </section>
@@ -163,12 +162,12 @@ export default function TheRidgesPage() {
           {/* CTA */}
           <section className="text-center bg-blue-600 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              Put your name on a Ridges gate list from Suite 100
+              Put your name on a Ridges gate list from the office
             </h2>
             <p className="text-xl text-blue-100 mb-8">
               Book a confidential Ridges gate tour. Estate showings are
-              sequenced from the 9406 W Lake Mead Blvd office so you are not
-              sitting in valley traffic between villages.
+              sequenced from the Lake Mead Blvd office so you are not sitting in
+              valley traffic between villages.
             </p>
             <CtaActions variant="onDark" />
           </section>

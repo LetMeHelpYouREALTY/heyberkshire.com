@@ -20,7 +20,7 @@ export const metadata: Metadata = pageMetadata({
   path: "/neighborhoods/henderson",
   title: "Henderson Real Estate | Nevada Real Estate",
   description:
-    "Find Henderson homes with a local expert. Dr. Jan Duffy specializes in Henderson's residential communities with parks and recreation. Median price $485K. Call (702) 500-1955.",
+    "Find Henderson homes with a local expert. Dr. Jan Duffy specializes in Henderson's residential communities with parks and recreation. Median price $485K.",
   keywords: [
     "Berkshire Hathaway HomeServices Henderson",
     "Henderson homes for sale",
@@ -64,7 +64,7 @@ export default function HendersonPage() {
 
             <p className="text-xl text-slate-600">
               Green Valley trees vs Inspirada rec — two villages, 25–35 minutes
-              from Suite 100. $485K median, 1,280 listings with Dr. Jan Duffy.
+              from the office. $485K median, 1,280 listings with Dr. Jan Duffy.
             </p>
             <div className="mt-8">
               <CtaActions variant="onLight" />
@@ -122,9 +122,9 @@ export default function HendersonPage() {
               <p>
                 <strong>Henderson</strong> is Nevada's second-largest city with
                 over 320,000 residents. Compare streets by square footage, HOA
-                dues, parks, and commute minutes from 9406 W Lake Mead Blvd—not
-                by slogan. Dr. Jan Duffy, licensed since 2008 · 35 years in Las
-                Vegas, brings unmatched expertise to every transaction.
+                dues, parks, and commute minutes from the office—not by slogan.
+                Dr. Jan Duffy, licensed since 2008 · 35 years in Las Vegas,
+                brings unmatched expertise to every transaction.
               </p>
               <p>
                 What sets Henderson apart is scale and planning: 60+ parks,
@@ -141,7 +141,7 @@ export default function HendersonPage() {
                 the waterfront properties at
                 <strong> Lake Las Vegas</strong>—Green Valley, Inspirada,
                 MacDonald Highlands, and the 320-acre lake are compared by
-                square footage, HOA packet, and drive time from Suite 100. Dr.
+                square footage, HOA packet, and drive time from the office. Dr.
                 Jan Duffy knows each of these communities intimately.
               </p>
 
@@ -187,7 +187,7 @@ export default function HendersonPage() {
           {/* CTA */}
           <section className="text-center bg-blue-600 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              Pick two Henderson villages from Suite 100 — trees or rec campus
+              Pick two Henderson villages from the office — trees or rec campus
             </h2>
             <p className="text-xl text-blue-100 mb-8">
               Compare Green Valley, Anthem, Inspirada, and Water Street from one

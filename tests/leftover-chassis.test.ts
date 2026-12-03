@@ -143,7 +143,7 @@ const pages: { file: string; needles: string[]; banned: string[] }[] = [
       '<LeftoverBand path="/new-construction" slot={1} />',
       '<LeftoverBand path="/new-construction" slot={2} />',
       '<LeftoverBand path="/new-construction" slot={3} />',
-      "Register Dr. Jan at Suite 100 before any Skye Canyon or Inspirada model",
+      "Register Dr. Jan at the office before any Skye Canyon or Inspirada model",
     ],
     banned: [
       "Premier locations",
@@ -158,7 +158,7 @@ const pages: { file: string; needles: string[]; banned: string[] }[] = [
     needles: [
       '<LeftoverBand path="/google-business" />',
       '<LeftoverBand path="/google-business" slot={1} />',
-      "Mon–Fri 9am–6pm, Sat 10am–4pm at Suite 100",
+      "Mon–Fri 9am–6pm, Sat 10am–4pm at the office",
       "Maps pin at 9406 W Lake Mead Blvd",
     ],
     banned: [
@@ -199,7 +199,7 @@ const pages: { file: string; needles: string[]; banned: string[] }[] = [
   {
     file: "app/about/page.tsx",
     needles: [
-      "commute minutes from Suite 100",
+      "commute minutes from the office",
       '<LeftoverBand path="/about" />',
       '<LeftoverBand path="/about" slot={1} />',
     ],
@@ -272,7 +272,7 @@ const pages: { file: string; needles: string[]; banned: string[] }[] = [
   {
     file: "app/neighborhoods/henderson/page.tsx",
     needles: [
-      "drive time from Suite 100",
+      "drive time from the office",
       '<LeftoverBand path="/neighborhoods/henderson" />',
     ],
     banned: ["every lifestyle and budget", "trusted specialist"],
@@ -408,7 +408,7 @@ const pages: { file: string; needles: string[]; banned: string[] }[] = [
       '<LeftoverBand path="/relocation" slot={1} />',
       '<LeftoverBand path="/relocation" slot={2} />',
       "California paycheck, Nevada PITI",
-      "Book Suite 100 before the first inbound ZIP",
+      "Book the office before the first inbound ZIP",
     ],
     banned: [
       "unique lifestyle",
@@ -598,7 +598,7 @@ const pages: { file: string; needles: string[]; banned: string[] }[] = [
     needles: [
       '<LeftoverBand path="/55-plus-communities/solera-anthem" />',
       "1,200+ Homes, $170–$210 HOA, $380K–$650K Band",
-      "Anthem parks, staffed gate, 30–35 minutes from Suite 100",
+      "Anthem parks, staffed gate, 30–35 minutes from the office",
     ],
     banned: [
       ">About Solera at Anthem<",

@@ -1,5 +1,5 @@
 import HeadingPhoto from "@/components/sections/HeadingPhoto";
-import { ctaPhone, nap } from "@/lib/contact";
+
 import { parkPhotoForPath } from "@/lib/media";
 import { neighborhoodParks } from "@/lib/neighborhood-parks";
 
@@ -32,9 +32,6 @@ export default function NeighborhoodParks({ path }: NeighborhoodParksProps) {
             </li>
           ))}
         </ul>
-        <p className="text-slate-600 text-sm mt-4">
-          {nap.shortName} · {nap.fullAddress} · Call or text {ctaPhone.display}.
-        </p>
       </div>
     </div>
   );

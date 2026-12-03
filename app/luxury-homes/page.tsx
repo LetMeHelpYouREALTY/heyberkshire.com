@@ -16,7 +16,7 @@ export const metadata: Metadata = pageMetadata({
   path: "/luxury-homes",
   title: "Las Vegas Luxury Homes for Sale | Dr. Jan Duffy, REALTOR®",
   description:
-    "Discover Las Vegas luxury real estate with Dr. Jan Duffy. The Ridges, MacDonald Highlands, Summerlin, Southern Highlands. $1M+ homes. Call (702) 500-1955.",
+    "Discover Las Vegas luxury real estate with Dr. Jan Duffy. The Ridges, MacDonald Highlands, Summerlin, Southern Highlands. $1M+ homes.",
   keywords: [
     "Las Vegas luxury homes",
     "The Ridges Las Vegas",
@@ -49,7 +49,7 @@ const luxuryNeighborhoods = [
     location: "Summerlin",
     priceRange: "$2M - $15M+",
     description:
-      "Guard-gated Summerlin ridge lots, Bear's Best Golf Club, and custom estates. January 2026 median $2.5M. Gate lists from Suite 100.",
+      "Guard-gated Summerlin ridge lots, Bear's Best Golf Club, and custom estates. January 2026 median $2.5M. Gate lists from the office.",
     features: [
       "Guard-gated",
       "Custom estates",
@@ -62,7 +62,7 @@ const luxuryNeighborhoods = [
     location: "Henderson",
     priceRange: "$1.5M - $10M+",
     description:
-      "Hillside Henderson lots, Dragon Ridge Country Club, and Strip-view streets. $1.5M–$10M+ published band. 25–35 minutes from Suite 100.",
+      "Hillside Henderson lots, Dragon Ridge Country Club, and Strip-view streets. $1.5M–$10M+ published band. 25–35 minutes from the office.",
     features: [
       "Hillside location",
       "Strip views",
@@ -88,7 +88,7 @@ const luxuryNeighborhoods = [
     location: "Summerlin",
     priceRange: "$3M - $20M+",
     description:
-      "Tom Fazio golf, 250 homesites, membership by invitation. $3M–$20M+ published band. Gate lists confirmed at Suite 100.",
+      "Tom Fazio golf, 250 homesites, membership by invitation. $3M–$20M+ published band. Gate lists confirmed at the office.",
     features: [
       "Private golf",
       "250 homesites",
@@ -152,7 +152,7 @@ export default function LuxuryHomesPage() {
             <div className="flex flex-wrap justify-center gap-4 text-sm text-slate-500">
               <span className="flex items-center">
                 <CheckCircle className="h-4 w-4 text-green-500 mr-1" /> Gate
-                lists confirmed at Suite 100
+                lists confirmed at the office
               </span>
               <span className="flex items-center">
                 <CheckCircle className="h-4 w-4 text-green-500 mr-1" />{" "}
@@ -217,7 +217,7 @@ export default function LuxuryHomesPage() {
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
               Guard-gated, golf-course, and lakefront luxury product is compared
-              by square footage, HOA packet, and drive time from Suite 100—not
+              by square footage, HOA packet, and drive time from the office—not
               by slogan. From The Ridges to Southern Highlands to Lake Las
               Vegas, we sequence one campus per afternoon.
             </p>

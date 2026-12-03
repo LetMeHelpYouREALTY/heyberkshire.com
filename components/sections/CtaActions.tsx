@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Phone, Mail, Calendar } from "lucide-react";
-import { ctaPhone, nap } from "@/lib/contact";
+import { ctaPhone } from "@/lib/contact";
 
 type CtaActionsProps = {
   variant?: "onDark" | "onLight";
@@ -22,8 +22,6 @@ export default function CtaActions({
     ? "border-2 border-white text-white hover:bg-white/10 focus-visible:ring-white focus-visible:ring-offset-blue-600"
     : "border-2 border-blue-600 text-blue-700 hover:bg-blue-50 focus-visible:ring-blue-600 focus-visible:ring-offset-white";
 
-  const napClass = isDark ? "text-white/75" : "text-slate-500";
-
   return (
     <div>
       <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -32,7 +30,7 @@ export default function CtaActions({
           className={`inline-flex items-center justify-center px-8 py-4 rounded-md font-bold text-lg min-h-[44px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 ${callClass}`}
         >
           <Phone className="h-5 w-5 mr-2" aria-hidden="true" />
-          Call {ctaPhone.display}
+          Call Dr. Jan
         </a>
         <Link
           href="/contact"
@@ -49,9 +47,6 @@ export default function CtaActions({
           {bookLabel}
         </Link>
       </div>
-      <p className={`mt-6 text-center text-sm ${napClass}`}>
-        {nap.shortName} · {nap.fullAddress} · Call {ctaPhone.display}
-      </p>
     </div>
   );
 }

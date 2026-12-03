@@ -1,7 +1,6 @@
 import RealScoutListings from "@/components/realscout/RealScoutListings";
 import Link from "next/link";
 import {
-  Phone,
   MapPin,
   Mountain,
   Trophy,
@@ -33,7 +32,7 @@ export const metadata: Metadata = pageMetadata({
   path: "/55-plus-communities/sun-city-anthem",
   title: "Sun City Anthem Homes for Sale | Dr. Jan Duffy, REALTOR®",
   description:
-    "Henderson 55+ campus with a 64,000 sq ft clubhouse. Sun City Anthem homes from $350K-$1.2M. 2 championship golf courses, McCullough Range views. Dr. Jan Duffy. Call (702) 500-1955.",
+    "Henderson 55+ campus with a 64,000 sq ft clubhouse. Sun City Anthem homes from $350K-$1.2M. 2 championship golf courses, McCullough Range views. Dr. Jan Duffy.",
   keywords: [
     "Sun City Anthem homes for sale",
     "Sun City Anthem Henderson",
@@ -105,7 +104,7 @@ export default function SunCityAnthemPage() {
           <div className="max-w-4xl mx-auto text-center mb-16">
             <div className="inline-flex items-center bg-green-100 text-green-800 px-4 py-2 rounded-full text-sm font-semibold mb-6">
               <Mountain className="h-4 w-4 mr-2" />
-              64,000 sq ft Anthem Center · 30–35 minutes from Suite 100
+              64,000 sq ft Anthem Center · 30–35 minutes from the office
             </div>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 mb-6">
               Sun City Anthem
@@ -175,7 +174,7 @@ export default function SunCityAnthemPage() {
             </h2>
             <p className="text-xl text-green-100 mb-8">
               Anthem Center is about 64,000 sq ft. We review occupancy rules at
-              Suite 100, then drive. Call (702) 500-1955.
+              the office, then drive.
             </p>
             <CtaActions variant="onDark" />
           </section>

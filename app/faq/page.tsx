@@ -67,7 +67,8 @@ export default function FAQPage() {
             <HeadingPhoto path="/faq" />
 
             <p className="text-xl text-slate-600">
-              Everything you need to know about working with Dr. Jan Duffy in Las Vegas
+              Everything you need to know about working with Dr. Jan Duffy in
+              Las Vegas
             </p>
             <div className="mt-8">
               <CtaActions variant="onLight" />

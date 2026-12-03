@@ -2,7 +2,7 @@ import { Shield, TrendingUp, Users, Award, Clock, Home } from "lucide-react";
 import Link from "next/link";
 import CtaActions from "@/components/sections/CtaActions";
 import HeadingPhoto from "@/components/sections/HeadingPhoto";
-import { ctaPhone, nap } from "@/lib/contact";
+
 import { photos } from "@/lib/media";
 
 const features = [
@@ -20,8 +20,7 @@ const features = [
   {
     icon: Users,
     title: "Direct Access to Dr. Jan",
-    description:
-      "Call or text (702) 500-1955. No call center, no assistant queue.",
+    description: "Call or text Dr. Jan. No call center, no assistant queue.",
   },
   {
     icon: Award,
@@ -55,13 +54,12 @@ export default function WhyChooseUs() {
             id="why-choose-heading"
             className="text-3xl md:text-4xl lg:text-5xl font-bold text-slate-900 mb-4 scroll-mt-32"
           >
-            Start at 9406 W Lake Mead Blvd — then we drive Summerlin or
-            Henderson
+            Private, personal representation across Summerlin and Henderson
           </h2>
           <HeadingPhoto path="/" level="h2" photo={photos.agent} priority />
           <p className="text-xl text-slate-600 max-w-3xl mx-auto">
-            Appointments start at Suite 100. We sequence the tour from this desk
-            — not a call center.
+            Every tour is sequenced by Dr. Jan herself, so you see the right
+            homes in the right order — never a call center.
           </p>
         </div>
 
@@ -84,9 +82,6 @@ export default function WhyChooseUs() {
             );
           })}
         </div>
-        <p className="text-sm text-slate-600 mt-10 mb-6 text-center">
-          {nap.shortName} · {nap.fullAddress} · Call or text {ctaPhone.display}.
-        </p>
         <CtaActions variant="onLight" />
         <div className="text-center mt-10">
           <Link

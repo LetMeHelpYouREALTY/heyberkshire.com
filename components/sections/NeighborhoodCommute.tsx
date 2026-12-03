@@ -1,5 +1,5 @@
 import HeadingPhoto from "@/components/sections/HeadingPhoto";
-import { ctaPhone, nap } from "@/lib/contact";
+
 import { commutePhotoForPath } from "@/lib/media";
 import { neighborhoodCommutes } from "@/lib/neighborhood-commutes";
 
@@ -58,8 +58,8 @@ export default function NeighborhoodCommute({
         </div>
         <p className="text-slate-600 text-sm">
           These are typical ranges already published for this village, not a
-          live ETA. Call or text {ctaPhone.display} and we will re-time the
-          listing street from {nap.fullAddress} before we leave.
+          live ETA. Call or text Dr. Jan and we will re-time the listing street
+          before we leave.
         </p>
       </div>
     </div>

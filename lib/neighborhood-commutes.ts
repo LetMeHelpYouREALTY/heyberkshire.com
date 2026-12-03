@@ -4,7 +4,7 @@
  * (office-to-village) plus the prior destination tables. Harry Reid
  * International Airport is the current LAS name (renamed 2021). Dated 2026-09-15.
  * Do not treat these as live Google Maps ETAs — we re-time the listing street
- * from 9406 W Lake Mead Blvd, Suite 100 before a showing.
+ * from the office before a showing.
  */
 
 export type CommutePin = {
@@ -22,7 +22,7 @@ export type NeighborhoodCommuteCopy = {
 export const neighborhoodCommutes: Record<string, NeighborhoodCommuteCopy> = {
   "/neighborhoods": {
     h3: "One west-valley start, two contrasting afternoon loops",
-    body: "Comparison tours leave 9406 W Lake Mead Blvd, Suite 100. Summerlin villages are typically 10–15 minutes. Green Valley is a 25–35 minute I-215 east run. We do not send you across the valley twice in one day unless the listings require it.",
+    body: "Comparison tours leave the Lake Mead Blvd office. Summerlin villages are typically 10–15 minutes. Green Valley is a 25–35 minute I-215 east run. We do not send you across the valley twice in one day unless the listings require it.",
     pins: [
       {
         pin: "Office, Suite 100",
@@ -48,7 +48,7 @@ export const neighborhoodCommutes: Record<string, NeighborhoodCommuteCopy> = {
   },
   "/neighborhoods/summerlin": {
     h3: "Lake Mead Blvd to Pavilion Center, then Scenic Drive — not a Strip table",
-    body: "Most Summerlin streets are 10–15 minutes from Suite 100. We time Palo Verde High School on Pavilion Center Drive before we leave, then add Red Rock Canyon Scenic Drive on the west end of the same loop. Harry Reid International is a Charleston / 215 run from central Summerlin, previously published at about 15 miles and 20 minutes off-peak.",
+    body: "Most Summerlin streets are 10–15 minutes from the office. We time Palo Verde High School on Pavilion Center Drive before we leave, then add Red Rock Canyon Scenic Drive on the west end of the same loop. Harry Reid International is a Charleston / 215 run from central Summerlin, previously published at about 15 miles and 20 minutes off-peak.",
     pins: [
       {
         pin: "9406 W Lake Mead Blvd, Suite 100",
@@ -74,8 +74,8 @@ export const neighborhoodCommutes: Record<string, NeighborhoodCommuteCopy> = {
     ],
   },
   "/neighborhoods/the-ridges": {
-    h3: "Gate-list minutes from Suite 100, then Downtown Summerlin after the ridge",
-    body: "Ridges showings are 15–20 minutes from 9406 W Lake Mead Blvd once the gate list is confirmed. Downtown Summerlin was previously published at 3 miles / about 8 minutes from the gates. Henderson Executive (HND) is the private-aviation pin on this page — 12 miles / about 18 minutes on the prior table — not a copied Strip row.",
+    h3: "Gate-list minutes from the office, then Downtown Summerlin after the ridge",
+    body: "Ridges showings are 15–20 minutes from the office once the gate list is confirmed. Downtown Summerlin was previously published at 3 miles / about 8 minutes from the gates. Henderson Executive (HND) is the private-aviation pin on this page — 12 miles / about 18 minutes on the prior table — not a copied Strip row.",
     pins: [
       {
         pin: "Suite 100 gate-list desk",
@@ -101,7 +101,7 @@ export const neighborhoodCommutes: Record<string, NeighborhoodCommuteCopy> = {
   },
   "/neighborhoods/southern-highlands": {
     h3: "I-15 south block: clubhouse first, then Harry Reid without a valley recross",
-    body: "Southern Highlands is 25–35 minutes via I-15 south from the Lake Mead Blvd office. Once you are on I-15, the prior table put the Strip at about 8 miles / 12 minutes off-peak. Harry Reid International was 10 miles / about 15 minutes. We keep golf-course lots and ridge streets in one south-valley block.",
+    body: "Southern Highlands is 25–35 minutes via I-15 south from the office. Once you are on I-15, the prior table put the Strip at about 8 miles / 12 minutes off-peak. Harry Reid International was 10 miles / about 15 minutes. We keep golf-course lots and ridge streets in one south-valley block.",
     pins: [
       {
         pin: "Lake Mead Blvd office via I-15 south",
@@ -121,13 +121,13 @@ export const neighborhoodCommutes: Record<string, NeighborhoodCommuteCopy> = {
       {
         pin: "Las Vegas Strip via I-15",
         typical: "About 12 min off-peak / 18–25 min rush (8 miles)",
-        why: "Published Strip time once you are already on I-15, not from Suite 100",
+        why: "Published Strip time once you are already on I-15, not from the office",
       },
     ],
   },
   "/neighborhoods/skye-canyon": {
-    h3: "215 northwest: register at Suite 100, then Floyd Lamb before the models",
-    body: "Skye Canyon is 20–25 minutes via the 215 from 9406 W Lake Mead Blvd. Builder registration happens at the office first. Floyd Lamb Park is adjacent (about 5 minutes on the prior table). Centennial Hills is the 5 mile / about 10 minute comparison so you are not mixing two northwest master plans by accident.",
+    h3: "215 northwest: register at the office, then Floyd Lamb before the models",
+    body: "Skye Canyon is 20–25 minutes via the 215 from the office. Builder registration happens at the office first. Floyd Lamb Park is adjacent (about 5 minutes on the prior table). Centennial Hills is the 5 mile / about 10 minute comparison so you are not mixing two northwest master plans by accident.",
     pins: [
       {
         pin: "Suite 100 builder registration",
@@ -152,8 +152,8 @@ export const neighborhoodCommutes: Record<string, NeighborhoodCommuteCopy> = {
     ],
   },
   "/neighborhoods/centennial-hills": {
-    h3: "US-95 from Suite 100 to Centennial Hills Park, then Arbor View minutes",
-    body: "Centennial Hills is 15–20 minutes via US-95 from Suite 100. Downtown Summerlin was previously published at 6 miles / about 12 minutes off-peak from Centennial streets. We add Centennial Hills Park and Centennial Center on the same northwest loop so retail and trail pins are not a separate day.",
+    h3: "US-95 from the office to Centennial Hills Park, then Arbor View minutes",
+    body: "Centennial Hills is 15–20 minutes via US-95 from the office. Downtown Summerlin was previously published at 6 miles / about 12 minutes off-peak from Centennial streets. We add Centennial Hills Park and Centennial Center on the same northwest loop so retail and trail pins are not a separate day.",
     pins: [
       {
         pin: "Suite 100 via US-95",
@@ -179,7 +179,7 @@ export const neighborhoodCommutes: Record<string, NeighborhoodCommuteCopy> = {
   },
   "/neighborhoods/green-valley": {
     h3: "I-215 east to The District, then Green Valley High — not a Summerlin grid",
-    body: "Green Valley is 25–35 minutes via I-215 east from Suite 100. The District at Green Valley Ranch is the tour midpoint. Downtown Henderson was previously published at 3 miles / about 8 minutes. Harry Reid International was 7 miles / about 12 minutes off-peak — closer than the west-valley airport run.",
+    body: "Green Valley is 25–35 minutes via I-215 east from the office. The District at Green Valley Ranch is the tour midpoint. Downtown Henderson was previously published at 3 miles / about 8 minutes. Harry Reid International was 7 miles / about 12 minutes off-peak — closer than the west-valley airport run.",
     pins: [
       {
         pin: "Suite 100 via I-215 east",
@@ -189,7 +189,7 @@ export const neighborhoodCommutes: Record<string, NeighborhoodCommuteCopy> = {
       {
         pin: "The District at Green Valley Ranch",
         typical: "Midpoint of the listing day",
-        why: "Retail pin unique to Green Valley Ranch — meet here or at Suite 100",
+        why: "Retail pin unique to Green Valley Ranch — meet here or at the office",
       },
       {
         pin: "Downtown Henderson / Water Street",
@@ -231,7 +231,7 @@ export const neighborhoodCommutes: Record<string, NeighborhoodCommuteCopy> = {
   },
   "/neighborhoods/inspirada": {
     h3: "South Henderson rec campus first, Green Valley second — one east day",
-    body: "Inspirada is 30–40 minutes from 9406 W Lake Mead Blvd. Tours hit the central park and amenity center, then Green Valley (previously 5 miles / about 10 minutes) if you want 35-year-old trees on the same day. Harry Reid International was 10 miles / about 15 minutes off-peak on the prior Inspirada table.",
+    body: "Inspirada is 30–40 minutes from the office. Tours hit the central park and amenity center, then Green Valley (previously 5 miles / about 10 minutes) if you want 35-year-old trees on the same day. Harry Reid International was 10 miles / about 15 minutes off-peak on the prior Inspirada table.",
     pins: [
       {
         pin: "Suite 100 to Inspirada Town Center",
@@ -257,7 +257,7 @@ export const neighborhoodCommutes: Record<string, NeighborhoodCommuteCopy> = {
   },
   "/neighborhoods/north-las-vegas": {
     h3: "US-95 / I-15 north: Aliante rec first, Craig Road employment second",
-    body: "North Las Vegas is 20–25 minutes via US-95 / I-15 from Suite 100. Aliante recreation is the north anchor. Downtown Las Vegas was previously published at 8 miles / about 15 minutes off-peak. Nellis-area streets can change campus zones — we do not copy a downtown magnet onto this commute.",
+    body: "North Las Vegas is 20–25 minutes via US-95 / I-15 from the office. Aliante recreation is the north anchor. Downtown Las Vegas was previously published at 8 miles / about 15 minutes off-peak. Nellis-area streets can change campus zones — we do not copy a downtown magnet onto this commute.",
     pins: [
       {
         pin: "Suite 100 via US-95 / I-15",

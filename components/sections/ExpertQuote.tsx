@@ -1,6 +1,6 @@
 import CtaActions from "@/components/sections/CtaActions";
 import HeadingPhoto from "@/components/sections/HeadingPhoto";
-import { ctaPhone, nap } from "@/lib/contact";
+
 import { expertQuotes } from "@/lib/expert-quotes";
 import { quotePhotoForPath } from "@/lib/media";
 
@@ -32,9 +32,6 @@ export default function ExpertQuote({ path }: ExpertQuoteProps) {
           — Dr. Jan Duffy
         </cite>
       </blockquote>
-      <p className="text-sm text-slate-600 mb-6 text-center">
-        {nap.shortName} · {nap.fullAddress} · Call or text {ctaPhone.display}.
-      </p>
       <CtaActions variant="onLight" />
     </section>
   );

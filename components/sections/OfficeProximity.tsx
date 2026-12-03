@@ -1,10 +1,4 @@
-import {
-  ctaPhone,
-  googleReviewsUrl,
-  maps,
-  nap,
-  officePhone,
-} from "@/lib/contact";
+import { ctaPhone, googleReviewsUrl, maps } from "@/lib/contact";
 
 type PlaceDrive = {
   place: string;
@@ -81,7 +75,7 @@ const byPath: Record<string, PlaceDrive> = {
   "/55-plus-communities/heritage-stonebridge": {
     place: "Heritage at Stonebridge",
     driveMinutes: "12–18 minutes",
-    note: "The 24/7 gate and Downtown Summerlin retail are a short west-valley hop from Lake Mead Blvd.",
+    note: "The 24/7 gate and Downtown Summerlin retail are a short west-valley hop from the office.",
   },
   "/55-plus-communities/solera-anthem": {
     place: "Solera at Anthem",
@@ -100,13 +94,13 @@ const byPath: Record<string, PlaceDrive> = {
   },
   "/": {
     place: "Las Vegas, Henderson, and Summerlin tours",
-    driveMinutes: "same day from this pin",
+    driveMinutes: "same day from the office",
     note: "Buyer and seller appointments start at the west-valley office, then loop Summerlin first and Henderson second.",
   },
   "/about": {
     place: "an in-person consult with Dr. Jan Duffy",
     driveMinutes: "you are already at the pin",
-    note: "Appointments are held at Suite 100 unless we meet at a listing.",
+    note: "Appointments are held at the office unless we meet at a listing.",
   },
   "/contact": {
     place: "the contact desk",
@@ -116,7 +110,7 @@ const byPath: Record<string, PlaceDrive> = {
   "/google-business": {
     place: "the Google Business Profile address",
     driveMinutes: "this is the Maps pin",
-    note: "Name, address, and office line (702) 500-1955 match the Google listing; call or text for a same-day reply.",
+    note: "Our name, address, and phone match the Google listing; call or text for a same-day reply.",
   },
   "/faq": {
     place: "a live Q&A",
@@ -131,12 +125,12 @@ const byPath: Record<string, PlaceDrive> = {
   "/security-policy": {
     place: "privacy questions",
     driveMinutes: "email or office visit",
-    note: "Data and showing-access questions are handled at Suite 100; we do not collect listing keys by unsecured email.",
+    note: "Data and showing-access questions are handled at the office; we do not collect listing keys by unsecured email.",
   },
   "/listings": {
     place: "live MLS search follow-up",
-    driveMinutes: "same-day tours from this pin",
-    note: "Save the RealScout results, then we sequence Summerlin, Henderson, or 55+ stops from Lake Mead Blvd.",
+    driveMinutes: "same-day tours from the office",
+    note: "Save the RealScout results, then we sequence Summerlin, Henderson, or 55+ stops from the office.",
   },
   "/home-valuation": {
     place: "a CMA review",
@@ -171,17 +165,17 @@ const byPath: Record<string, PlaceDrive> = {
   "/sellers": {
     place: "listing appointment prep",
     driveMinutes: "we come to your house after this brief",
-    note: "Pricing, photos, and marketing are scoped at Suite 100, then we go on-site for the CMA walkthrough.",
+    note: "Pricing, photos, and marketing are scoped at the office, then we go on-site for the CMA walkthrough.",
   },
   "/sellers/move-up": {
     place: "sale-and-purchase timing",
-    driveMinutes: "two stops from this pin",
+    driveMinutes: "two stops from the office",
     note: "We map your current home and your next ZIP so both tours share one west-valley start.",
   },
   "/sellers/downsizing": {
     place: "downsize and 55+ options",
     driveMinutes: "10–15 minutes to Sun City Summerlin",
-    note: "List the larger home first or tour 55+ campuses the same day—both start from Lake Mead Blvd.",
+    note: "List the larger home first or tour 55+ campuses the same day—both start from the office.",
   },
   "/sellers/relocation": {
     place: "outbound sale coordination",
@@ -190,12 +184,12 @@ const byPath: Record<string, PlaceDrive> = {
   },
   "/sellers/divorce-probate": {
     place: "confidential file review",
-    driveMinutes: "by appointment at Suite 100",
+    driveMinutes: "by appointment at the office",
     note: "Court dates, attorney contacts, and showing access are handled here—not in a public lobby conversation.",
   },
   "/relocation": {
     place: "inbound relocation planning",
-    driveMinutes: "tour week from this pin",
+    driveMinutes: "tour week from the office",
     note: "We build a three-day Summerlin-then-Henderson itinerary so you are not crisscrossing the valley.",
   },
   "/investment-properties": {
@@ -211,7 +205,7 @@ const byPath: Record<string, PlaceDrive> = {
   "/why-berkshire-hathaway": {
     place: "brand and representation questions",
     driveMinutes: "on-site",
-    note: "Referral network options and listing marketing samples are shown at Suite 100 before you commit to a listing agreement.",
+    note: "Referral network options and listing marketing samples are shown at the office before you commit to a listing agreement.",
   },
   "/market-insights": {
     place: "market briefing",
@@ -248,48 +242,38 @@ export default function OfficeProximity({ path }: OfficeProximityProps) {
   const row = byPath[path];
   if (!row) return null;
 
+  const linkClass =
+    "inline-flex items-center justify-center min-h-[44px] px-5 py-2 rounded-md border border-slate-300 text-slate-900 font-semibold hover:bg-white";
+
   return (
-    <aside className="max-w-4xl mx-auto mb-16 rounded-xl border border-slate-200 bg-slate-50 p-6 md:p-8">
+    <aside className="max-w-4xl mx-auto mb-16 rounded-2xl border border-blue-200 bg-blue-50/60 p-6 md:p-8">
       <h2 className="text-2xl font-bold text-slate-900 mb-3">
-        Drive time from {nap.street} to {row.place}
+        Plan your drive to {row.place}
       </h2>
-      <p className="text-slate-700 mb-4">
-        Showings start from the office at {nap.fullAddress}. Typical drive to{" "}
-        {row.place} is {row.driveMinutes}. {row.note}
-      </p>
-      <p className="text-sm text-slate-600 mb-4">
-        Office (matches Google Business): {officePhone.display}. Call or text{" "}
-        {ctaPhone.display}. Hours: Mon–Fri 9am–6pm, Sat 10am–4pm, Sunday by
-        appointment.
+      <p className="text-slate-700 mb-6">
+        Typical drive from our west-valley office: {row.driveMinutes}.{" "}
+        {row.note}
       </p>
       <div className="flex flex-col sm:flex-row gap-3">
         <a
           href={ctaPhone.href}
-          className="inline-flex items-center justify-center min-h-[44px] px-4 py-2 rounded-md bg-blue-600 text-white font-semibold hover:bg-blue-700"
+          className="inline-flex items-center justify-center min-h-[44px] px-5 py-2 rounded-md bg-blue-600 text-white font-semibold hover:bg-blue-700"
         >
-          Call {ctaPhone.display}
+          Call Dr. Jan
         </a>
         <a
           href={maps.directionsUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center justify-center min-h-[44px] px-4 py-2 rounded-md border border-slate-300 text-slate-900 font-semibold hover:bg-white"
+          className={linkClass}
         >
           Directions to the office
-        </a>
-        <a
-          href={maps.placeUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="inline-flex items-center justify-center min-h-[44px] px-4 py-2 rounded-md border border-slate-300 text-slate-900 font-semibold hover:bg-white"
-        >
-          Open in Google Maps
         </a>
         <a
           href={googleReviewsUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center justify-center min-h-[44px] px-4 py-2 rounded-md border border-slate-300 text-slate-900 font-semibold hover:bg-white"
+          className={linkClass}
         >
           View Google Reviews
         </a>

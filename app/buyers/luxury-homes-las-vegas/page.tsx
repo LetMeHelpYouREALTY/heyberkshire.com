@@ -9,13 +9,12 @@ import ExpertQuote from "@/components/sections/ExpertQuote";
 import HeadingPhoto from "@/components/sections/HeadingPhoto";
 import BuyerFaqs from "@/components/sections/BuyerFaqs";
 import LeftoverBand from "@/components/sections/LeftoverBand";
-import { nap } from "@/lib/contact";
 
 export const metadata: Metadata = pageMetadata({
   path: "/buyers/luxury-homes-las-vegas",
   title: "Luxury Homes Las Vegas | Dr. Jan Duffy, REALTOR®",
   description:
-    "Las Vegas luxury real estate from $1.2M to $10M+. Guard-gated estates, Strip penthouses, and custom homes. Dr. Jan Duffy provides discrete, expert representation. Call (702) 500-1955.",
+    "Las Vegas luxury real estate from $1.2M to $10M+. Guard-gated estates, Strip penthouses, and custom homes. Dr. Jan Duffy provides discrete, expert representation.",
   keywords: [
     "luxury homes Las Vegas",
     "The Ridges Las Vegas",
@@ -159,12 +158,12 @@ export default function LuxuryHomesPage() {
           {/* CTA */}
           <section className="text-center bg-gradient-to-r from-slate-900 to-slate-800 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              Ridges or MacDonald Highlands first — book the gate block from
-              Suite 100
+              Ridges or MacDonald Highlands first — book the gate block from the
+              office
             </h2>
             <p className="text-xl text-slate-300 mb-8">
-              Call (702) 500-1955. Addresses stay off unsecured threads. 9406 W
-              Lake Mead Blvd, Suite 100 is where the showing clock is written.
+              Addresses stay off unsecured threads. The office is where the
+              showing clock is written.
             </p>
             <CtaActions variant="onDark" bookLabel="Request Private Showing" />
           </section>

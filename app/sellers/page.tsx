@@ -1,7 +1,6 @@
 import RealScoutListings from "@/components/realscout/RealScoutListings";
 import Link from "next/link";
 import {
-  Phone,
   Camera,
   Globe,
   TrendingUp,
@@ -28,7 +27,7 @@ export const metadata: Metadata = pageMetadata({
   path: "/sellers",
   title: "Sell Your Las Vegas Home | Dr. Jan Duffy, REALTOR®",
   description:
-    "Sell your Las Vegas or Henderson home with Dr. Jan Duffy. Free home valuation. World-class marketing priced to recent comps. Call (702) 500-1955.",
+    "Sell your Las Vegas or Henderson home with Dr. Jan Duffy. Free home valuation. World-class marketing priced to recent comps.",
   keywords: [
     "sell home Las Vegas",
     "Las Vegas listing agent",
@@ -195,7 +194,7 @@ export default function SellersPage() {
           {/* CTA */}
           <section className="text-center bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              Bring the address to Suite 100 for a January 2026 comp, not a
+              Bring the address to the office for a January 2026 comp, not a
               portal guess
             </h2>
             <p className="text-xl text-slate-300 mb-8">

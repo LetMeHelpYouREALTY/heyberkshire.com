@@ -1,7 +1,6 @@
 import RealScoutListings from "@/components/realscout/RealScoutListings";
 import Link from "next/link";
 import {
-  Phone,
   MapPin,
   Shield,
   Home as HomeIcon,
@@ -29,7 +28,7 @@ export const metadata: Metadata = pageMetadata({
   title:
     "Heritage at Stonebridge Homes for Sale | Guard-Gated 55+ Summerlin | Dr. Jan Duffy",
   description:
-    "Heritage at Stonebridge - boutique guard-gated 55+ community in Summerlin. Homes from $400K-$750K. Near Downtown Summerlin, Red Rock Canyon. Dr. Jan Duffy. Call (702) 500-1955.",
+    "Heritage at Stonebridge - boutique guard-gated 55+ community in Summerlin. Homes from $400K-$750K. Near Downtown Summerlin, Red Rock Canyon. Dr. Jan Duffy.",
   keywords: [
     "Heritage at Stonebridge homes for sale",
     "Heritage Stonebridge Summerlin",
@@ -141,8 +140,7 @@ export default function HeritageAtStonebridgePage() {
           {/* Location Benefits */}
           <section className="mb-16 bg-slate-50 rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-6 text-center">
-              Downtown Summerlin retail, 12–18 minutes from 9406 W Lake Mead
-              Blvd
+              Downtown Summerlin retail, 12–18 minutes from the office
             </h2>
             <div className="grid md:grid-cols-2 gap-6">
               <div className="bg-white rounded-xl p-6 border border-slate-200">
@@ -212,18 +210,18 @@ export default function HeritageAtStonebridgePage() {
           {/* CTA */}
           <section className="text-center bg-purple-600 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              Get on the Heritage gate list from Suite 100, then Downtown
+              Get on the Heritage gate list from the office, then Downtown
               Summerlin
             </h2>
             <p className="text-xl text-purple-100 mb-8">
-              Heritage sits 10–20 minutes from Suite 100. Tour the staffed gate
+              Heritage sits 10–20 minutes from the office. Tour the staffed gate
               and clubhouse with Dr. Jan Duffy, then Downtown Summerlin if time
               remains.
             </p>
             <CtaActions variant="onDark" />
             <p className="text-purple-200">
-              The Heritage gate is 12–18 minutes from 9406 W Lake Mead Blvd,
-              next to Downtown Summerlin.
+              The Heritage gate is 12–18 minutes from the office, next to
+              Downtown Summerlin.
             </p>
           </section>
         </div>

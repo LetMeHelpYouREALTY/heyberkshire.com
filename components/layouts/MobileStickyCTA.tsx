@@ -13,7 +13,7 @@ export default function MobileStickyCTA() {
           className="flex-1 inline-flex items-center justify-center min-h-[44px] rounded-md bg-blue-600 text-white font-semibold text-sm hover:bg-blue-700"
         >
           <Phone className="h-4 w-4 mr-2" aria-hidden="true" />
-          Call {ctaPhone.display}
+          Call Dr. Jan
         </a>
         <Link
           href="/contact"

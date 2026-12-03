@@ -20,7 +20,7 @@ export const metadata: Metadata = pageMetadata({
   path: "/neighborhoods/inspirada",
   title: "Inspirada Real Estate | Henderson Resort Living",
   description:
-    "Find Inspirada homes with a local expert. Dr. Jan Duffy specializes in Henderson's resort-style community. Median price $525K. Call (702) 500-1955.",
+    "Find Inspirada homes with a local expert. Dr. Jan Duffy specializes in Henderson's resort-style community. Median price $525K.",
   keywords: [
     "Berkshire Hathaway HomeServices Inspirada",
     "Inspirada homes for sale",
@@ -46,7 +46,7 @@ export default function InspiradaPage() {
             <HeadingPhoto path="/neighborhoods/inspirada" />
 
             <p className="text-xl text-slate-600">
-              2,000-acre Henderson campus, 30–40 minutes from Suite 100. $525K
+              2,000-acre Henderson campus, 30–40 minutes from the office. $525K
               median, 23 DOM, 98 listings (January 2026) with Dr. Jan Duffy.
             </p>
             <div className="mt-8">
@@ -104,8 +104,7 @@ export default function InspiradaPage() {
               <p>
                 <strong>Inspirada</strong> is a 2,000-acre Henderson campus.
                 Pools, slides, cabanas, and trail mileage are in the HOA packet.
-                Call (702) 500-1955 from 9406 W Lake Mead Blvd, Suite 100. Do
-                not stack this with a Summerlin gate afternoon.
+                Do not stack this with a Summerlin gate afternoon.
               </p>
               <p>
                 The community's amenity package rivals many resorts. Multiple

@@ -29,7 +29,7 @@ export const metadata: Metadata = pageMetadata({
   path: "/about",
   title: "About Dr. Jan Duffy | Las Vegas REALTOR®",
   description:
-    "Meet Dr. Jan Duffy, your trusted agent. Licensed since 2008 · 35 years in Las Vegas, $127M+ in Dr. Duffy Group career sales, Henderson & Summerlin specialist. Call (702) 500-1955.",
+    "Meet Dr. Jan Duffy, your trusted agent. Licensed since 2008 · 35 years in Las Vegas, $127M+ in Dr. Duffy Group career sales, Henderson & Summerlin specialist.",
   keywords: [
     "Dr. Jan Duffy",
     "Berkshire Hathaway HomeServices agent",
@@ -159,7 +159,7 @@ export default function AboutPage() {
                     resources to deliver exceptional results.
                   </p>
                   <p>
-                    Files start at Suite 100. Square-footage tours, listing
+                    Files start at the office. Square-footage tours, listing
                     APNs, 55+ occupancy packets, and California inbound nets get
                     the same dated CMA. Real estate is a walkthrough and a
                     number, not a caption.
@@ -324,8 +324,8 @@ export default function AboutPage() {
               Appointments at 9406 W Lake Mead Blvd
             </h2>
             <p className="text-slate-300 text-center max-w-3xl mx-auto mb-8">
-              Appointments start at Suite 100. Call or text (702) 500-1955, the
-              same line listed on Google.
+              Appointments start at the office. Call or text Dr. Jan, the same
+              line listed on Google.
             </p>
             <div className="grid md:grid-cols-3 gap-8 mb-8">
               <div className="text-center">
@@ -361,7 +361,7 @@ export default function AboutPage() {
                 </h3>
                 <p className="text-slate-300 text-sm">
                   We review HOA packets and commute minutes at the desk before
-                  we drive. Call (702) 500-1955.
+                  we drive.
                 </p>
               </div>
             </div>
@@ -370,14 +370,14 @@ export default function AboutPage() {
           {/* Areas Served */}
           <section className="mb-16 max-w-6xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-4 text-center">
-              The Ridges, Summerlin, Henderson, NLV — commute minutes from Suite
-              100
+              The Ridges, Summerlin, Henderson, NLV — commute minutes from the
+              office
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
               Files start at 9406 W Lake Mead Blvd, Suite 100. Summerlin is
               10–15 minutes. The Ridges gate is 15–20. Henderson is 25–35 via
               I-215 east. North Las Vegas new construction is a separate
-              afternoon. Call (702) 500-1955.
+              afternoon.
             </p>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
               {areasServed.map((area) => (
@@ -404,7 +404,7 @@ export default function AboutPage() {
           {/* Client Testimonials */}
           <section className="mb-16 max-w-5xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-4 text-center">
-              Google Reviews on the Suite 100 pin
+              Google Reviews on the office pin
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
               5.0 stars across 50 reviews on{" "}

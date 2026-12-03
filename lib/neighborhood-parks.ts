@@ -27,7 +27,7 @@ export const neighborhoodParks: Record<string, NeighborhoodParkCopy> = {
     pins: [
       {
         name: "Centennial Hills Park",
-        note: "About 120 acres: sports fields, playground, skate park, dog park. First rec stop from 9406 W Lake Mead Blvd on a Centennial Hills day.",
+        note: "About 120 acres: sports fields, playground, skate park, dog park. First rec stop from the office on a Centennial Hills day.",
       },
       {
         name: "Centennial Hills YMCA",
@@ -39,7 +39,7 @@ export const neighborhoodParks: Record<string, NeighborhoodParkCopy> = {
       },
       {
         name: "Angel Park Golf Club",
-        note: "Two public courses, 36 holes, on the west-valley side toward Summerlin. Call (702) 500-1955 to sequence golf vs the 120-acre park.",
+        note: "Two public courses, 36 holes, on the west-valley side toward Summerlin. Call the office to sequence golf vs the 120-acre park.",
       },
     ],
   },
@@ -49,7 +49,7 @@ export const neighborhoodParks: Record<string, NeighborhoodParkCopy> = {
     pins: [
       {
         name: "Exploration Peak Park",
-        note: "About 120 acres. Summit trail with Strip and mountain views. First stop from Suite 100 on a Mountains Edge day.",
+        note: "About 120 acres. Summit trail with Strip and mountain views. First stop from the office on a Mountains Edge day.",
       },
       {
         name: "Mountains Edge Regional Park",
@@ -61,7 +61,7 @@ export const neighborhoodParks: Record<string, NeighborhoodParkCopy> = {
       },
       {
         name: "Rhodes Ranch Golf Club",
-        note: "Public golf near the southwest plat. Southern Highlands Golf Club is a separate I-15 add-on. Call (702) 500-1955.",
+        note: "Public golf near the southwest plat. Southern Highlands Golf Club is a separate I-15 add-on.",
       },
     ],
   },

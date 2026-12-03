@@ -1,11 +1,9 @@
 import RealScoutListings from "@/components/realscout/RealScoutListings";
 import Link from "next/link";
 import {
-  Phone,
   Waves,
   Mountain,
   Home as HomeIcon,
-  Star,
   Dumbbell,
   CheckCircle,
 } from "lucide-react";
@@ -25,7 +23,7 @@ export const metadata: Metadata = pageMetadata({
   path: "/55-plus-communities/del-webb-lake-las-vegas",
   title: "Del Webb at Lake Las Vegas Homes | Dr. Jan Duffy, REALTOR®",
   description:
-    "Lakefront 55+ living at Del Webb Lake Las Vegas. Homes from $400K-$900K. Resort amenities, stunning lake and mountain views. Dr. Jan Duffy. Call (702) 500-1955.",
+    "Lakefront 55+ living at Del Webb Lake Las Vegas. Homes from $400K-$900K. Resort amenities, stunning lake and mountain views. Dr. Jan Duffy.",
   keywords: [
     "Del Webb Lake Las Vegas",
     "Lake Las Vegas 55 plus",
@@ -75,14 +73,13 @@ export default function DelWebbLakeLasVegasPage() {
             <div className="prose prose-lg max-w-none text-slate-700">
               <h2 className="text-3xl font-bold text-slate-900 mb-6">
                 1,800+ homes, pickleball, and a 320-acre lake — 35–45 minutes
-                from Suite 100
+                from the office
               </h2>
               <p>
                 <strong>Del Webb at Lake Las Vegas</strong> is a 2016-to-present
                 55+ campus on Lake Las Vegas. Occupancy rules are reviewed at
-                9406 W Lake Mead Blvd, Suite 100 before the Henderson drive.
-                Call (702) 500-1955. Do not stack this with a Summerlin 55+
-                morning.
+                the office before the Henderson drive. Do not stack this with a
+                Summerlin 55+ morning.
               </p>
               <p>
                 Open floor plans, fitness, pools, and pickleball sit on this

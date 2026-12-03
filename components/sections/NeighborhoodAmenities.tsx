@@ -1,5 +1,5 @@
 import HeadingPhoto from "@/components/sections/HeadingPhoto";
-import { ctaPhone, nap } from "@/lib/contact";
+
 import { amenityPhotoForPath } from "@/lib/media";
 import { neighborhoodAmenities } from "@/lib/neighborhood-amenities";
 
@@ -32,9 +32,6 @@ export default function NeighborhoodAmenities({
             </li>
           ))}
         </ul>
-        <p className="text-slate-600 text-sm">
-          {nap.shortName} · {nap.fullAddress} · Call or text {ctaPhone.display}.
-        </p>
       </div>
     </div>
   );
