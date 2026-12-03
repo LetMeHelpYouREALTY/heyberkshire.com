@@ -34,8 +34,12 @@ const copyFiles = [
 describe("entity graph", () => {
   it("is identical for every host and anchored on the hub", () => {
     const a = JSON.stringify(buildEntityGraph());
-    expect(JSON.stringify(buildSiteNodes("heyberkshire.com").slice(0, 3))).toBe(a);
-    expect(JSON.stringify(buildSiteNodes("mesquiteestates.com").slice(0, 3))).toBe(a);
+    expect(JSON.stringify(buildSiteNodes("heyberkshire.com").slice(0, 3))).toBe(
+      a,
+    );
+    expect(
+      JSON.stringify(buildSiteNodes("mesquiteestates.com").slice(0, 3)),
+    ).toBe(a);
     for (const id of Object.values(entityIds)) {
       expect(id.startsWith(`${HUB_ORIGIN}/#`)).toBe(true);
     }
@@ -49,12 +53,18 @@ describe("entity graph", () => {
     expect(agent.sameAs).toEqual(personSameAs());
     expect(personSameAs().some((u) => u.includes("realtor.com"))).toBe(true);
     expect(personSameAs().some((u) => u.includes("bhhs"))).toBe(true);
+    expect(personSameAs()).toContain(
+      "https://www.zillow.com/profile/DrJanDuffy",
+    );
   });
 
   it("links location branches to the hub organization", () => {
     const location = findGbpLocation("Centennial Hills");
     expect(location).toBeDefined();
-    const node = buildLocationNode(location!, "https://www.centennialhillshomesforsale.com");
+    const node = buildLocationNode(
+      location!,
+      "https://www.centennialhillshomesforsale.com",
+    );
     expect(node.parentOrganization).toEqual({ "@id": entityIds.organization });
     expect(node.telephone).toBe("+17029031952");
   });
@@ -77,9 +87,13 @@ describe("domain network", () => {
 
   it("redirects never point at another redirect or a GBP duplicate", () => {
     const redirecting = new Set(
-      domainNetwork.filter((e) => e.role.startsWith("redirect")).map((e) => e.domain),
+      domainNetwork
+        .filter((e) => e.role.startsWith("redirect"))
+        .map((e) => e.domain),
     );
-    for (const entry of domainNetwork.filter((e) => e.role.startsWith("redirect"))) {
+    for (const entry of domainNetwork.filter((e) =>
+      e.role.startsWith("redirect"),
+    )) {
       const host = new URL(entry.target!).hostname.replace(/^www\./, "");
       expect(redirecting.has(host)).toBe(false);
       expect(host).not.toBe(entry.domain);
@@ -111,8 +125,12 @@ describe("bio facts do not drift", () => {
   it("states one start year and one volume figure", () => {
     for (const file of files) {
       const text = readFileSync(file, "utf8");
-      expect(text, file).not.toMatch(/(licensed|real estate) since (?!2008)\d{4}/i);
-      for (const m of text.matchAll(/\$(\d+)M\+ in (?:Dr\. Duffy )?(?:Group )?career/gi)) {
+      expect(text, file).not.toMatch(
+        /(licensed|real estate) since (?!2008)\d{4}/i,
+      );
+      for (const m of text.matchAll(
+        /\$(\d+)M\+ in (?:Dr\. Duffy )?(?:Group )?career/gi,
+      )) {
         expect(m[1], file).toBe("127");
       }
     }

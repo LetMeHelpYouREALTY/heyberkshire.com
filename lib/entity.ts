@@ -30,11 +30,7 @@ export const BHHS_PROFILE_URL =
 export const BHHS_NEVADA_PROFILE_URL =
   "https://www.bhhsnv.com/real-estate-agent/4986/a1-dr-jan-duffy";
 
-/**
- * UNKNOWN: Dr. Duffy's Zillow agent profile URL is not in the repo and could
- * not be confirmed by search. Set it here and it is emitted everywhere.
- */
-export const ZILLOW_PROFILE_URL: string | undefined = undefined;
+export const ZILLOW_PROFILE_URL = "https://www.zillow.com/profile/DrJanDuffy";
 
 /** Profiles of the person, in a stable order. Falsy entries are dropped. */
 export function personSameAs(): string[] {
