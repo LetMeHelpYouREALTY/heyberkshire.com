@@ -26,7 +26,9 @@ for (const [, domain, target] of source.matchAll(entryPattern)) {
     redirects: [
       {
         source: "/:path*",
-        has: [{ type: "host", value: `(www\\.)?${domain.replace(/\./g, "\\.")}` }],
+        has: [
+          { type: "host", value: `(www\\.)?${domain.replace(/\./g, "\\.")}` },
+        ],
         destination: target,
         permanent: true,
       },
