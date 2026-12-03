@@ -190,9 +190,9 @@ export default function RelocationPage() {
           <LeftoverBand path="/sellers/relocation" slot={2} />
 
           {/* Timeline Options */}
-          <section className="mb-16 bg-slate-50 rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
+          <section className="mb-16 bg-ivory rounded-sm p-8 md:p-12 max-w-5xl mx-auto">
             <div className="grid md:grid-cols-3 gap-6">
-              <div className="bg-white rounded-xl p-6 border border-slate-200">
+              <div className="bg-white rounded-sm p-6 border border-slate-200">
                 <div className="flex items-center mb-4">
                   <Clock className="h-6 w-6 text-red-600 mr-2" />
                   <h3 className="font-bold text-slate-900">
@@ -210,7 +210,7 @@ export default function RelocationPage() {
                 </ul>
               </div>
 
-              <div className="bg-white rounded-xl p-6 border border-slate-200">
+              <div className="bg-white rounded-sm p-6 border border-slate-200">
                 <div className="flex items-center mb-4">
                   <Calendar className="h-6 w-6 text-amber-600 mr-2" />
                   <h3 className="font-bold text-slate-900">
@@ -228,7 +228,7 @@ export default function RelocationPage() {
                 </ul>
               </div>
 
-              <div className="bg-white rounded-xl p-6 border border-slate-200">
+              <div className="bg-white rounded-sm p-6 border border-slate-200">
                 <div className="flex items-center mb-4">
                   <Briefcase className="h-6 w-6 text-green-600 mr-2" />
                   <h3 className="font-bold text-slate-900">
@@ -250,7 +250,7 @@ export default function RelocationPage() {
 
           {/* Corporate Relocation */}
           <section className="mb-16 max-w-5xl mx-auto">
-            <div className="bg-blue-50 border border-blue-200 rounded-xl p-8">
+            <div className="bg-blue-50 border border-blue-200 rounded-sm p-8">
               <div className="flex items-center mb-4">
                 <Briefcase className="h-6 w-6 text-blue-600 mr-2" />
                 <h3 className="font-bold text-xl text-slate-900">
@@ -346,7 +346,7 @@ export default function RelocationPage() {
               ].map((dest) => (
                 <div
                   key={dest.city}
-                  className="bg-white border border-slate-200 rounded-xl p-6"
+                  className="bg-white border border-slate-200 rounded-sm p-6"
                 >
                   <h3 className="font-bold text-slate-900 mb-2">{dest.city}</h3>
                   <p className="text-slate-600 text-sm mb-3">{dest.insight}</p>
@@ -361,13 +361,13 @@ export default function RelocationPage() {
           <LeftoverBand path="/sellers/relocation" slot={4} />
 
           {/* The Relocation Process */}
-          <section className="mb-16 bg-slate-50 rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
+          <section className="mb-16 bg-ivory rounded-sm p-8 md:p-12 max-w-5xl mx-auto">
             <div className="space-y-6">
               <div className="flex items-start">
                 <div className="bg-blue-600 text-white w-10 h-10 rounded-full flex items-center justify-center font-bold mr-4 flex-shrink-0">
                   1
                 </div>
-                <div className="bg-white border border-slate-200 rounded-xl p-6 flex-grow">
+                <div className="bg-white border border-slate-200 rounded-sm p-6 flex-grow">
                   <h3 className="font-bold text-slate-900 mb-2">
                     Initial Consultation
                   </h3>
@@ -382,7 +382,7 @@ export default function RelocationPage() {
                 <div className="bg-blue-600 text-white w-10 h-10 rounded-full flex items-center justify-center font-bold mr-4 flex-shrink-0">
                   2
                 </div>
-                <div className="bg-white border border-slate-200 rounded-xl p-6 flex-grow">
+                <div className="bg-white border border-slate-200 rounded-sm p-6 flex-grow">
                   <h3 className="font-bold text-slate-900 mb-2">
                     Destination Agent Connection
                   </h3>
@@ -397,7 +397,7 @@ export default function RelocationPage() {
                 <div className="bg-blue-600 text-white w-10 h-10 rounded-full flex items-center justify-center font-bold mr-4 flex-shrink-0">
                   3
                 </div>
-                <div className="bg-white border border-slate-200 rounded-xl p-6 flex-grow">
+                <div className="bg-white border border-slate-200 rounded-sm p-6 flex-grow">
                   <h3 className="font-bold text-slate-900 mb-2">
                     Las Vegas Home Preparation
                   </h3>
@@ -412,7 +412,7 @@ export default function RelocationPage() {
                 <div className="bg-blue-600 text-white w-10 h-10 rounded-full flex items-center justify-center font-bold mr-4 flex-shrink-0">
                   4
                 </div>
-                <div className="bg-white border border-slate-200 rounded-xl p-6 flex-grow">
+                <div className="bg-white border border-slate-200 rounded-sm p-6 flex-grow">
                   <h3 className="font-bold text-slate-900 mb-2">
                     Coordinated Sale & Purchase
                   </h3>
@@ -427,7 +427,7 @@ export default function RelocationPage() {
                 <div className="bg-blue-600 text-white w-10 h-10 rounded-full flex items-center justify-center font-bold mr-4 flex-shrink-0">
                   5
                 </div>
-                <div className="bg-white border border-slate-200 rounded-xl p-6 flex-grow">
+                <div className="bg-white border border-slate-200 rounded-sm p-6 flex-grow">
                   <h3 className="font-bold text-slate-900 mb-2">
                     Remote Closing
                   </h3>
@@ -446,7 +446,7 @@ export default function RelocationPage() {
 
           {/* Coming TO Las Vegas */}
           <section className="mb-16 max-w-5xl mx-auto">
-            <div className="bg-green-50 border border-green-200 rounded-xl p-8">
+            <div className="bg-green-50 border border-green-200 rounded-sm p-8">
               <p className="text-slate-700 mb-4">
                 If you're moving TO Las Vegas from another city, Dr. Jan
                 welcomes referrals from agents nationwide. She provides:
@@ -494,7 +494,7 @@ export default function RelocationPage() {
           <ExpertQuote path="/sellers/relocation" />
 
           {/* CTA */}
-          <section className="text-center bg-blue-600 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
+          <section className="text-center bg-blue-600 text-white rounded-sm p-8 md:p-12 max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
               Call the office — listing window on this file, not a slogan
             </h2>

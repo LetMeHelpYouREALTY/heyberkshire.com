@@ -101,7 +101,7 @@ export default function SunCityAliantePage() {
           <UniqueInterior path="/55-plus-communities/sun-city-aliante" />
 
           {/* Quick Stats */}
-          <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
+          <section className="mb-16 bg-blue-900 text-white rounded-sm p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-2xl font-bold mb-8 text-center">
               2,800+ Homes, $140–$175 HOA, $280K–$550K Band — Stats Before the
               North Loop
@@ -137,13 +137,13 @@ export default function SunCityAliantePage() {
           <FiftyFiveAmenities path="/55-plus-communities/sun-city-aliante" />
 
           {/* Location Benefits */}
-          <section className="mb-16 bg-slate-50 rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
+          <section className="mb-16 bg-ivory rounded-sm p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-6 text-center">
               Aliante Casino, I-215, and Harry Reid International (LAS) from
               this North Campus
             </h2>
             <div className="grid md:grid-cols-2 gap-6">
-              <div className="bg-white rounded-xl p-6 border border-slate-200">
+              <div className="bg-white rounded-sm p-6 border border-slate-200">
                 <div className="flex items-start">
                   <Car className="h-6 w-6 text-blue-600 mr-3 flex-shrink-0" />
                   <div>
@@ -157,7 +157,7 @@ export default function SunCityAliantePage() {
                   </div>
                 </div>
               </div>
-              <div className="bg-white rounded-xl p-6 border border-slate-200">
+              <div className="bg-white rounded-sm p-6 border border-slate-200">
                 <div className="flex items-start">
                   <MapPin className="h-6 w-6 text-blue-600 mr-3 flex-shrink-0" />
                   <div>
@@ -171,7 +171,7 @@ export default function SunCityAliantePage() {
                   </div>
                 </div>
               </div>
-              <div className="bg-white rounded-xl p-6 border border-slate-200">
+              <div className="bg-white rounded-sm p-6 border border-slate-200">
                 <div className="flex items-start">
                   <DollarSign className="h-6 w-6 text-blue-600 mr-3 flex-shrink-0" />
                   <div>
@@ -185,7 +185,7 @@ export default function SunCityAliantePage() {
                   </div>
                 </div>
               </div>
-              <div className="bg-white rounded-xl p-6 border border-slate-200">
+              <div className="bg-white rounded-sm p-6 border border-slate-200">
                 <div className="flex items-start">
                   <TrendingUp className="h-6 w-6 text-blue-600 mr-3 flex-shrink-0" />
                   <div>
@@ -208,7 +208,7 @@ export default function SunCityAliantePage() {
           <FiftyFiveFaqs path="/55-plus-communities/sun-city-aliante" />
 
           {/* CTA */}
-          <section className="text-center bg-green-600 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
+          <section className="text-center bg-green-600 text-white rounded-sm p-8 md:p-12 max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
               Sun City Aliante rec sits on the north loop with North Vista
               Hospital

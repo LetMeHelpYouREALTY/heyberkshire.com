@@ -135,7 +135,7 @@ export default function BuyersPage() {
           </div>
 
           {/* Value Prop */}
-          <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
+          <section className="mb-16 bg-blue-900 text-white rounded-sm p-8 md:p-12 max-w-5xl mx-auto">
             <div className="grid md:grid-cols-2 gap-8 items-center">
               <div>
                 <h2 className="text-3xl font-bold mb-4">
@@ -163,7 +163,7 @@ export default function BuyersPage() {
                   ))}
                 </ul>
               </div>
-              <div className="bg-slate-800 rounded-lg p-8 text-center">
+              <div className="bg-slate-800 rounded-sm p-8 text-center">
                 <Shield className="h-16 w-16 text-blue-400 mx-auto mb-4" />
                 <p className="text-2xl font-bold mb-2">
                   Your Agent, Your Advocate
@@ -184,7 +184,7 @@ export default function BuyersPage() {
           <ProcessSteps path="/buyers" />
 
           {/* Neighborhood Guide */}
-          <section className="mb-16 bg-slate-50 rounded-2xl p-8 md:p-12 max-w-6xl mx-auto">
+          <section className="mb-16 bg-ivory rounded-sm p-8 md:p-12 max-w-6xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-4 text-center">
               January 2026 medians by village — then we time the drive from the
               office
@@ -198,7 +198,7 @@ export default function BuyersPage() {
               {neighborhoods.map((neighborhood) => (
                 <div
                   key={neighborhood.name}
-                  className="bg-white rounded-lg p-4 border border-slate-200"
+                  className="bg-white rounded-sm p-4 border border-slate-200"
                 >
                   <div className="flex justify-between items-center mb-2">
                     <h3 className="font-bold text-slate-900">
@@ -238,7 +238,7 @@ export default function BuyersPage() {
             <div className="grid md:grid-cols-3 gap-6">
               <Link
                 href="/buyers/california-relocator"
-                className="bg-white border border-slate-200 rounded-xl p-6 hover:shadow-lg transition-shadow group"
+                className="bg-white border border-slate-200 rounded-sm p-6 hover:shadow-lg transition-shadow group"
               >
                 <div className="text-3xl mb-4">🌴</div>
                 <h3 className="font-bold text-lg text-slate-900 mb-2 group-hover:text-blue-600">
@@ -255,7 +255,7 @@ export default function BuyersPage() {
               </Link>
               <Link
                 href="/buyers/first-time-buyers"
-                className="bg-white border border-slate-200 rounded-xl p-6 hover:shadow-lg transition-shadow group"
+                className="bg-white border border-slate-200 rounded-sm p-6 hover:shadow-lg transition-shadow group"
               >
                 <div className="text-3xl mb-4">🔑</div>
                 <h3 className="font-bold text-lg text-slate-900 mb-2 group-hover:text-blue-600">
@@ -272,7 +272,7 @@ export default function BuyersPage() {
               </Link>
               <Link
                 href="/buyers/luxury-homes-las-vegas"
-                className="bg-white border border-slate-200 rounded-xl p-6 hover:shadow-lg transition-shadow group"
+                className="bg-white border border-slate-200 rounded-sm p-6 hover:shadow-lg transition-shadow group"
               >
                 <div className="text-3xl mb-4">💎</div>
                 <h3 className="font-bold text-lg text-slate-900 mb-2 group-hover:text-blue-600">
@@ -356,7 +356,7 @@ export default function BuyersPage() {
           <BuyerFaqs path="/buyers" />
 
           {/* CTA */}
-          <section className="text-center bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
+          <section className="text-center bg-blue-900 text-white rounded-sm p-8 md:p-12 max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
               Register as buyer agent at the office before any model
             </h2>

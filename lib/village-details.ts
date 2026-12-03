@@ -20,7 +20,7 @@ export const villageDetails: Record<string, VillageDetailCopy[]> = {
   "/neighborhoods/the-ridges": [
     {
       h3: "Bear's Best, Falcon Ridge, Azure, Talon Ridge, Silver Ridge, Eagle Hills",
-      body: "Six named villages sit on the Ridges gate sheet. We confirm which village is on the appointment before we leave Suite 100 — 15–20 minutes to the guardhouse. List prices on this page are January 2026 bands, not a live quote.",
+      body: "Six named villages sit on the Ridges gate sheet. We confirm which village is on the appointment before we leave the office — 15–20 minutes to the guardhouse. List prices on this page are January 2026 bands, not a live quote.",
       pins: [
         {
           name: "Bear's Best",

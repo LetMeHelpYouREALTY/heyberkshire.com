@@ -34,7 +34,7 @@ export default function ProcessSteps({ path, slot = 0 }: ProcessStepsProps) {
         {copy.steps.map((step, index) => (
           <div
             key={step.title}
-            className="flex gap-6 items-start bg-white border border-slate-200 rounded-lg p-6"
+            className="flex gap-6 items-start bg-white border border-slate-200 rounded-sm p-6"
           >
             <div className="flex-shrink-0">
               <span className="bg-blue-600 text-white text-sm font-bold px-3 py-1 rounded-full inline-flex min-w-[4.5rem] justify-center">

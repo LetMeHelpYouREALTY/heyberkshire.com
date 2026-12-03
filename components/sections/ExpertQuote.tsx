@@ -26,7 +26,7 @@ export default function ExpertQuote({ path }: ExpertQuoteProps) {
         photo={quotePhotoForPath(path)}
         priority
       />
-      <blockquote className="bg-blue-50 border-l-4 border-blue-600 rounded-r-xl p-8 mb-6">
+      <blockquote className="bg-blue-50 border-l-4 border-gold-400 rounded-r-xl p-8 mb-6">
         <p className="text-lg text-slate-700 mb-4">“{copy.quote}”</p>
         <cite className="text-slate-900 font-semibold not-italic">
           — Dr. Jan Duffy

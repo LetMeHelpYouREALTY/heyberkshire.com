@@ -75,7 +75,7 @@ export default function SecurityPolicyPage() {
           {/* Security Measures */}
           <section className="mb-12">
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-              <div className="bg-gray-50 p-6 rounded-lg">
+              <div className="bg-gray-50 p-6 rounded-sm">
                 <h3 className="font-semibold text-gray-900 mb-2">
                   🛡️ Protection
                 </h3>
@@ -88,7 +88,7 @@ export default function SecurityPolicyPage() {
                 </ul>
               </div>
 
-              <div className="bg-gray-50 p-6 rounded-lg">
+              <div className="bg-gray-50 p-6 rounded-sm">
                 <h3 className="font-semibold text-gray-900 mb-2">
                   📊 Monitoring
                 </h3>
@@ -101,7 +101,7 @@ export default function SecurityPolicyPage() {
                 </ul>
               </div>
 
-              <div className="bg-gray-50 p-6 rounded-lg">
+              <div className="bg-gray-50 p-6 rounded-sm">
                 <h3 className="font-semibold text-gray-900 mb-2">
                   🔐 Data Protection
                 </h3>
@@ -114,7 +114,7 @@ export default function SecurityPolicyPage() {
                 </ul>
               </div>
 
-              <div className="bg-gray-50 p-6 rounded-lg">
+              <div className="bg-gray-50 p-6 rounded-sm">
                 <h3 className="font-semibold text-gray-900 mb-2">
                   ✅ Compliance
                 </h3>
@@ -210,7 +210,7 @@ export default function SecurityPolicyPage() {
             <p className="text-gray-700 mb-4">
               For general questions about lockbox access and this URL:
             </p>
-            <div className="bg-gray-100 p-6 rounded-lg">
+            <div className="bg-gray-100 p-6 rounded-sm">
               <p className="mb-2">
                 <strong>Dr. Jan Duffy</strong>
               </p>

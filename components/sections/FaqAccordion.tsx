@@ -22,7 +22,7 @@ export default function FaqAccordion({
         return (
           <details
             key={question}
-            className="bg-white border border-slate-200 rounded-lg p-6 group"
+            className="bg-white border border-slate-200 rounded-sm p-6 group"
           >
             <summary className="font-bold text-slate-900 cursor-pointer list-none flex items-center justify-between gap-4 min-h-[44px]">
               {question}

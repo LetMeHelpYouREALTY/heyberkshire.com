@@ -65,7 +65,7 @@ export default function DownsizingPage() {
 
           <section className="mb-16 max-w-5xl mx-auto">
             <div className="grid md:grid-cols-3 gap-6">
-              <div className="bg-white border border-slate-200 rounded-xl p-6">
+              <div className="bg-white border border-slate-200 rounded-sm p-6">
                 <div className="bg-amber-100 w-12 h-12 rounded-full flex items-center justify-center mb-4">
                   <Sun className="h-6 w-6 text-amber-600" />
                 </div>
@@ -86,7 +86,7 @@ export default function DownsizingPage() {
                 </Link>
               </div>
 
-              <div className="bg-white border border-slate-200 rounded-xl p-6">
+              <div className="bg-white border border-slate-200 rounded-sm p-6">
                 <div className="bg-blue-100 w-12 h-12 rounded-full flex items-center justify-center mb-4">
                   <HomeIcon className="h-6 w-6 text-blue-600" />
                 </div>
@@ -107,7 +107,7 @@ export default function DownsizingPage() {
                 </Link>
               </div>
 
-              <div className="bg-white border border-slate-200 rounded-xl p-6">
+              <div className="bg-white border border-slate-200 rounded-sm p-6">
                 <div className="bg-purple-100 w-12 h-12 rounded-full flex items-center justify-center mb-4">
                   <Shield className="h-6 w-6 text-purple-600" />
                 </div>
@@ -131,7 +131,7 @@ export default function DownsizingPage() {
           </section>
 
           {/* Dual Transaction Expertise */}
-          <section className="mb-16 bg-slate-50 rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
+          <section className="mb-16 bg-ivory rounded-sm p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-6 text-center">
               Sale file and next-home file share one the office clock
             </h2>
@@ -205,7 +205,7 @@ export default function DownsizingPage() {
 
           {/* Emotional Support */}
           <section className="mb-16 max-w-4xl mx-auto">
-            <div className="bg-blue-50 border-l-4 border-blue-600 rounded-r-xl p-8">
+            <div className="bg-blue-50 border-l-4 border-gold-400 rounded-r-xl p-8">
               <div className="flex items-center mb-4">
                 <Heart className="h-6 w-6 text-blue-600 mr-2" />
                 <h3 className="font-bold text-lg text-slate-900">
@@ -239,8 +239,8 @@ export default function DownsizingPage() {
               campus.
             </p>
             <div className="overflow-x-auto">
-              <table className="w-full bg-white border border-slate-200 rounded-lg">
-                <thead className="bg-slate-50">
+              <table className="w-full bg-white border border-slate-200 rounded-sm">
+                <thead className="bg-ivory">
                   <tr>
                     <th className="px-4 py-3 text-left text-sm font-semibold text-slate-900">
                       Community
@@ -291,7 +291,7 @@ export default function DownsizingPage() {
                   ].map((community, index) => (
                     <tr
                       key={community.name}
-                      className={index % 2 === 0 ? "bg-white" : "bg-slate-50"}
+                      className={index % 2 === 0 ? "bg-white" : "bg-ivory"}
                     >
                       <td className="px-4 py-3 font-medium text-slate-900">
                         {community.name}
@@ -322,7 +322,7 @@ export default function DownsizingPage() {
 
           <LeftoverBand path="/sellers/downsizing" slot={2} />
 
-          <section className="mb-16 bg-slate-50 rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
+          <section className="mb-16 bg-ivory rounded-sm p-8 md:p-12 max-w-5xl mx-auto">
             <div className="grid md:grid-cols-2 gap-8">
               <div>
                 <h3 className="font-bold text-lg text-slate-900 mb-4">
@@ -397,7 +397,7 @@ export default function DownsizingPage() {
                 <div className="bg-blue-600 text-white w-10 h-10 rounded-full flex items-center justify-center font-bold mr-4 flex-shrink-0">
                   1
                 </div>
-                <div className="bg-white border border-slate-200 rounded-xl p-6 flex-grow">
+                <div className="bg-white border border-slate-200 rounded-sm p-6 flex-grow">
                   <h3 className="font-bold text-slate-900 mb-2">
                     Discovery Conversation
                   </h3>
@@ -413,7 +413,7 @@ export default function DownsizingPage() {
                 <div className="bg-blue-600 text-white w-10 h-10 rounded-full flex items-center justify-center font-bold mr-4 flex-shrink-0">
                   2
                 </div>
-                <div className="bg-white border border-slate-200 rounded-xl p-6 flex-grow">
+                <div className="bg-white border border-slate-200 rounded-sm p-6 flex-grow">
                   <h3 className="font-bold text-slate-900 mb-2">
                     Equity Analysis & Options Review
                   </h3>
@@ -430,7 +430,7 @@ export default function DownsizingPage() {
                 <div className="bg-blue-600 text-white w-10 h-10 rounded-full flex items-center justify-center font-bold mr-4 flex-shrink-0">
                   3
                 </div>
-                <div className="bg-white border border-slate-200 rounded-xl p-6 flex-grow">
+                <div className="bg-white border border-slate-200 rounded-sm p-6 flex-grow">
                   <h3 className="font-bold text-slate-900 mb-2">
                     Tour & Compare
                   </h3>
@@ -446,7 +446,7 @@ export default function DownsizingPage() {
                 <div className="bg-blue-600 text-white w-10 h-10 rounded-full flex items-center justify-center font-bold mr-4 flex-shrink-0">
                   4
                 </div>
-                <div className="bg-white border border-slate-200 rounded-xl p-6 flex-grow">
+                <div className="bg-white border border-slate-200 rounded-sm p-6 flex-grow">
                   <h3 className="font-bold text-slate-900 mb-2">
                     Coordinated Transaction
                   </h3>
@@ -466,7 +466,7 @@ export default function DownsizingPage() {
           <ExpertQuote path="/sellers/downsizing" />
 
           {/* CTA */}
-          <section className="text-center bg-blue-600 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
+          <section className="text-center bg-blue-600 text-white rounded-sm p-8 md:p-12 max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
               Bring the APN to the office — then one 55+ rec campus
             </h2>

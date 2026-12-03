@@ -55,7 +55,7 @@ export default function HeadingPhoto({
 
   return (
     <figure
-      className={`relative w-full overflow-hidden rounded-xl mb-8 ${heightClass} ${className}`.trim()}
+      className={`relative w-full overflow-hidden rounded-sm mb-8 ${heightClass} ${className}`.trim()}
     >
       <HeadingStill asset={asset} isH1={isH1} priority={priority} />
     </figure>

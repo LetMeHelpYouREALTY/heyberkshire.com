@@ -154,7 +154,7 @@ export default function ServicesPage() {
                 <Link
                   key={type.href}
                   href={type.href}
-                  className="bg-white border border-slate-200 rounded-lg p-6 hover:shadow-lg hover:border-blue-300 transition-all group"
+                  className="bg-white border border-slate-200 rounded-sm p-6 hover:shadow-lg hover:border-blue-300 transition-all group"
                 >
                   <h3 className="font-bold text-slate-900 mb-2 group-hover:text-blue-600">
                     {type.title}
@@ -187,7 +187,7 @@ export default function ServicesPage() {
                 <Link
                   key={type.href}
                   href={type.href}
-                  className="bg-white border border-slate-200 rounded-lg p-5 hover:shadow-lg hover:border-blue-300 transition-all group"
+                  className="bg-white border border-slate-200 rounded-sm p-5 hover:shadow-lg hover:border-blue-300 transition-all group"
                 >
                   <h3 className="font-bold text-slate-900 mb-2 group-hover:text-blue-600 text-sm">
                     {type.title}
@@ -207,7 +207,7 @@ export default function ServicesPage() {
           <ProcessSteps path="/services" slot={1} />
 
           {/* CTA */}
-          <section className="text-center bg-blue-600 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
+          <section className="text-center bg-blue-600 text-white rounded-sm p-8 md:p-12 max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
               Pick buying, selling, or relocation — then we time the first loop
             </h2>

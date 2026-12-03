@@ -102,8 +102,7 @@ export const valuePropositions = {
   main: "When you work with a Berkshire Hathaway HomeServices agent, you're backed by a name synonymous with trust, ethical standards, and financial strength—the same principles that built Warren Buffett's empire.",
   trust:
     "Berkshire Hathaway HomeServices is the only real estate brand backed by Warren Buffett's Berkshire Hathaway Inc. This means unmatched financial stability, ethical standards, and a global referral network of 50,000+ agents.",
-  expertise:
-    `${experienceLine} with ${careerVolumeLine}, Dr. Jan Duffy combines deep local market knowledge with personalized service.`,
+  expertise: `${experienceLine} with ${careerVolumeLine}, Dr. Jan Duffy combines deep local market knowledge with personalized service.`,
 };
 
 // Neighborhoods served

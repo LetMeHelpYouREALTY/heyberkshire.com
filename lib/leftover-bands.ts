@@ -21,7 +21,7 @@ export type LeftoverCopy = {
 export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/": [
     {
-      h2: "Google Reviews on this homepage — open them from the Maps pin, then book Suite 100",
+      h2: "Google Reviews on this homepage — open them from the Maps pin, then book the office",
       body: "Reviews on this URL support Maps ranking for the Lake Mead Blvd office. Named campuses and commute minutes beat a slogan row.",
       pins: [
         {
@@ -122,7 +122,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
       pins: [
         {
           name: "West first",
-          note: "Sun City Summerlin 10–15 minutes. Trilogy and Heritage 12–18. Same west clock as Suite 100.",
+          note: "Sun City Summerlin 10–15 minutes. Trilogy and Heritage 12–18. Same west clock as the office.",
         },
         {
           name: "Henderson second",
@@ -591,7 +591,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "Directions",
-          note: "The map pin is this Suite 100 address. Visitor parking faces W Lake Mead Blvd.",
+          note: "The map pin is the office address. Visitor parking faces W Lake Mead Blvd.",
         },
         {
           name: "View Google Reviews",
@@ -685,7 +685,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "Offer terms at the desk",
-          note: "Inspection, appraisal, and occupancy dates are drafted before you leave Suite 100.",
+          note: "Inspection, appraisal, and occupancy dates are drafted before you leave the office.",
         },
         {
           name: "Net sheet",
@@ -998,7 +998,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "50,000-agent desk, local file",
-          note: "Destination intro is a Suite 100 call. Local showings still start here until you leave.",
+          note: "Destination intro is an office call. Local showings still start here until you leave.",
         },
         {
           name: "Two-contract calendar",
@@ -1024,7 +1024,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "Destination agent",
-          note: "The intro is a Suite 100 call, not a cold transfer.",
+          note: "The intro is an office call, not a cold transfer.",
         },
         {
           name: "Two closings",
@@ -1637,7 +1637,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "Calendly column",
-          note: "Phone consult, showing, or Suite 100 meeting. Bring photo ID and target ZIPs.",
+          note: "Phone consult, showing, or the office meeting. Bring photo ID and target ZIPs.",
         },
         {
           name: "Maps pin",
@@ -1716,7 +1716,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
     },
     {
       h2: "Allegiant Stadium, Summerlin medical corridor, Nevada film credits — one employer clock at the desk",
-      body: "Diversification is three separate drives. Pick one employer cluster before we leave Suite 100.",
+      body: "Diversification is three separate drives. Pick one employer cluster before we leave the office.",
       pins: [
         {
           name: "Allegiant Stadium district",
@@ -2353,7 +2353,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "Calendly",
-          note: "Phone, showing, or Suite 100 meeting. Photo ID and target ZIPs.",
+          note: "Phone, showing, or the office meeting. Photo ID and target ZIPs.",
         },
         {
           name: "Email",
@@ -2373,7 +2373,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
       pins: [
         {
           name: "Mountain Shadows",
-          note: "Rec campus walk before you pick a street. Same west clock as Suite 100.",
+          note: "Rec campus walk before you pick a street. Same west clock as the office.",
         },
         {
           name: "Highland Falls",
@@ -2429,7 +2429,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "Downtown Summerlin",
-          note: "Retail on the same west hop as Suite 100. Not a Henderson add-on.",
+          note: "Retail on the same west hop as the office. Not a Henderson add-on.",
         },
         {
           name: "Occupancy packet",

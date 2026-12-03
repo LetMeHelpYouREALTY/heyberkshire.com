@@ -91,7 +91,7 @@ export default function ContactPage() {
 
               {/* NAP Information */}
               <div className="space-y-4 mb-8">
-                <div className="flex items-start bg-slate-50 rounded-lg p-4">
+                <div className="flex items-start bg-ivory rounded-sm p-4">
                   <Phone className="h-6 w-6 text-blue-600 mr-4 flex-shrink-0 mt-1" />
                   <div>
                     <h3 className="font-semibold text-slate-900 mb-1">
@@ -118,7 +118,7 @@ export default function ContactPage() {
                   </div>
                 </div>
 
-                <div className="flex items-start bg-slate-50 rounded-lg p-4">
+                <div className="flex items-start bg-ivory rounded-sm p-4">
                   <Mail className="h-6 w-6 text-blue-600 mr-4 flex-shrink-0 mt-1" />
                   <div>
                     <h3 className="font-semibold text-slate-900 mb-1">Email</h3>
@@ -134,7 +134,7 @@ export default function ContactPage() {
                   </div>
                 </div>
 
-                <div className="flex items-start bg-slate-50 rounded-lg p-4">
+                <div className="flex items-start bg-ivory rounded-sm p-4">
                   <MapPin className="h-6 w-6 text-blue-600 mr-4 flex-shrink-0 mt-1" />
                   <div>
                     <h3 className="font-semibold text-slate-900 mb-1">
@@ -150,7 +150,7 @@ export default function ContactPage() {
                   </div>
                 </div>
 
-                <div className="flex items-start bg-slate-50 rounded-lg p-4">
+                <div className="flex items-start bg-ivory rounded-sm p-4">
                   <Clock className="h-6 w-6 text-blue-600 mr-4 flex-shrink-0 mt-1" />
                   <div>
                     <h3 className="font-semibold text-slate-900 mb-1">
@@ -165,7 +165,7 @@ export default function ContactPage() {
               </div>
 
               {/* Google Map Embed */}
-              <div className="rounded-xl overflow-hidden shadow-md mb-4">
+              <div className="rounded-sm overflow-hidden shadow-md mb-4">
                 <iframe
                   src={maps.embedSrc}
                   width="100%"
@@ -185,7 +185,7 @@ export default function ContactPage() {
                   href={maps.directionsUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex-1 inline-flex items-center justify-center bg-blue-600 hover:bg-blue-700 text-white px-4 py-3 rounded-lg font-medium transition-colors min-h-[44px]"
+                  className="flex-1 inline-flex items-center justify-center bg-blue-600 hover:bg-blue-700 text-white px-4 py-3 rounded-sm font-medium transition-colors min-h-[44px]"
                 >
                   <MapPin className="h-4 w-4 mr-2" aria-hidden="true" />
                   Get Directions
@@ -194,7 +194,7 @@ export default function ContactPage() {
                   href={googleReviewsUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex-1 inline-flex items-center justify-center bg-slate-100 hover:bg-slate-200 text-slate-700 px-4 py-3 rounded-lg font-medium transition-colors min-h-[44px]"
+                  className="flex-1 inline-flex items-center justify-center bg-slate-100 hover:bg-slate-200 text-slate-700 px-4 py-3 rounded-sm font-medium transition-colors min-h-[44px]"
                 >
                   <Star className="h-4 w-4 mr-2" aria-hidden="true" />
                   View Google Reviews
@@ -202,7 +202,7 @@ export default function ContactPage() {
               </div>
 
               {/* Credentials */}
-              <div className="p-4 bg-blue-50 rounded-lg">
+              <div className="p-4 bg-blue-50 rounded-sm">
                 <p className="text-sm text-slate-700">
                   <strong>{nap.shortName}, REALTOR®</strong>
                   <br />
@@ -217,12 +217,12 @@ export default function ContactPage() {
             <div>
               <div
                 id="schedule"
-                className="bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm"
+                className="bg-white border border-slate-200 rounded-sm overflow-hidden shadow-sm"
               >
                 <div className="bg-blue-600 text-white p-6 text-center">
                   <Calendar className="h-10 w-10 mx-auto mb-3" />
                   <h2 className="text-2xl font-bold mb-2">
-                    Book Calendly for Suite 100, a phone consult, or a showing
+                    Book Calendly for the office, a phone consult, or a showing
                   </h2>
                   <p className="text-blue-100">
                     Book a time that works for you—phone consultation, property
@@ -263,7 +263,7 @@ export default function ContactPage() {
               ].map((area) => (
                 <div
                   key={area}
-                  className="bg-slate-50 rounded-lg p-3 text-center hover:bg-blue-50 transition-colors"
+                  className="bg-ivory rounded-sm p-3 text-center hover:bg-blue-50 transition-colors"
                 >
                   <span className="text-slate-700 font-medium text-sm">
                     {area}

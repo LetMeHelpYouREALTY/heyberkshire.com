@@ -178,7 +178,7 @@ export default function ListingsPage() {
                 <Link
                   key={search.name}
                   href={search.href}
-                  className="bg-white border border-slate-200 rounded-lg p-4 hover:shadow-lg hover:border-blue-300 transition-all group flex justify-between items-center"
+                  className="bg-white border border-slate-200 rounded-sm p-4 hover:shadow-lg hover:border-blue-300 transition-all group flex justify-between items-center"
                 >
                   <div>
                     <h3 className="font-bold text-slate-900 group-hover:text-blue-600">
@@ -195,7 +195,7 @@ export default function ListingsPage() {
           </section>
 
           {/* Price Range Guide */}
-          <section className="mb-16 bg-slate-50 rounded-2xl p-8 md:p-12 max-w-6xl mx-auto">
+          <section className="mb-16 bg-ivory rounded-sm p-8 md:p-12 max-w-6xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-4 text-center">
               January 2026 price bands — under $400K through $2M+ estates
             </h2>
@@ -209,7 +209,7 @@ export default function ListingsPage() {
               {priceRanges.map((price, index) => (
                 <div
                   key={price.range}
-                  className="bg-white rounded-lg p-4 border border-slate-200 flex flex-col md:flex-row md:items-center justify-between"
+                  className="bg-white rounded-sm p-4 border border-slate-200 flex flex-col md:flex-row md:items-center justify-between"
                 >
                   <div className="flex items-center mb-2 md:mb-0">
                     <DollarSign className="h-5 w-5 text-green-600 mr-3" />
@@ -233,7 +233,7 @@ export default function ListingsPage() {
           <LeftoverBand path="/listings" />
 
           {/* Why Use an Agent Section */}
-          <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-6xl mx-auto">
+          <section className="mb-16 bg-blue-900 text-white rounded-sm p-8 md:p-12 max-w-6xl mx-auto">
             <h2 className="scroll-mt-32 text-3xl font-bold mb-6 text-center">
               Live MLS from the office, then the first two ZIP loops
             </h2>
@@ -297,23 +297,23 @@ export default function ListingsPage() {
           <LeftoverBand path="/listings" slot={1} />
           <section className="mb-16 max-w-6xl mx-auto">
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-              <div className="bg-blue-50 rounded-lg p-6 text-center">
+              <div className="bg-blue-50 rounded-sm p-6 text-center">
                 <div className="text-3xl font-bold text-blue-600 mb-1">
                   $450K
                 </div>
                 <div className="text-sm text-slate-600">Median Home Price</div>
               </div>
-              <div className="bg-blue-50 rounded-lg p-6 text-center">
+              <div className="bg-blue-50 rounded-sm p-6 text-center">
                 <div className="text-3xl font-bold text-blue-600 mb-1">28</div>
                 <div className="text-sm text-slate-600">Avg Days on Market</div>
               </div>
-              <div className="bg-blue-50 rounded-lg p-6 text-center">
+              <div className="bg-blue-50 rounded-sm p-6 text-center">
                 <div className="text-3xl font-bold text-blue-600 mb-1">
                   4,850
                 </div>
                 <div className="text-sm text-slate-600">Active Listings</div>
               </div>
-              <div className="bg-blue-50 rounded-lg p-6 text-center">
+              <div className="bg-blue-50 rounded-sm p-6 text-center">
                 <div className="text-3xl font-bold text-blue-600 mb-1">
                   +4.2%
                 </div>
@@ -327,7 +327,7 @@ export default function ListingsPage() {
           <SupportFaqs path="/listings" />
 
           {/* CTA */}
-          <section className="text-center bg-blue-600 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
+          <section className="text-center bg-blue-600 text-white rounded-sm p-8 md:p-12 max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
               Search live MLS from the office, then drive the first two ZIPs
             </h2>

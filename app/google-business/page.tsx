@@ -50,7 +50,7 @@ export default function GoogleBusinessPage() {
       <main id="main-content" className="pb-16">
         <div className="container mx-auto px-4">
           <section className="max-w-5xl mx-auto mb-16">
-            <div className="bg-gradient-to-br from-slate-900 to-blue-900 text-white rounded-2xl p-8 md:p-12">
+            <div className="bg-gradient-to-br from-slate-900 to-blue-900 text-white rounded-sm p-8 md:p-12">
               <div className="grid md:grid-cols-2 gap-8 items-center">
                 <div>
                   <div className="flex items-center gap-2 mb-4">
@@ -134,7 +134,7 @@ export default function GoogleBusinessPage() {
                   </div>
                 </div>
 
-                <div className="text-center bg-white/10 rounded-xl p-8">
+                <div className="text-center bg-white/10 rounded-sm p-8">
                   <div className="flex justify-center mb-4" aria-hidden="true">
                     {[1, 2, 3, 4, 5].map((star) => (
                       <Star
@@ -180,7 +180,7 @@ export default function GoogleBusinessPage() {
               during posted hours. 9406 W Lake Mead Blvd, Suite 100, Las Vegas,
               NV 89134.
             </p>
-            <div className="bg-slate-50 rounded-xl p-6">
+            <div className="bg-ivory rounded-sm p-6">
               <div className="flex items-center gap-2 mb-4">
                 <Clock className="h-5 w-5 text-blue-600" aria-hidden="true" />
                 <p className="text-sm font-semibold text-slate-900">
@@ -215,7 +215,7 @@ export default function GoogleBusinessPage() {
               The embed, Get Directions, and View Google Reviews buttons are the
               GBP actions.
             </p>
-            <div className="rounded-xl overflow-hidden border border-slate-200 mb-6">
+            <div className="rounded-sm overflow-hidden border border-slate-200 mb-6">
               <iframe
                 title="Map to the office at 9406 W Lake Mead Blvd"
                 src={maps.embedSrc}
@@ -237,7 +237,7 @@ export default function GoogleBusinessPage() {
                 href={googleReviewsUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center min-h-[44px] px-6 py-3 rounded-md border border-slate-300 text-slate-900 font-semibold hover:bg-slate-50"
+                className="inline-flex items-center justify-center min-h-[44px] px-6 py-3 rounded-md border border-slate-300 text-slate-900 font-semibold hover:bg-ivory"
               >
                 View Google Reviews
               </a>
@@ -260,7 +260,7 @@ export default function GoogleBusinessPage() {
           <SupportFaqs path="/google-business" />
 
           <section className="max-w-4xl mx-auto mb-16">
-            <div className="bg-gradient-to-r from-yellow-50 to-amber-50 border border-yellow-200 rounded-xl p-8 text-center">
+            <div className="bg-gradient-to-r from-yellow-50 to-amber-50 border border-yellow-200 rounded-sm p-8 text-center">
               <Star
                 className="h-12 w-12 text-yellow-500 mx-auto mb-4"
                 aria-hidden="true"
@@ -278,7 +278,7 @@ export default function GoogleBusinessPage() {
                 href={googleReviewsUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center min-h-[44px] bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 rounded-lg font-semibold transition-colors"
+                className="inline-flex items-center justify-center min-h-[44px] bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 rounded-sm font-semibold transition-colors"
               >
                 Leave a Google Review
               </a>
@@ -286,7 +286,7 @@ export default function GoogleBusinessPage() {
           </section>
 
           <section className="max-w-4xl mx-auto">
-            <div className="bg-slate-900 text-white rounded-2xl p-8 md:p-12 text-center">
+            <div className="bg-blue-900 text-white rounded-sm p-8 md:p-12 text-center">
               <h2 className="text-3xl font-bold mb-4">
                 The Maps pin is 9406 W Lake Mead Blvd, Suite 100 — start there
               </h2>

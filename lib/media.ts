@@ -56,6 +56,30 @@ export function mediaUrl(src: string): string {
 }
 
 export const photos = {
+  luxuryHero: {
+    src: "/images/luxury/luxury-estate-twilight.jpg",
+    alt: "Contemporary stone and glass Las Vegas estate with infinity pool at twilight and mountains beyond",
+    width: 1920,
+    height: 1080,
+  },
+  luxuryInterior: {
+    src: "/images/luxury/luxury-great-room.jpg",
+    alt: "Double-height great room with glass walls opening to a desert terrace in a Las Vegas custom home",
+    width: 1920,
+    height: 1080,
+  },
+  privateClient: {
+    src: "/images/luxury/private-client-lounge.jpg",
+    alt: "Private client consultation lounge with floor plans and a Las Vegas valley view at dusk",
+    width: 1920,
+    height: 1080,
+  },
+  golfEstates: {
+    src: "/images/luxury/golf-estates-aerial.jpg",
+    alt: "Aerial view of a gated golf-course estate community in the Las Vegas valley at sunrise",
+    width: 1920,
+    height: 1080,
+  },
   homeHero: {
     src: "/images/hero/las-vegas-valley-homes.jpg",
     alt: "Las Vegas Valley homes with desert landscaping and mountain views",

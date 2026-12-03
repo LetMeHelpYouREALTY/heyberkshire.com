@@ -175,7 +175,7 @@ export default function LuxuryHomesPage() {
 
           {/* Luxury Stats */}
           <LeftoverBand path="/luxury-homes" slot={1} />
-          <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
+          <section className="mb-16 bg-blue-900 text-white rounded-sm p-8 md:p-12 max-w-5xl mx-auto">
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
                 <div className="text-3xl font-bold text-blue-400 mb-1">
@@ -225,7 +225,7 @@ export default function LuxuryHomesPage() {
               {luxuryNeighborhoods.map((neighborhood) => (
                 <div
                   key={neighborhood.name}
-                  className="bg-white border border-slate-200 rounded-xl p-6 hover:shadow-lg transition-shadow"
+                  className="bg-white border border-slate-200 rounded-sm p-6 hover:shadow-lg transition-shadow"
                 >
                   <div className="flex justify-between items-start mb-3">
                     <div>
@@ -272,7 +272,7 @@ export default function LuxuryHomesPage() {
           <IntentFaqs path="/luxury-homes" />
 
           {/* CTA */}
-          <section className="text-center bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
+          <section className="text-center bg-blue-900 text-white rounded-sm p-8 md:p-12 max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
               Gate lists for The Ridges and MacDonald Highlands start at the
               desk

@@ -73,7 +73,7 @@ export default function Navbar() {
 
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-sm shadow-md transition-[padding] duration-300 ${
+      className={`fixed top-0 left-0 right-0 z-50 bg-ivory/95 backdrop-blur-md border-b border-gold-300/60 shadow-sm transition-[padding] duration-300 ${
         isScrolled ? "py-2" : "py-3"
       }`}
     >
@@ -81,14 +81,14 @@ export default function Navbar() {
         <div className="flex justify-between items-center gap-4">
           <Link
             href="/"
-            className="flex flex-col min-w-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 focus-visible:ring-offset-2 rounded-md"
+            className="flex flex-col min-w-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-500 focus-visible:ring-offset-2 rounded-md"
             aria-label={`${nap.shortName} home`}
           >
-            <span className="text-lg md:text-xl lg:text-2xl font-bold text-slate-900 hover:text-blue-600 transition-colors leading-tight truncate">
+            <span className="font-serif text-xl md:text-2xl lg:text-[1.75rem] font-semibold text-blue-800 hover:text-gold-600 transition-colors leading-tight truncate">
               Dr. Jan Duffy
-              <span className="text-blue-600"> REALTOR®</span>
+              <span className="text-gold-500"> REALTOR®</span>
             </span>
-            <span className="text-xs text-slate-500 hidden sm:block">
+            <span className="text-[0.65rem] uppercase tracking-luxe text-slate-500 hidden sm:block">
               Las Vegas Real Estate
             </span>
           </Link>
@@ -101,7 +101,7 @@ export default function Navbar() {
               <Link
                 key={link.href}
                 href={link.href}
-                className="text-slate-700 hover:text-blue-600 font-medium transition-colors text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 focus-visible:ring-offset-2 rounded-md px-1 py-1"
+                className="text-slate-700 hover:text-gold-600 font-medium transition-colors text-sm tracking-wide focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-500 focus-visible:ring-offset-2 rounded-md px-1 py-1"
               >
                 {link.label}
               </Link>
@@ -110,7 +110,7 @@ export default function Navbar() {
             <div className="relative" ref={servicesRef}>
               <button
                 type="button"
-                className="flex items-center text-slate-700 hover:text-blue-600 font-medium transition-colors text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 focus-visible:ring-offset-2 rounded-md px-2 py-1"
+                className="flex items-center text-slate-700 hover:text-gold-600 font-medium transition-colors text-sm tracking-wide focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-500 focus-visible:ring-offset-2 rounded-md px-2 py-1"
                 onClick={() => setIsServicesOpen(!isServicesOpen)}
                 onMouseEnter={() => setIsServicesOpen(true)}
                 onKeyDown={(e) => {
@@ -130,7 +130,7 @@ export default function Navbar() {
               {isServicesOpen && (
                 <div
                   id="services-menu"
-                  className="absolute top-full left-0 mt-2 w-56 bg-white rounded-lg shadow-lg py-2 z-50 border border-slate-100"
+                  className="absolute top-full left-0 mt-2 w-56 bg-ivory rounded-sm shadow-xl py-2 z-50 border border-gold-200"
                   onMouseLeave={() => setIsServicesOpen(false)}
                   role="menu"
                   aria-orientation="vertical"
@@ -139,7 +139,7 @@ export default function Navbar() {
                     <Link
                       key={link.href}
                       href={link.href}
-                      className="block px-4 py-2 text-sm text-slate-700 hover:bg-blue-50 hover:text-blue-600 focus-visible:outline-none focus-visible:bg-blue-50 focus-visible:text-blue-600"
+                      className="block px-4 py-2 text-sm text-slate-700 hover:bg-gold-50 hover:text-gold-700 focus-visible:outline-none focus-visible:bg-gold-50 focus-visible:text-gold-700"
                       onClick={() => setIsServicesOpen(false)}
                       role="menuitem"
                     >
@@ -150,7 +150,10 @@ export default function Navbar() {
               )}
             </div>
 
-            <Button asChild className="bg-blue-600 hover:bg-blue-700">
+            <Button
+              asChild
+              className="bg-blue-700 hover:bg-gold-500 hover:text-blue-950 rounded-none uppercase tracking-wider text-xs"
+            >
               <a href={ctaPhone.href} className="flex items-center gap-2">
                 <Phone className="h-4 w-4" aria-hidden="true" />
                 <span className="hidden xl:inline">{ctaPhone.display}</span>
@@ -170,7 +173,7 @@ export default function Navbar() {
             </Button>
             <button
               type="button"
-              className="text-slate-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 focus-visible:ring-offset-2 rounded-md p-2 min-h-[44px] min-w-[44px]"
+              className="text-slate-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-500 focus-visible:ring-offset-2 rounded-md p-2 min-h-[44px] min-w-[44px]"
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
               aria-label={isMobileMenuOpen ? "Close menu" : "Open menu"}
               aria-expanded={isMobileMenuOpen}

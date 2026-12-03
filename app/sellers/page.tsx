@@ -114,7 +114,7 @@ export default function SellersPage() {
           </div>
 
           {/* Market Stats */}
-          <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
+          <section className="mb-16 bg-blue-900 text-white rounded-sm p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-2xl font-bold mb-4 text-center">
               January 2026: $450K median, 28 DOM, 2.1 months inventory — not
               your APN
@@ -170,7 +170,7 @@ export default function SellersPage() {
               {includedServices.map((item) => (
                 <div
                   key={item}
-                  className="flex items-center bg-white p-4 rounded-lg border border-slate-200"
+                  className="flex items-center bg-white p-4 rounded-sm border border-slate-200"
                 >
                   <CheckCircle className="h-5 w-5 text-green-500 mr-3 flex-shrink-0" />
                   <span className="text-slate-700 text-sm">{item}</span>
@@ -192,7 +192,7 @@ export default function SellersPage() {
           <SellerFaqs path="/sellers" />
 
           {/* CTA */}
-          <section className="text-center bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
+          <section className="text-center bg-blue-900 text-white rounded-sm p-8 md:p-12 max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
               Bring the address to the office for a January 2026 comp, not a
               portal guess

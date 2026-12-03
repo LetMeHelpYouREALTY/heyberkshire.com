@@ -34,7 +34,7 @@ export default function VillageDetails({
         {copy.pins.map((pin) => (
           <div
             key={pin.name}
-            className="bg-white border border-slate-200 rounded-xl p-5"
+            className="bg-white border border-slate-200 rounded-sm p-5"
           >
             <h4 className="font-bold text-slate-900 mb-2">{pin.name}</h4>
             <p className="text-slate-600 text-sm">{pin.note}</p>

@@ -51,7 +51,7 @@ export const faqHubCategories: FaqHubCategory[] = [
         a: "Typically 30–45 days. Cash can close in about 7–14 days when title is clean. Timeline still depends on financing, inspections, and contingencies.",
       },
       {
-        q: "Do I need a pre-approval before the first Suite 100 meeting?",
+        q: "Do I need a pre-approval before the first the office meeting?",
         a: "A letter helps on competitive streets, but the first desk meeting can start without it. We introduce local lenders from this office.",
       },
       {
@@ -70,7 +70,7 @@ export const faqHubCategories: FaqHubCategory[] = [
     items: [
       {
         q: "Where is a listing CMA pulled before photography is booked?",
-        a: "At Suite 100, then we walk the house. Overpriced homes sit. We price to recent closes.",
+        a: "At the office, then we walk the house. Overpriced homes sit. We price to recent closes.",
       },
       {
         q: "What January 2026 days-on-market figures did this hub last publish?",
@@ -92,7 +92,7 @@ export const faqHubCategories: FaqHubCategory[] = [
     items: [
       {
         q: "Where are rent comps and HOA rental caps reviewed?",
-        a: "At Suite 100 before you fly in. HOA rental caps kill deals. Then we tour North Las Vegas, Henderson, or southwest ZIP clusters.",
+        a: "At the office before you fly in. HOA rental caps kill deals. Then we tour North Las Vegas, Henderson, or southwest ZIP clusters.",
       },
       {
         q: "What cash-on-cash range did this hub last publish?",

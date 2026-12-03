@@ -14,7 +14,7 @@ export const expertQuotes: Record<string, ExpertQuoteCopy> = {
   "/neighborhoods": {
     h2: "I will not let you pick a ZIP from the card grid",
     quote:
-      "From Suite 100 we time one west loop and one Henderson loop. Summerlin is 10–15 minutes. Green Valley is 25–35. You compare parking, trees, and rec campuses — not a slogan. Call the office with two ZIPs.",
+      "From the office we time one west loop and one Henderson loop. Summerlin is 10–15 minutes. Green Valley is 25–35. You compare parking, trees, and rec campuses — not a slogan. Call the office with two ZIPs.",
   },
   "/neighborhoods/summerlin": {
     h2: "Which Summerlin village I drive first from the office",
@@ -49,7 +49,7 @@ export const expertQuotes: Record<string, ExpertQuoteCopy> = {
   "/neighborhoods/henderson": {
     h2: "Two Henderson villages, one east afternoon",
     quote:
-      "I pick Green Valley trees or Inspirada rec — not both plus Water Street on the first east day. Suite 100 is 25–35 minutes west. Square footage, HOA dues, and park acreage are the comparison points. Call the office with the commute target.",
+      "I pick Green Valley trees or Inspirada rec — not both plus Water Street on the first east day. The office is 25–35 minutes west. Square footage, HOA dues, and park acreage are the comparison points. Call the office with the commute target.",
   },
   "/neighborhoods/inspirada": {
     h2: "Town Center pool before any builder model",
@@ -74,7 +74,7 @@ export const expertQuotes: Record<string, ExpertQuoteCopy> = {
   "/55-plus-communities/sun-city-summerlin": {
     h2: "One rec building and one course — not 7,700 homes in a blur",
     quote:
-      "Mountain Shadows, Sun Shadows, Pinnacle, and Desert Vista are four rec campuses. Highland Falls, Palm Valley, and Eagle Crest are three courses. I pick one of each per visit. Suite 100 is 10–15 minutes.",
+      "Mountain Shadows, Sun Shadows, Pinnacle, and Desert Vista are four rec campuses. Highland Falls, Palm Valley, and Eagle Crest are three courses. I pick one of each per visit. The office is 10–15 minutes.",
   },
   "/55-plus-communities/sun-city-anthem": {
     h2: "Anthem Center first — 64,000 sq ft before any golf add-on",
@@ -99,7 +99,7 @@ export const expertQuotes: Record<string, ExpertQuoteCopy> = {
   "/55-plus-communities/sun-city-aliante": {
     h2: "North Las Vegas rec — not a Summerlin clone",
     quote:
-      "Aliante rec and golf sit with Craig Road employers. I do not pair this with Sun City Summerlin the same afternoon. Suite 100 is a west-valley start; the northwest loop is its own drive.",
+      "Aliante rec and golf sit with Craig Road employers. I do not pair this with Sun City Summerlin the same afternoon. The office is a west-valley start; the northwest loop is its own drive.",
   },
   "/55-plus-communities/del-webb-lake-las-vegas": {
     h2: "Lake path at 35–45 minutes — not a west-valley add-on",
@@ -129,7 +129,7 @@ export const expertQuotes: Record<string, ExpertQuoteCopy> = {
   "/faq": {
     h2: "Bring a ZIP and a pre-approval to the live Q&A",
     quote:
-      "FAQ copy is the desk version of the same questions. Named campuses and commute minutes replace slogans. Suite 100 is 10 minutes from most Summerlin villages.",
+      "FAQ copy is the desk version of the same questions. Named campuses and commute minutes replace slogans. The office is 10 minutes from most Summerlin villages.",
   },
   "/services": {
     h2: "Buy, sell, 55+, and relocation paperwork share one desk",
@@ -184,7 +184,7 @@ export const expertQuotes: Record<string, ExpertQuoteCopy> = {
   "/sellers/move-up": {
     h2: "Your current house and the next ZIP share one tour clock",
     quote:
-      "I map your current home and the next ZIP so both tours share Suite 100. Summerlin-to-Henderson moves are sequenced, not improvised.",
+      "I map your current home and the next ZIP so both tours share the office. Summerlin-to-Henderson moves are sequenced, not improvised.",
   },
   "/sellers/downsizing": {
     h2: "List the larger home or tour 55+ the same day",

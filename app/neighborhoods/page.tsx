@@ -213,7 +213,7 @@ export default function NeighborhoodsPage() {
                 <Link
                   key={neighborhood.slug}
                   href={`/neighborhoods/${neighborhood.slug}`}
-                  className="bg-white border border-slate-200 rounded-lg p-6 hover:shadow-lg transition-all hover:border-blue-300 group"
+                  className="bg-white border border-slate-200 rounded-sm p-6 hover:shadow-lg transition-all hover:border-blue-300 group"
                 >
                   <div className="flex justify-between items-start mb-3">
                     <div>
@@ -265,7 +265,7 @@ export default function NeighborhoodsPage() {
 
           {/* CTA */}
           <section
-            className="text-center bg-blue-600 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto"
+            className="text-center bg-blue-600 text-white rounded-sm p-8 md:p-12 max-w-4xl mx-auto"
             data-neighborhood-cta="/neighborhoods"
           >
             <h2 className="text-3xl md:text-4xl font-bold mb-4">

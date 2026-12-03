@@ -93,7 +93,7 @@ export default function SunCitySummerlinPage() {
           <UniqueInterior path="/55-plus-communities/sun-city-summerlin" />
 
           {/* Quick Stats */}
-          <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
+          <section className="mb-16 bg-blue-900 text-white rounded-sm p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-2xl font-bold mb-8 text-center">
               7,700+ Homes, $155–$195 HOA, $320K–$850K Band — Stats Before the
               Rec Walk
@@ -129,13 +129,13 @@ export default function SunCitySummerlinPage() {
           <FiftyFiveAmenities path="/55-plus-communities/sun-city-summerlin" />
 
           {/* Neighborhoods */}
-          <section className="mb-16 bg-slate-50 rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
+          <section className="mb-16 bg-ivory rounded-sm p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-6 text-center">
               Highlands, Sun Terrace, Eagle Crest, and Palm Valley — named
               villages on this campus
             </h2>
             <div className="grid md:grid-cols-2 gap-6">
-              <div className="bg-white rounded-xl p-6 border border-slate-200">
+              <div className="bg-white rounded-sm p-6 border border-slate-200">
                 <h3 className="font-bold text-slate-900 mb-2">The Highlands</h3>
                 <p className="text-slate-600 text-sm mb-3">
                   Original section with mature landscaping. Walking distance to
@@ -146,7 +146,7 @@ export default function SunCitySummerlinPage() {
                   Best for: Golf lovers, budget-conscious buyers
                 </div>
               </div>
-              <div className="bg-white rounded-xl p-6 border border-slate-200">
+              <div className="bg-white rounded-sm p-6 border border-slate-200">
                 <h3 className="font-bold text-slate-900 mb-2">Sun Terrace</h3>
                 <p className="text-slate-600 text-sm mb-3">
                   Elevated homes with Strip and mountain views. Near Sun Shadows
@@ -156,7 +156,7 @@ export default function SunCitySummerlinPage() {
                   Best for: View seekers, larger homes
                 </div>
               </div>
-              <div className="bg-white rounded-xl p-6 border border-slate-200">
+              <div className="bg-white rounded-sm p-6 border border-slate-200">
                 <h3 className="font-bold text-slate-900 mb-2">Eagle Crest</h3>
                 <p className="text-slate-600 text-sm mb-3">
                   Newer section (2000s) with updated floor plans. Adjacent to
@@ -166,7 +166,7 @@ export default function SunCitySummerlinPage() {
                   Best for: Modern amenities, golf course views
                 </div>
               </div>
-              <div className="bg-white rounded-xl p-6 border border-slate-200">
+              <div className="bg-white rounded-sm p-6 border border-slate-200">
                 <h3 className="font-bold text-slate-900 mb-2">
                   Pinnacle/Del Webb
                 </h3>
@@ -187,7 +187,7 @@ export default function SunCitySummerlinPage() {
           <FiftyFiveFaqs path="/55-plus-communities/sun-city-summerlin" />
 
           {/* CTA */}
-          <section className="text-center bg-amber-600 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
+          <section className="text-center bg-amber-600 text-white rounded-sm p-8 md:p-12 max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
               Walk one rec building and one course — 10–15 minutes from the
               office

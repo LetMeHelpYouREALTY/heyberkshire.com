@@ -111,8 +111,8 @@ export default function InvestmentPropertiesPage() {
 
           <section className="mb-16 max-w-6xl mx-auto">
             <div className="overflow-x-auto">
-              <table className="w-full bg-white border border-slate-200 rounded-lg">
-                <thead className="bg-slate-50">
+              <table className="w-full bg-white border border-slate-200 rounded-sm">
+                <thead className="bg-ivory">
                   <tr>
                     <th className="px-6 py-3 text-left text-sm font-semibold text-slate-900">
                       Area
@@ -135,7 +135,7 @@ export default function InvestmentPropertiesPage() {
                   {investmentAreas.map((area, index) => (
                     <tr
                       key={area.area}
-                      className={index % 2 === 0 ? "bg-white" : "bg-slate-50"}
+                      className={index % 2 === 0 ? "bg-white" : "bg-ivory"}
                     >
                       <td className="px-6 py-4 font-medium text-slate-900">
                         {area.area}
@@ -183,7 +183,7 @@ export default function InvestmentPropertiesPage() {
               ].map((service) => (
                 <div
                   key={service}
-                  className="flex items-center bg-white p-4 rounded-lg border border-slate-200"
+                  className="flex items-center bg-white p-4 rounded-sm border border-slate-200"
                 >
                   <CheckCircle className="h-5 w-5 text-green-500 mr-3 flex-shrink-0" />
                   <span className="text-slate-700">{service}</span>
@@ -194,9 +194,9 @@ export default function InvestmentPropertiesPage() {
 
           <LeftoverBand path="/investment-properties" slot={3} />
 
-          <section className="mb-16 bg-blue-600 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
+          <section className="mb-16 bg-blue-600 text-white rounded-sm p-8 md:p-12 max-w-5xl mx-auto">
             <div className="grid md:grid-cols-3 gap-6">
-              <div className="bg-blue-700 rounded-lg p-6">
+              <div className="bg-blue-700 rounded-sm p-6">
                 <h3 className="font-bold text-lg mb-2">Buy & Hold Rentals</h3>
                 <p className="text-blue-200 text-sm">
                   Long-term wealth building through rental income and
@@ -204,14 +204,14 @@ export default function InvestmentPropertiesPage() {
                   flow.
                 </p>
               </div>
-              <div className="bg-blue-700 rounded-lg p-6">
+              <div className="bg-blue-700 rounded-sm p-6">
                 <h3 className="font-bold text-lg mb-2">Fix & Flip</h3>
                 <p className="text-blue-200 text-sm">
                   Value-add opportunities for active investors. We identify
                   underpriced properties with renovation potential.
                 </p>
               </div>
-              <div className="bg-blue-700 rounded-lg p-6">
+              <div className="bg-blue-700 rounded-sm p-6">
                 <h3 className="font-bold text-lg mb-2">Short-Term Rentals</h3>
                 <p className="text-blue-200 text-sm">
                   Vacation rental opportunities in tourist-friendly areas.
@@ -225,7 +225,7 @@ export default function InvestmentPropertiesPage() {
 
           <section className="mb-16 max-w-5xl mx-auto">
             <div className="grid md:grid-cols-2 gap-8">
-              <div className="bg-white border border-slate-200 rounded-xl p-6">
+              <div className="bg-white border border-slate-200 rounded-sm p-6">
                 <Calculator className="h-8 w-8 text-blue-600 mb-4" />
                 <h3 className="font-bold text-lg text-slate-900 mb-2">
                   Cap Rate (Capitalization Rate)
@@ -235,12 +235,12 @@ export default function InvestmentPropertiesPage() {
                   range from 4-6%, Higher cap rates typically mean more HOA or
                   vacancy variables — we date them at the office.
                 </p>
-                <div className="bg-slate-50 rounded p-3 text-sm">
+                <div className="bg-ivory rounded p-3 text-sm">
                   <strong>Example:</strong> $485K Henderson home renting at
                   $2,300/mo = ~4.5% cap rate
                 </div>
               </div>
-              <div className="bg-white border border-slate-200 rounded-xl p-6">
+              <div className="bg-white border border-slate-200 rounded-sm p-6">
                 <TrendingUp className="h-8 w-8 text-green-600 mb-4" />
                 <h3 className="font-bold text-lg text-slate-900 mb-2">
                   Cash-on-Cash Return
@@ -250,12 +250,12 @@ export default function InvestmentPropertiesPage() {
                   financing, Las Vegas properties often achieve 8-12%
                   cash-on-cash returns through leverage.
                 </p>
-                <div className="bg-slate-50 rounded p-3 text-sm">
+                <div className="bg-ivory rounded p-3 text-sm">
                   <strong>Example:</strong> $121K down on $485K property with
                   $400/mo net = 4% cash-on-cash
                 </div>
               </div>
-              <div className="bg-white border border-slate-200 rounded-xl p-6">
+              <div className="bg-white border border-slate-200 rounded-sm p-6">
                 <BarChart className="h-8 w-8 text-purple-600 mb-4" />
                 <h3 className="font-bold text-lg text-slate-900 mb-2">
                   Total Return
@@ -265,12 +265,12 @@ export default function InvestmentPropertiesPage() {
                   Vegas's strong appreciation (4-6% annually) combined with
                   rental income creates total returns of 12-18%.
                 </p>
-                <div className="bg-slate-50 rounded p-3 text-sm">
+                <div className="bg-ivory rounded p-3 text-sm">
                   <strong>Note:</strong> Tax benefits include depreciation,
                   mortgage interest, and expense deductions
                 </div>
               </div>
-              <div className="bg-white border border-slate-200 rounded-xl p-6">
+              <div className="bg-white border border-slate-200 rounded-sm p-6">
                 <DollarSign className="h-8 w-8 text-amber-600 mb-4" />
                 <h3 className="font-bold text-lg text-slate-900 mb-2">
                   Price-to-Rent Ratio
@@ -280,7 +280,7 @@ export default function InvestmentPropertiesPage() {
                   indicate healthy investment potential. Ratios above 20 suggest
                   overpriced markets.
                 </p>
-                <div className="bg-slate-50 rounded p-3 text-sm">
+                <div className="bg-ivory rounded p-3 text-sm">
                   <strong>Example:</strong> $385K ÷ $23,400/year = 16.5 ratio
                   (favorable)
                 </div>
@@ -290,9 +290,9 @@ export default function InvestmentPropertiesPage() {
 
           <LeftoverBand path="/investment-properties" slot={5} />
 
-          <section className="mb-16 bg-slate-50 rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
+          <section className="mb-16 bg-ivory rounded-sm p-8 md:p-12 max-w-5xl mx-auto">
             <div className="space-y-6">
-              <div className="bg-white rounded-xl p-6">
+              <div className="bg-white rounded-sm p-6">
                 <h3 className="font-bold text-xl text-slate-900 mb-2">
                   North Las Vegas
                 </h3>
@@ -317,7 +317,7 @@ export default function InvestmentPropertiesPage() {
                   </div>
                 </div>
               </div>
-              <div className="bg-white rounded-xl p-6">
+              <div className="bg-white rounded-sm p-6">
                 <h3 className="font-bold text-xl text-slate-900 mb-2">
                   Henderson
                 </h3>
@@ -339,7 +339,7 @@ export default function InvestmentPropertiesPage() {
                   </div>
                 </div>
               </div>
-              <div className="bg-white rounded-xl p-6">
+              <div className="bg-white rounded-sm p-6">
                 <h3 className="font-bold text-xl text-slate-900 mb-2">
                   Summerlin
                 </h3>
@@ -370,7 +370,7 @@ export default function InvestmentPropertiesPage() {
             <h2 className="text-3xl font-bold text-slate-900 mb-8 text-center">
               1031 identification window dated at the office — bring the APN
             </h2>
-            <div className="bg-white border border-slate-200 rounded-xl p-8">
+            <div className="bg-white border border-slate-200 rounded-sm p-8">
               <p className="text-slate-700 mb-6">
                 A 1031 exchange lets you defer capital gains taxes by
                 reinvesting proceeds from a sold investment property into a
@@ -444,7 +444,7 @@ export default function InvestmentPropertiesPage() {
           <IntentFaqs path="/investment-properties" />
 
           {/* CTA */}
-          <section className="text-center bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
+          <section className="text-center bg-blue-900 text-white rounded-sm p-8 md:p-12 max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
               Bring the APN and rent roll to the office
             </h2>

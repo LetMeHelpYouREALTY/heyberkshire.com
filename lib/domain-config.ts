@@ -681,7 +681,7 @@ export const DOMAIN_CONFIGS: Record<string, DomainConfig> = {
     pageType: "search",
     realscoutAgentId: REALSCOUT_AGENT_ID,
     ctaBadge: "Las Vegas REALTOR®",
-    ctaHeadline: "Book Suite 100, then the first two ZIP loops",
+    ctaHeadline: "Book the office, then the first two ZIP loops",
     ctaSubheadline: "Call or text Dr. Jan. The Maps pin is this desk.",
   },
   "opportunityzonespecialists.com": {
@@ -733,7 +733,7 @@ export const DOMAIN_CONFIGS: Record<string, DomainConfig> = {
       "Dr. Jan Duffy, Las Vegas REALTOR® — buy, sell, and invest across the Las Vegas Valley.",
     heroHeadline: "Dr. Jan Duffy | Las Vegas Real Estate",
     heroSubheadline:
-      "Licensed since 2008 · 35 years in Las Vegas, serving Las Vegas buyers and sellers from Suite 100 on Lake Mead Blvd.",
+      "Licensed since 2008 · 35 years in Las Vegas, serving Las Vegas buyers and sellers from the office on Lake Mead Blvd.",
     keywords: ["Dr Jan Duffy", "Las Vegas realtor", "Dr Jan Duffy real estate"],
     pageType: "search",
     realscoutAgentId: REALSCOUT_AGENT_ID,
@@ -781,7 +781,7 @@ export const DEFAULT_CONFIG: DomainConfig = {
   pageType: "search",
   realscoutAgentId: REALSCOUT_AGENT_ID,
   ctaBadge: "Las Vegas REALTOR®",
-  ctaHeadline: "Book Suite 100, then the first two ZIP loops",
+  ctaHeadline: "Book the office, then the first two ZIP loops",
   ctaSubheadline: "Call or text Dr. Jan. The Maps pin is this desk.",
 };
 

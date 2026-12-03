@@ -92,7 +92,7 @@ export default function MarketUpdatePage() {
           <SupportFaqs path="/market-update" />
 
           {/* CTA */}
-          <section className="text-center bg-blue-600 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
+          <section className="text-center bg-blue-600 text-white rounded-sm p-8 md:p-12 max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
               Price this week against your APN at the office
             </h2>
@@ -115,9 +115,9 @@ export default function MarketUpdatePage() {
               <input
                 type="email"
                 placeholder="Enter your email"
-                className="flex-1 px-4 py-3 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600"
+                className="flex-1 px-4 py-3 border border-slate-300 rounded-sm focus:outline-none focus:ring-2 focus:ring-blue-600"
               />
-              <button className="px-6 py-3 bg-slate-900 text-white font-semibold rounded-lg hover:bg-slate-800 transition-colors">
+              <button className="px-6 py-3 bg-blue-900 text-white font-semibold rounded-sm hover:bg-slate-800 transition-colors">
                 Subscribe
               </button>
             </div>

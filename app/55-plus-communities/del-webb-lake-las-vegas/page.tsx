@@ -98,7 +98,7 @@ export default function DelWebbLakeLasVegasPage() {
 
           {/* Lake Las Vegas shoreline pins */}
           <section className="mb-16 max-w-5xl mx-auto">
-            <div className="bg-blue-50 border-l-4 border-blue-600 rounded-r-xl p-8">
+            <div className="bg-blue-50 border-l-4 border-gold-400 rounded-r-xl p-8">
               <div className="flex items-start">
                 <Waves className="h-8 w-8 text-blue-600 mr-4 flex-shrink-0 mt-1" />
                 <div>
@@ -146,7 +146,7 @@ export default function DelWebbLakeLasVegasPage() {
           <FiftyFiveFaqs path="/55-plus-communities/del-webb-lake-las-vegas" />
 
           {/* CTA */}
-          <section className="text-center bg-blue-600 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
+          <section className="text-center bg-blue-600 text-white rounded-sm p-8 md:p-12 max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
               Lake Las Vegas 55+ is a Henderson block — HOA packet at the desk
               first

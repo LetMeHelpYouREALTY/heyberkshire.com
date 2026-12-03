@@ -32,7 +32,7 @@ export default function LuxuryHomesPage() {
         <div className="container mx-auto px-4">
           {/* Hero */}
           <div className="max-w-4xl mx-auto text-center mb-16">
-            <div className="inline-flex items-center bg-slate-900 text-white px-4 py-2 rounded-full text-sm font-semibold mb-6">
+            <div className="inline-flex items-center bg-blue-900 text-white px-4 py-2 rounded-full text-sm font-semibold mb-6">
               <Star className="h-4 w-4 mr-2" />
               $1.2M - $10M+
             </div>
@@ -51,7 +51,7 @@ export default function LuxuryHomesPage() {
 
           {/* Market Performance */}
           <LeftoverBand path="/buyers/luxury-homes-las-vegas" slot={1} />
-          <section className="mb-16 bg-gradient-to-br from-slate-900 to-slate-800 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
+          <section className="mb-16 bg-gradient-to-br from-slate-900 to-slate-800 text-white rounded-sm p-8 md:p-12 max-w-5xl mx-auto">
             <div className="grid md:grid-cols-4 gap-6 mb-8">
               <div className="text-center">
                 <div className="text-4xl font-bold text-amber-400 mb-2">
@@ -92,7 +92,7 @@ export default function LuxuryHomesPage() {
           <LeftoverBand path="/buyers/luxury-homes-las-vegas" />
 
           {/* Privacy & Discretion */}
-          <section className="mb-16 bg-slate-50 rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
+          <section className="mb-16 bg-ivory rounded-sm p-8 md:p-12 max-w-5xl mx-auto">
             <div className="flex items-center mb-6">
               <Lock className="h-8 w-8 text-slate-700 mr-3" />
               <h2 className="text-3xl font-bold text-slate-900">
@@ -132,7 +132,7 @@ export default function LuxuryHomesPage() {
                   </li>
                 </ul>
               </div>
-              <div className="bg-white rounded-xl p-6 border border-slate-200">
+              <div className="bg-white rounded-sm p-6 border border-slate-200">
                 <h3 className="font-bold text-slate-900 mb-4">
                   Wealth Management Coordination
                 </h3>
@@ -156,7 +156,7 @@ export default function LuxuryHomesPage() {
           <BuyerFaqs path="/buyers/luxury-homes-las-vegas" />
 
           {/* CTA */}
-          <section className="text-center bg-gradient-to-r from-slate-900 to-slate-800 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
+          <section className="text-center bg-gradient-to-r from-slate-900 to-slate-800 text-white rounded-sm p-8 md:p-12 max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
               Ridges or MacDonald Highlands first — book the gate block from the
               office

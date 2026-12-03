@@ -105,7 +105,7 @@ export const intentFaqs: Record<string, IntentFaqCopy> = {
     items: [
       {
         q: "Where are rent comps and HOA rental caps reviewed before we drive?",
-        a: "At Suite 100. HOA rental caps kill deals — we check them before you fly in. Then we tour North Las Vegas, Henderson, or southwest ZIP clusters.",
+        a: "At the office. HOA rental caps kill deals — we check them before you fly in. Then we tour North Las Vegas, Henderson, or southwest ZIP clusters.",
       },
       {
         q: "What cap-rate range did this page last publish?",

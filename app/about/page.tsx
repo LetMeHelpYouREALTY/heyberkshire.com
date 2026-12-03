@@ -167,7 +167,7 @@ export default function AboutPage() {
                 </div>
 
                 {/* Contact Info */}
-                <div className="bg-slate-50 rounded-lg p-6 mb-8">
+                <div className="bg-ivory rounded-sm p-6 mb-8">
                   <h3 className="font-bold text-slate-900 mb-4">
                     Contact Dr. Jan Duffy
                   </h3>
@@ -199,7 +199,7 @@ export default function AboutPage() {
                       Mon-Fri 9am-6pm, Sat 10am-4pm, Sun by appointment
                     </div>
                   </div>
-                  <div className="rounded-lg overflow-hidden mt-6 border border-slate-200">
+                  <div className="rounded-sm overflow-hidden mt-6 border border-slate-200">
                     <iframe
                       title="Map to the office at 9406 W Lake Mead Blvd"
                       src={maps.embedSrc}
@@ -221,7 +221,7 @@ export default function AboutPage() {
                       href={googleReviewsUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center justify-center min-h-[44px] px-4 py-2 rounded-md border border-slate-300 text-slate-900 font-semibold hover:bg-slate-50"
+                      className="inline-flex items-center justify-center min-h-[44px] px-4 py-2 rounded-md border border-slate-300 text-slate-900 font-semibold hover:bg-ivory"
                     >
                       View Google Reviews
                     </a>
@@ -231,7 +231,7 @@ export default function AboutPage() {
 
               {/* Stats & Credentials */}
               <div className="space-y-6">
-                <div className="relative rounded-lg overflow-hidden aspect-square">
+                <div className="relative rounded-sm overflow-hidden aspect-square">
                   <Image
                     src={mediaUrl(photos.agent.src)}
                     alt={photos.agent.alt}
@@ -244,13 +244,13 @@ export default function AboutPage() {
 
                 {/* Stats Grid */}
                 <div className="grid grid-cols-2 gap-4">
-                  <div className="bg-blue-50 rounded-lg p-6 text-center">
+                  <div className="bg-blue-50 rounded-sm p-6 text-center">
                     <div className="text-3xl font-bold text-blue-600 mb-1">
                       Since 2008
                     </div>
                     <div className="text-sm text-slate-600">Licensed</div>
                   </div>
-                  <div className="bg-blue-50 rounded-lg p-6 text-center">
+                  <div className="bg-blue-50 rounded-sm p-6 text-center">
                     <div className="text-3xl font-bold text-blue-600 mb-1">
                       $127M+
                     </div>
@@ -258,13 +258,13 @@ export default function AboutPage() {
                       Team Career Sales
                     </div>
                   </div>
-                  <div className="bg-blue-50 rounded-lg p-6 text-center">
+                  <div className="bg-blue-50 rounded-sm p-6 text-center">
                     <div className="text-3xl font-bold text-blue-600 mb-1">
                       500+
                     </div>
                     <div className="text-sm text-slate-600">Team Sales</div>
                   </div>
-                  <div className="bg-blue-50 rounded-lg p-6 text-center">
+                  <div className="bg-blue-50 rounded-sm p-6 text-center">
                     <div className="text-3xl font-bold text-blue-600 mb-1">
                       5.0★
                     </div>
@@ -275,7 +275,7 @@ export default function AboutPage() {
                 </div>
 
                 {/* Quick Services */}
-                <div className="bg-white border border-slate-200 rounded-lg p-6">
+                <div className="bg-white border border-slate-200 rounded-sm p-6">
                   <h3 className="font-bold text-slate-900 mb-4">Quick Links</h3>
                   <div className="space-y-2">
                     <Link
@@ -319,7 +319,7 @@ export default function AboutPage() {
           <LeftoverBand path="/about" slot={1} />
 
           {/* Why Dr. Jan Duffy Section */}
-          <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-6xl mx-auto">
+          <section className="mb-16 bg-blue-900 text-white rounded-sm p-8 md:p-12 max-w-6xl mx-auto">
             <h2 className="scroll-mt-32 text-3xl md:text-4xl font-bold mb-4 text-center">
               Appointments at 9406 W Lake Mead Blvd
             </h2>
@@ -383,7 +383,7 @@ export default function AboutPage() {
               {areasServed.map((area) => (
                 <div
                   key={area}
-                  className="bg-slate-50 rounded-lg p-4 text-center hover:bg-blue-50 transition-colors"
+                  className="bg-ivory rounded-sm p-4 text-center hover:bg-blue-50 transition-colors"
                 >
                   <Home className="h-5 w-5 mx-auto mb-2 text-blue-600" />
                   <span className="text-slate-700 font-medium">{area}</span>
@@ -430,9 +430,9 @@ export default function AboutPage() {
           </section>
 
           {/* CTA */}
-          <section className="text-center bg-blue-600 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
+          <section className="text-center bg-blue-600 text-white rounded-sm p-8 md:p-12 max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              Book Suite 100 with Dr. Jan Duffy
+              Book the office with Dr. Jan Duffy
             </h2>
             <p className="text-xl text-blue-100 mb-8">
               Questions about buying or selling in Las Vegas? Call or text Dr.

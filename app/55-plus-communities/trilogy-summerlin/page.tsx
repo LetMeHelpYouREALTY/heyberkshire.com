@@ -101,7 +101,7 @@ export default function TrilogySummerlinPage() {
           <UniqueInterior path="/55-plus-communities/trilogy-summerlin" />
 
           {/* Quick Stats */}
-          <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
+          <section className="mb-16 bg-blue-900 text-white rounded-sm p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-2xl font-bold mb-8 text-center">
               800+ Shea Homes, $250–$350 HOA, $500K–$1.1M Band — Stats Before
               the Clubhouse
@@ -137,7 +137,7 @@ export default function TrilogySummerlinPage() {
           <FiftyFiveAmenities path="/55-plus-communities/trilogy-summerlin" />
 
           {/* Home Features */}
-          <section className="mb-16 bg-slate-50 rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
+          <section className="mb-16 bg-ivory rounded-sm p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-6 text-center">
               Open plans and first-floor primaries — walk one Shea row from the
               office
@@ -147,7 +147,7 @@ export default function TrilogySummerlinPage() {
               modern architecture, open layouts, and designer-selected finishes.
             </p>
             <div className="grid md:grid-cols-2 gap-6">
-              <div className="bg-white rounded-xl p-6 border border-slate-200">
+              <div className="bg-white rounded-sm p-6 border border-slate-200">
                 <h3 className="font-bold text-slate-900 mb-3">
                   Architecture & Design
                 </h3>
@@ -170,7 +170,7 @@ export default function TrilogySummerlinPage() {
                   </li>
                 </ul>
               </div>
-              <div className="bg-white rounded-xl p-6 border border-slate-200">
+              <div className="bg-white rounded-sm p-6 border border-slate-200">
                 <h3 className="font-bold text-slate-900 mb-3">
                   Features & Finishes
                 </h3>
@@ -202,7 +202,7 @@ export default function TrilogySummerlinPage() {
           <FiftyFiveFaqs path="/55-plus-communities/trilogy-summerlin" />
 
           {/* CTA */}
-          <section className="text-center bg-gradient-to-r from-rose-600 to-pink-600 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
+          <section className="text-center bg-gradient-to-r from-rose-600 to-pink-600 text-white rounded-sm p-8 md:p-12 max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
               Walk the Trilogy clubhouse pool 12–18 minutes from the office
             </h2>

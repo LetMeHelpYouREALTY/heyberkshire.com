@@ -80,7 +80,7 @@ export default function MarketReportPage() {
           </div>
 
           {/* Key Stats Overview */}
-          <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-6xl mx-auto">
+          <section className="mb-16 bg-blue-900 text-white rounded-sm p-8 md:p-12 max-w-6xl mx-auto">
             <h2 className="text-2xl font-bold mb-8 text-center">
               January 2026: $450K median, 28 DOM, 4,850 listings, 2.1 months
               inventory
@@ -137,7 +137,7 @@ export default function MarketReportPage() {
               What the January 2026 snapshot means at the office
             </h2>
             <div className="grid md:grid-cols-2 gap-6">
-              <div className="bg-white border border-slate-200 rounded-lg p-6">
+              <div className="bg-white border border-slate-200 rounded-sm p-6">
                 <h3 className="font-bold text-slate-900 mb-4 flex items-center">
                   <Home className="h-5 w-5 text-blue-600 mr-2" />
                   For Buyers
@@ -149,7 +149,7 @@ export default function MarketReportPage() {
                   <li>• New construction offering incentives</li>
                 </ul>
               </div>
-              <div className="bg-white border border-slate-200 rounded-lg p-6">
+              <div className="bg-white border border-slate-200 rounded-sm p-6">
                 <h3 className="font-bold text-slate-900 mb-4 flex items-center">
                   <DollarSign className="h-5 w-5 text-green-600 mr-2" />
                   For Sellers
@@ -209,7 +209,7 @@ export default function MarketReportPage() {
           <SupportFaqs path="/market-report" />
 
           {/* CTA */}
-          <section className="text-center bg-blue-600 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
+          <section className="text-center bg-blue-600 text-white rounded-sm p-8 md:p-12 max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
               Bring your APN to the office for a ZIP-level CMA
             </h2>

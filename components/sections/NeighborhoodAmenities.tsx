@@ -23,7 +23,7 @@ export default function NeighborhoodAmenities({
         priority
       />
       <p className="text-slate-700 mb-4">{copy.body}</p>
-      <div className="bg-white border border-slate-200 rounded-xl p-6">
+      <div className="bg-white border border-slate-200 rounded-sm p-6">
         <ul className="text-slate-600 text-sm space-y-3 mb-4">
           {copy.pins.map((pin) => (
             <li key={pin.name}>

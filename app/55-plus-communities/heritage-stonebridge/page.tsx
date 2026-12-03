@@ -102,7 +102,7 @@ export default function HeritageAtStonebridgePage() {
           <UniqueInterior path="/55-plus-communities/heritage-stonebridge" />
 
           {/* Quick Stats */}
-          <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
+          <section className="mb-16 bg-blue-900 text-white rounded-sm p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-2xl font-bold mb-8 text-center">
               1,100+ Homes, $175–$220 HOA, $400K–$750K Band — Stats Before the
               Guest List
@@ -138,12 +138,12 @@ export default function HeritageAtStonebridgePage() {
           <FiftyFiveAmenities path="/55-plus-communities/heritage-stonebridge" />
 
           {/* Location Benefits */}
-          <section className="mb-16 bg-slate-50 rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
+          <section className="mb-16 bg-ivory rounded-sm p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-6 text-center">
               Downtown Summerlin retail, 12–18 minutes from the office
             </h2>
             <div className="grid md:grid-cols-2 gap-6">
-              <div className="bg-white rounded-xl p-6 border border-slate-200">
+              <div className="bg-white rounded-sm p-6 border border-slate-200">
                 <div className="flex items-start">
                   <ShoppingBag className="h-6 w-6 text-purple-600 mr-3 flex-shrink-0" />
                   <div>
@@ -157,7 +157,7 @@ export default function HeritageAtStonebridgePage() {
                   </div>
                 </div>
               </div>
-              <div className="bg-white rounded-xl p-6 border border-slate-200">
+              <div className="bg-white rounded-sm p-6 border border-slate-200">
                 <div className="flex items-start">
                   <Mountain className="h-6 w-6 text-purple-600 mr-3 flex-shrink-0" />
                   <div>
@@ -171,7 +171,7 @@ export default function HeritageAtStonebridgePage() {
                   </div>
                 </div>
               </div>
-              <div className="bg-white rounded-xl p-6 border border-slate-200">
+              <div className="bg-white rounded-sm p-6 border border-slate-200">
                 <div className="flex items-start">
                   <Star className="h-6 w-6 text-purple-600 mr-3 flex-shrink-0" />
                   <div>
@@ -185,7 +185,7 @@ export default function HeritageAtStonebridgePage() {
                   </div>
                 </div>
               </div>
-              <div className="bg-white rounded-xl p-6 border border-slate-200">
+              <div className="bg-white rounded-sm p-6 border border-slate-200">
                 <div className="flex items-start">
                   <MapPin className="h-6 w-6 text-purple-600 mr-3 flex-shrink-0" />
                   <div>
@@ -208,7 +208,7 @@ export default function HeritageAtStonebridgePage() {
           <FiftyFiveFaqs path="/55-plus-communities/heritage-stonebridge" />
 
           {/* CTA */}
-          <section className="text-center bg-purple-600 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
+          <section className="text-center bg-purple-600 text-white rounded-sm p-8 md:p-12 max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
               Get on the Heritage gate list from the office, then Downtown
               Summerlin

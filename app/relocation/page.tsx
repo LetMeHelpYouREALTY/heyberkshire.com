@@ -171,7 +171,7 @@ export default function RelocationPage() {
               {relocationServices.map((service) => (
                 <div
                   key={service}
-                  className="flex items-center bg-white p-4 rounded-lg border border-slate-200"
+                  className="flex items-center bg-white p-4 rounded-sm border border-slate-200"
                 >
                   <CheckCircle className="h-5 w-5 text-green-500 mr-3 flex-shrink-0" />
                   <span className="text-slate-700 text-sm">{service}</span>
@@ -181,7 +181,7 @@ export default function RelocationPage() {
           </section>
 
           {/* Neighborhoods */}
-          <section className="mb-16 bg-slate-50 rounded-2xl p-8 md:p-12 max-w-6xl mx-auto">
+          <section className="mb-16 bg-ivory rounded-sm p-8 md:p-12 max-w-6xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-4 text-center">
               Summerlin, Henderson, or 55+ — one ZIP per inbound afternoon
             </h2>
@@ -195,7 +195,7 @@ export default function RelocationPage() {
               {popularRelocationAreas.map((area) => (
                 <div
                   key={area.name}
-                  className="bg-white border border-slate-200 rounded-xl p-6 hover:shadow-lg transition-shadow"
+                  className="bg-white border border-slate-200 rounded-sm p-6 hover:shadow-lg transition-shadow"
                 >
                   <div className="flex justify-between items-start mb-2">
                     <h3 className="font-bold text-lg text-slate-900">
@@ -227,7 +227,7 @@ export default function RelocationPage() {
 
           <section className="mb-16 max-w-5xl mx-auto">
             <div className="grid md:grid-cols-2 gap-6">
-              <div className="bg-white border border-slate-200 rounded-xl p-6">
+              <div className="bg-white border border-slate-200 rounded-sm p-6">
                 <h3 className="font-bold text-lg text-slate-900 mb-4 flex items-center">
                   <School className="h-5 w-5 text-blue-600 mr-2" />
                   Named School Campuses
@@ -256,7 +256,7 @@ export default function RelocationPage() {
                   </li>
                 </ul>
               </div>
-              <div className="bg-white border border-slate-200 rounded-xl p-6">
+              <div className="bg-white border border-slate-200 rounded-sm p-6">
                 <h3 className="font-bold text-lg text-slate-900 mb-4 flex items-center">
                   <Home className="h-5 w-5 text-blue-600 mr-2" />
                   Campus commute information
@@ -286,7 +286,7 @@ export default function RelocationPage() {
           </section>
 
           {/* Coming From California */}
-          <section className="mb-16 bg-blue-600 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
+          <section className="mb-16 bg-blue-600 text-white rounded-sm p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-2xl font-bold mb-4 text-center">
               California paycheck, Nevada PITI — run the net at the office
             </h2>
@@ -346,7 +346,7 @@ export default function RelocationPage() {
             <div className="text-center mt-8">
               <Link
                 href="/buyers/california-relocator"
-                className="inline-flex items-center bg-white text-blue-600 px-6 py-3 rounded-lg font-semibold hover:bg-blue-50 transition-colors"
+                className="inline-flex items-center bg-white text-blue-600 px-6 py-3 rounded-sm font-semibold hover:bg-blue-50 transition-colors"
               >
                 California Relocator Guide{" "}
                 <ArrowRight className="h-4 w-4 ml-2" />
@@ -365,7 +365,7 @@ export default function RelocationPage() {
               Jan to ensure a smooth transition—no gaps, no miscommunication.
             </p>
             <div className="grid md:grid-cols-3 gap-6">
-              <div className="text-center p-6 bg-slate-50 rounded-xl">
+              <div className="text-center p-6 bg-ivory rounded-sm">
                 <Globe className="h-12 w-12 text-blue-600 mx-auto mb-4" />
                 <h3 className="font-bold text-lg mb-2">Nationwide Network</h3>
                 <p className="text-slate-600 text-sm">
@@ -373,7 +373,7 @@ export default function RelocationPage() {
                   Dr. Jan
                 </p>
               </div>
-              <div className="text-center p-6 bg-slate-50 rounded-xl">
+              <div className="text-center p-6 bg-ivory rounded-sm">
                 <Shield className="h-12 w-12 text-blue-600 mx-auto mb-4" />
                 <h3 className="font-bold text-lg mb-2">
                   Coordinated Transactions
@@ -383,7 +383,7 @@ export default function RelocationPage() {
                   timelines
                 </p>
               </div>
-              <div className="text-center p-6 bg-slate-50 rounded-xl">
+              <div className="text-center p-6 bg-ivory rounded-sm">
                 <Users className="h-12 w-12 text-blue-600 mx-auto mb-4" />
                 <h3 className="font-bold text-lg mb-2">Trusted Referrals</h3>
                 <p className="text-slate-600 text-sm">
@@ -397,7 +397,7 @@ export default function RelocationPage() {
           <IntentFaqs path="/relocation" />
 
           {/* CTA */}
-          <section className="text-center bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
+          <section className="text-center bg-blue-900 text-white rounded-sm p-8 md:p-12 max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
               Book the office before the first inbound ZIP
             </h2>

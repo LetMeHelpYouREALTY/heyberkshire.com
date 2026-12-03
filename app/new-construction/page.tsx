@@ -186,7 +186,7 @@ export default function NewConstructionPage() {
               representation, expert contract review, and insider knowledge of
               builder incentives.
             </p>
-            <div className="bg-amber-50 border border-amber-200 rounded-xl p-6 text-left max-w-2xl mx-auto mb-8">
+            <div className="bg-amber-50 border border-amber-200 rounded-sm p-6 text-left max-w-2xl mx-auto mb-8">
               <div className="flex items-start">
                 <AlertTriangle className="h-6 w-6 text-amber-600 mr-3 flex-shrink-0 mt-1" />
                 <div>
@@ -225,7 +225,7 @@ export default function NewConstructionPage() {
 
           {/* Current Incentives Alert */}
           <section className="mb-16 max-w-5xl mx-auto">
-            <div className="bg-green-50 border-2 border-green-200 rounded-2xl p-8">
+            <div className="bg-green-50 border-2 border-green-200 rounded-sm p-8">
               <div className="flex items-center justify-between flex-wrap gap-4 mb-6">
                 <h2 className="text-2xl font-bold text-slate-900 flex items-center">
                   <Calendar className="h-7 w-7 text-green-600 mr-3" />
@@ -236,7 +236,7 @@ export default function NewConstructionPage() {
                 </span>
               </div>
               <div className="grid md:grid-cols-3 gap-6">
-                <div className="bg-white rounded-xl p-5 border border-green-100">
+                <div className="bg-white rounded-sm p-5 border border-green-100">
                   <div className="text-3xl font-bold text-green-600 mb-1">
                     4.99%
                   </div>
@@ -248,7 +248,7 @@ export default function NewConstructionPage() {
                     lenders
                   </div>
                 </div>
-                <div className="bg-white rounded-xl p-5 border border-green-100">
+                <div className="bg-white rounded-sm p-5 border border-green-100">
                   <div className="text-3xl font-bold text-green-600 mb-1">
                     $50K+
                   </div>
@@ -259,7 +259,7 @@ export default function NewConstructionPage() {
                     Design center and premium options at no additional cost
                   </div>
                 </div>
-                <div className="bg-white rounded-xl p-5 border border-green-100">
+                <div className="bg-white rounded-sm p-5 border border-green-100">
                   <div className="text-3xl font-bold text-green-600 mb-1">
                     6%
                   </div>
@@ -285,9 +285,9 @@ export default function NewConstructionPage() {
               {builders.map((builder) => (
                 <div
                   key={builder.name}
-                  className="bg-white border border-slate-200 rounded-xl overflow-hidden hover:shadow-lg transition-shadow"
+                  className="bg-white border border-slate-200 rounded-sm overflow-hidden hover:shadow-lg transition-shadow"
                 >
-                  <div className="bg-slate-900 text-white p-5 flex justify-between items-center">
+                  <div className="bg-blue-900 text-white p-5 flex justify-between items-center">
                     <div>
                       <h3 className="text-xl font-bold">{builder.name}</h3>
                       <span className="text-slate-400 text-sm">
@@ -315,7 +315,7 @@ export default function NewConstructionPage() {
                       </ul>
                     </div>
 
-                    <div className="bg-green-50 rounded-lg p-4 mb-4">
+                    <div className="bg-green-50 rounded-sm p-4 mb-4">
                       <div className="text-xs text-green-700 uppercase tracking-wide mb-1">
                         Current Incentive
                       </div>
@@ -352,7 +352,7 @@ export default function NewConstructionPage() {
                 <div className="bg-blue-600 text-white w-10 h-10 rounded-full flex items-center justify-center font-bold mr-4 flex-shrink-0">
                   1
                 </div>
-                <div className="bg-white border border-slate-200 rounded-xl p-6 flex-grow">
+                <div className="bg-white border border-slate-200 rounded-sm p-6 flex-grow">
                   <h3 className="font-bold text-slate-900 mb-2">
                     Register Dr. Jan Duffy as Your Agent BEFORE Visiting
                   </h3>
@@ -374,7 +374,7 @@ export default function NewConstructionPage() {
                 <div className="bg-blue-600 text-white w-10 h-10 rounded-full flex items-center justify-center font-bold mr-4 flex-shrink-0">
                   2
                 </div>
-                <div className="bg-white border border-slate-200 rounded-xl p-6 flex-grow">
+                <div className="bg-white border border-slate-200 rounded-sm p-6 flex-grow">
                   <h3 className="font-bold text-slate-900 mb-2">
                     Explore Communities & Compare Builders
                   </h3>
@@ -389,7 +389,7 @@ export default function NewConstructionPage() {
                 <div className="bg-blue-600 text-white w-10 h-10 rounded-full flex items-center justify-center font-bold mr-4 flex-shrink-0">
                   3
                 </div>
-                <div className="bg-white border border-slate-200 rounded-xl p-6 flex-grow">
+                <div className="bg-white border border-slate-200 rounded-sm p-6 flex-grow">
                   <h3 className="font-bold text-slate-900 mb-2">
                     Negotiate Contract & Design Center Selections
                   </h3>
@@ -404,7 +404,7 @@ export default function NewConstructionPage() {
                 <div className="bg-blue-600 text-white w-10 h-10 rounded-full flex items-center justify-center font-bold mr-4 flex-shrink-0">
                   4
                 </div>
-                <div className="bg-white border border-slate-200 rounded-xl p-6 flex-grow">
+                <div className="bg-white border border-slate-200 rounded-sm p-6 flex-grow">
                   <h3 className="font-bold text-slate-900 mb-2">
                     Monitor Construction & Conduct Walkthroughs
                   </h3>
@@ -419,7 +419,7 @@ export default function NewConstructionPage() {
                 <div className="bg-blue-600 text-white w-10 h-10 rounded-full flex items-center justify-center font-bold mr-4 flex-shrink-0">
                   5
                 </div>
-                <div className="bg-white border border-slate-200 rounded-xl p-6 flex-grow">
+                <div className="bg-white border border-slate-200 rounded-sm p-6 flex-grow">
                   <h3 className="font-bold text-slate-900 mb-2">
                     Final Walkthrough & Closing
                   </h3>
@@ -456,7 +456,7 @@ export default function NewConstructionPage() {
               ].map((item) => (
                 <div
                   key={item}
-                  className="flex items-center bg-white border border-slate-200 rounded-lg p-4"
+                  className="flex items-center bg-white border border-slate-200 rounded-sm p-4"
                 >
                   <CheckCircle className="h-5 w-5 text-green-500 mr-3 flex-shrink-0" />
                   <span className="text-slate-700">{item}</span>
@@ -466,7 +466,7 @@ export default function NewConstructionPage() {
           </section>
 
           {/* CTA */}
-          <section className="text-center bg-blue-600 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
+          <section className="text-center bg-blue-600 text-white rounded-sm p-8 md:p-12 max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
               Register Dr. Jan at the office before any Skye Canyon or Inspirada
               model

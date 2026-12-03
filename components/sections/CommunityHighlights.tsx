@@ -27,7 +27,7 @@ export default function CommunityHighlights({
       <p className="text-slate-700 mb-4">{copy.body}</p>
       <div className="grid md:grid-cols-2 gap-8">
         {copy.pins.map((pin) => (
-          <div key={pin.name} className="bg-slate-50 p-6 rounded-xl">
+          <div key={pin.name} className="bg-ivory p-6 rounded-sm">
             <h4 className="font-bold text-slate-900 text-lg mb-3">
               {pin.name}
             </h4>

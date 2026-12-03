@@ -71,7 +71,7 @@ export default function HomeValuationPage() {
 
           <div className="grid lg:grid-cols-2 gap-12 max-w-6xl mx-auto mb-16">
             {/* Calendly Widget */}
-            <div className="bg-white border border-slate-200 rounded-lg overflow-hidden">
+            <div className="bg-white border border-slate-200 rounded-sm overflow-hidden">
               <div className="bg-blue-600 text-white p-4 text-center">
                 <h2 className="text-2xl font-bold">
                   Book the CMA at the office — Calendly on this column
@@ -89,7 +89,7 @@ export default function HomeValuationPage() {
 
             {/* Value Prop */}
             <div className="space-y-8">
-              <div className="bg-slate-900 text-white rounded-lg p-8">
+              <div className="bg-blue-900 text-white rounded-sm p-8">
                 <h2 className="text-2xl font-bold mb-4">
                   APN at the office — comps, not a portal screenshot
                 </h2>
@@ -119,7 +119,7 @@ export default function HomeValuationPage() {
               </div>
 
               {/* Market Stats */}
-              <div className="bg-blue-50 rounded-lg p-8">
+              <div className="bg-blue-50 rounded-sm p-8">
                 <h3 className="font-bold text-slate-900 mb-4">
                   Las Vegas Market | January 2026
                 </h3>
@@ -186,8 +186,8 @@ export default function HomeValuationPage() {
               — not your APN
             </h2>
             <div className="overflow-x-auto">
-              <table className="w-full bg-white border border-slate-200 rounded-lg">
-                <thead className="bg-slate-50">
+              <table className="w-full bg-white border border-slate-200 rounded-sm">
+                <thead className="bg-ivory">
                   <tr>
                     <th className="px-6 py-3 text-left text-sm font-semibold text-slate-900">
                       Neighborhood
@@ -244,7 +244,7 @@ export default function HomeValuationPage() {
                   ].map((row, index) => (
                     <tr
                       key={row.area}
-                      className={index % 2 === 0 ? "bg-white" : "bg-slate-50"}
+                      className={index % 2 === 0 ? "bg-white" : "bg-ivory"}
                     >
                       <td className="px-6 py-4 font-medium text-slate-900">
                         {row.area}
@@ -275,7 +275,7 @@ export default function HomeValuationPage() {
                 <div className="bg-blue-600 text-white w-10 h-10 rounded-full flex items-center justify-center font-bold mr-4 flex-shrink-0">
                   1
                 </div>
-                <div className="bg-white border border-slate-200 rounded-xl p-6 flex-grow">
+                <div className="bg-white border border-slate-200 rounded-sm p-6 flex-grow">
                   <h3 className="font-bold text-slate-900 mb-2">
                     Share Your Property Details
                   </h3>
@@ -291,7 +291,7 @@ export default function HomeValuationPage() {
                 <div className="bg-blue-600 text-white w-10 h-10 rounded-full flex items-center justify-center font-bold mr-4 flex-shrink-0">
                   2
                 </div>
-                <div className="bg-white border border-slate-200 rounded-xl p-6 flex-grow">
+                <div className="bg-white border border-slate-200 rounded-sm p-6 flex-grow">
                   <h3 className="font-bold text-slate-900 mb-2">
                     Comprehensive Market Analysis
                   </h3>
@@ -307,7 +307,7 @@ export default function HomeValuationPage() {
                 <div className="bg-blue-600 text-white w-10 h-10 rounded-full flex items-center justify-center font-bold mr-4 flex-shrink-0">
                   3
                 </div>
-                <div className="bg-white border border-slate-200 rounded-xl p-6 flex-grow">
+                <div className="bg-white border border-slate-200 rounded-sm p-6 flex-grow">
                   <h3 className="font-bold text-slate-900 mb-2">
                     Feature Adjustments
                   </h3>
@@ -323,7 +323,7 @@ export default function HomeValuationPage() {
                 <div className="bg-blue-600 text-white w-10 h-10 rounded-full flex items-center justify-center font-bold mr-4 flex-shrink-0">
                   4
                 </div>
-                <div className="bg-white border border-slate-200 rounded-xl p-6 flex-grow">
+                <div className="bg-white border border-slate-200 rounded-sm p-6 flex-grow">
                   <h3 className="font-bold text-slate-900 mb-2">
                     Pricing Strategy Consultation
                   </h3>
@@ -340,7 +340,7 @@ export default function HomeValuationPage() {
           <IntentFaqs path="/home-valuation" />
 
           {/* CTA */}
-          <section className="text-center bg-blue-600 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
+          <section className="text-center bg-blue-600 text-white rounded-sm p-8 md:p-12 max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
               Bring the APN to the office or Calendly
             </h2>

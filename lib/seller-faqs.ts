@@ -85,7 +85,7 @@ export const sellerFaqs: Record<string, SellerFaqCopy> = {
     items: [
       {
         q: "If the job starts in three weeks, where does the listing file open?",
-        a: "At Suite 100 the same day you call. We can list immediately, price to last month's closes, and manage lockbox access after you leave. This page last published 2–4 week urgent sales as possible, not promised.",
+        a: "At the office the same day you call. We can list immediately, price to last month's closes, and manage lockbox access after you leave. This page last published 2–4 week urgent sales as possible, not promised.",
       },
       {
         q: "Should the Las Vegas closing share a calendar with the next city?",

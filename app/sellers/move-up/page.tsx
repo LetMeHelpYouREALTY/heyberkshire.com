@@ -65,7 +65,7 @@ export default function MoveUpSellerPage() {
           {/* Upgrade Path */}
           <section className="mb-16 max-w-5xl mx-auto">
             <div className="space-y-6">
-              <div className="bg-white border border-slate-200 rounded-xl p-6 flex items-center">
+              <div className="bg-white border border-slate-200 rounded-sm p-6 flex items-center">
                 <div className="flex-shrink-0 mr-6">
                   <div className="bg-blue-100 rounded-full p-3">
                     <HomeIcon className="h-6 w-6 text-blue-600" />
@@ -84,7 +84,7 @@ export default function MoveUpSellerPage() {
                 <ArrowRight className="h-6 w-6 text-blue-600 flex-shrink-0 ml-4" />
               </div>
 
-              <div className="bg-white border border-slate-200 rounded-xl p-6 flex items-center">
+              <div className="bg-white border border-slate-200 rounded-sm p-6 flex items-center">
                 <div className="flex-shrink-0 mr-6">
                   <div className="bg-green-100 rounded-full p-3">
                     <HomeIcon className="h-6 w-6 text-green-600" />
@@ -103,7 +103,7 @@ export default function MoveUpSellerPage() {
                 <ArrowRight className="h-6 w-6 text-green-600 flex-shrink-0 ml-4" />
               </div>
 
-              <div className="bg-white border border-slate-200 rounded-xl p-6 flex items-center">
+              <div className="bg-white border border-slate-200 rounded-sm p-6 flex items-center">
                 <div className="flex-shrink-0 mr-6">
                   <div className="bg-purple-100 rounded-full p-3">
                     <HomeIcon className="h-6 w-6 text-purple-600" />
@@ -127,7 +127,7 @@ export default function MoveUpSellerPage() {
           <LeftoverBand path="/sellers/move-up" slot={2} />
 
           {/* How We Handle Both */}
-          <section className="mb-16 bg-slate-50 rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
+          <section className="mb-16 bg-ivory rounded-sm p-8 md:p-12 max-w-5xl mx-auto">
             <div className="grid md:grid-cols-2 gap-8">
               <div>
                 <h3 className="font-bold text-lg text-slate-900 mb-4 flex items-center">
@@ -194,7 +194,7 @@ export default function MoveUpSellerPage() {
               </p>
             </div>
             <div className="grid md:grid-cols-3 gap-6">
-              <div className="bg-white border border-slate-200 rounded-xl p-6">
+              <div className="bg-white border border-slate-200 rounded-sm p-6">
                 <div className="bg-blue-100 rounded-full w-12 h-12 flex items-center justify-center mb-4">
                   <span className="text-blue-600 font-bold text-xl">1</span>
                 </div>
@@ -216,7 +216,7 @@ export default function MoveUpSellerPage() {
                   </p>
                 </div>
               </div>
-              <div className="bg-white border border-slate-200 rounded-xl p-6">
+              <div className="bg-white border border-slate-200 rounded-sm p-6">
                 <div className="bg-green-100 rounded-full w-12 h-12 flex items-center justify-center mb-4">
                   <span className="text-green-600 font-bold text-xl">2</span>
                 </div>
@@ -239,7 +239,7 @@ export default function MoveUpSellerPage() {
                   </p>
                 </div>
               </div>
-              <div className="bg-white border border-slate-200 rounded-xl p-6">
+              <div className="bg-white border border-slate-200 rounded-sm p-6">
                 <div className="bg-purple-100 rounded-full w-12 h-12 flex items-center justify-center mb-4">
                   <span className="text-purple-600 font-bold text-xl">3</span>
                 </div>
@@ -268,7 +268,7 @@ export default function MoveUpSellerPage() {
           <LeftoverBand path="/sellers/move-up" slot={4} />
 
           {/* Financing Options */}
-          <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
+          <section className="mb-16 bg-blue-900 text-white rounded-sm p-8 md:p-12 max-w-5xl mx-auto">
             <p className="text-slate-300 text-center mb-8 max-w-3xl mx-auto">
               Understanding your financing options is crucial for a successful
               move-up transaction. Dr. Jan works with trusted local lenders who
@@ -276,7 +276,7 @@ export default function MoveUpSellerPage() {
               into their next home.
             </p>
             <div className="grid md:grid-cols-2 gap-6">
-              <div className="bg-white/10 rounded-xl p-6">
+              <div className="bg-white/10 rounded-sm p-6">
                 <DollarSign className="h-8 w-8 text-green-400 mb-4" />
                 <h3 className="font-bold text-lg mb-2">Bridge Loans</h3>
                 <p className="text-slate-300 text-sm">
@@ -286,7 +286,7 @@ export default function MoveUpSellerPage() {
                   traditional mortgages but provide flexibility.
                 </p>
               </div>
-              <div className="bg-white/10 rounded-xl p-6">
+              <div className="bg-white/10 rounded-sm p-6">
                 <DollarSign className="h-8 w-8 text-blue-400 mb-4" />
                 <h3 className="font-bold text-lg mb-2">
                   Home Equity Line of Credit (HELOC)
@@ -297,7 +297,7 @@ export default function MoveUpSellerPage() {
                   rates than bridge loans but requires planning ahead.
                 </p>
               </div>
-              <div className="bg-white/10 rounded-xl p-6">
+              <div className="bg-white/10 rounded-sm p-6">
                 <Shield className="h-8 w-8 text-purple-400 mb-4" />
                 <h3 className="font-bold text-lg mb-2">Sale Contingency</h3>
                 <p className="text-slate-300 text-sm">
@@ -307,7 +307,7 @@ export default function MoveUpSellerPage() {
                   to structure these offers effectively.
                 </p>
               </div>
-              <div className="bg-white/10 rounded-xl p-6">
+              <div className="bg-white/10 rounded-sm p-6">
                 <Calendar className="h-8 w-8 text-amber-400 mb-4" />
                 <h3 className="font-bold text-lg mb-2">Rent-Back Agreement</h3>
                 <p className="text-slate-300 text-sm">
@@ -324,7 +324,7 @@ export default function MoveUpSellerPage() {
           <SellerFaqs path="/sellers/move-up" />
 
           {/* CTA */}
-          <section className="text-center bg-blue-600 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
+          <section className="text-center bg-blue-600 text-white rounded-sm p-8 md:p-12 max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
               January 2026 CMA on this APN at the office, not a slogan
             </h2>

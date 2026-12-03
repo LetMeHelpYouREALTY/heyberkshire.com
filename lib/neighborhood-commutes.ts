@@ -78,7 +78,7 @@ export const neighborhoodCommutes: Record<string, NeighborhoodCommuteCopy> = {
     body: "Ridges showings are 15–20 minutes from the office once the gate list is confirmed. Downtown Summerlin was previously published at 3 miles / about 8 minutes from the gates. Henderson Executive (HND) is the private-aviation pin on this page — 12 miles / about 18 minutes on the prior table — not a copied Strip row.",
     pins: [
       {
-        pin: "Suite 100 gate-list desk",
+        pin: "The office gate-list desk",
         typical: "15–20 min to the guardhouse",
         why: "Estate addresses are not texted on unsecured threads",
       },
@@ -130,7 +130,7 @@ export const neighborhoodCommutes: Record<string, NeighborhoodCommuteCopy> = {
     body: "Skye Canyon is 20–25 minutes via the 215 from the office. Builder registration happens at the office first. Floyd Lamb Park is adjacent (about 5 minutes on the prior table). Centennial Hills is the 5 mile / about 10 minute comparison so you are not mixing two northwest master plans by accident.",
     pins: [
       {
-        pin: "Suite 100 builder registration",
+        pin: "The office builder registration",
         typical: "Before the first model",
         why: "Dr. Jan is registered as buyer agent before Skye Center rows",
       },
@@ -156,7 +156,7 @@ export const neighborhoodCommutes: Record<string, NeighborhoodCommuteCopy> = {
     body: "Centennial Hills is 15–20 minutes via US-95 from the office. Downtown Summerlin was previously published at 6 miles / about 12 minutes off-peak from Centennial streets. We add Centennial Hills Park and Centennial Center on the same northwest loop so retail and trail pins are not a separate day.",
     pins: [
       {
-        pin: "Suite 100 via US-95",
+        pin: "The office via US-95",
         typical: "15–20 min",
         why: "Northwest start; mountain-view lots vs hospital-campus streets",
       },
@@ -182,7 +182,7 @@ export const neighborhoodCommutes: Record<string, NeighborhoodCommuteCopy> = {
     body: "Green Valley is 25–35 minutes via I-215 east from the office. The District at Green Valley Ranch is the tour midpoint. Downtown Henderson was previously published at 3 miles / about 8 minutes. Harry Reid International was 7 miles / about 12 minutes off-peak — closer than the west-valley airport run.",
     pins: [
       {
-        pin: "Suite 100 via I-215 east",
+        pin: "The office via I-215 east",
         typical: "25–35 min",
         why: "Henderson block; 35-year-old trees vs newer villages in one afternoon",
       },
@@ -205,10 +205,10 @@ export const neighborhoodCommutes: Record<string, NeighborhoodCommuteCopy> = {
   },
   "/neighborhoods/henderson": {
     h3: "Two Henderson villages from one west-valley start — trees vs rec campus",
-    body: "From Suite 100 we pick two contrasting Henderson villages as a 25–35 minute east run. Strip drives from many Henderson streets were previously published at about 8 miles / 15 minutes off-peak. Lake Mead was 15 miles / about 20 minutes. Coronado vs Green Valley High is timed by the listing street, not by the city name.",
+    body: "From the office we pick two contrasting Henderson villages as a 25–35 minute east run. Strip drives from many Henderson streets were previously published at about 8 miles / 15 minutes off-peak. Lake Mead was 15 miles / about 20 minutes. Coronado vs Green Valley High is timed by the listing street, not by the city name.",
     pins: [
       {
-        pin: "Suite 100 east run",
+        pin: "The office east run",
         typical: "25–35 min to the first Henderson village",
         why: "Green Valley vs Inspirada vs Water Street vs Lake Las Vegas — pick two",
       },
@@ -234,7 +234,7 @@ export const neighborhoodCommutes: Record<string, NeighborhoodCommuteCopy> = {
     body: "Inspirada is 30–40 minutes from the office. Tours hit the central park and amenity center, then Green Valley (previously 5 miles / about 10 minutes) if you want 35-year-old trees on the same day. Harry Reid International was 10 miles / about 15 minutes off-peak on the prior Inspirada table.",
     pins: [
       {
-        pin: "Suite 100 to Inspirada Town Center",
+        pin: "The office to Inspirada Town Center",
         typical: "30–40 min",
         why: "South Henderson block; builder registration still starts west",
       },
@@ -260,7 +260,7 @@ export const neighborhoodCommutes: Record<string, NeighborhoodCommuteCopy> = {
     body: "North Las Vegas is 20–25 minutes via US-95 / I-15 from the office. Aliante recreation is the north anchor. Downtown Las Vegas was previously published at 8 miles / about 15 minutes off-peak. Nellis-area streets can change campus zones — we do not copy a downtown magnet onto this commute.",
     pins: [
       {
-        pin: "Suite 100 via US-95 / I-15",
+        pin: "The office via US-95 / I-15",
         typical: "20–25 min",
         why: "Aliante, Craig Road, and new villages sequenced as one north tour",
       },
@@ -286,7 +286,7 @@ export const neighborhoodCommutes: Record<string, NeighborhoodCommuteCopy> = {
     body: "Mountains Edge is 20–30 minutes via the southwest Beltway from the GBP pin. I-215 / I-15 access: Strip about 15–20 minutes, airport about 20 minutes on the unique-interior facts. Southern Highlands is the 5 mile / about 10 minute golf comparison so southwest luxury is not mixed with Exploration Peak trails by accident.",
     pins: [
       {
-        pin: "Suite 100 via southwest Beltway",
+        pin: "The office via southwest Beltway",
         typical: "20–30 min",
         why: "Trailhead first, then tile-roof resale streets on one loop",
       },

@@ -23,7 +23,7 @@ export default function NeighborhoodParks({ path }: NeighborhoodParksProps) {
         priority
       />
       <p className="text-slate-700 mb-4">{copy.body}</p>
-      <div className="bg-green-50 border border-green-200 rounded-xl p-6">
+      <div className="bg-green-50 border border-green-200 rounded-sm p-6">
         <ul className="grid md:grid-cols-2 gap-4 text-slate-600 text-sm">
           {copy.pins.map((pin) => (
             <li key={pin.name}>

@@ -101,7 +101,7 @@ export default function SoleraAnthemPage() {
           <UniqueInterior path="/55-plus-communities/solera-anthem" />
 
           {/* Quick Stats */}
-          <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
+          <section className="mb-16 bg-blue-900 text-white rounded-sm p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-2xl font-bold mb-8 text-center">
               1,200+ Homes, $170–$210 HOA, $380K–$650K Band — Stats Before the
               Henderson Drive
@@ -137,12 +137,12 @@ export default function SoleraAnthemPage() {
           <FiftyFiveAmenities path="/55-plus-communities/solera-anthem" />
 
           {/* Henderson Location */}
-          <section className="mb-16 bg-slate-50 rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
+          <section className="mb-16 bg-ivory rounded-sm p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-6 text-center">
               Anthem parks, staffed gate, 30–35 minutes from the office
             </h2>
             <div className="grid md:grid-cols-2 gap-6">
-              <div className="bg-white rounded-xl p-6 border border-slate-200">
+              <div className="bg-white rounded-sm p-6 border border-slate-200">
                 <div className="flex items-start">
                   <Shield className="h-6 w-6 text-teal-600 mr-3 flex-shrink-0" />
                   <div>
@@ -157,7 +157,7 @@ export default function SoleraAnthemPage() {
                   </div>
                 </div>
               </div>
-              <div className="bg-white rounded-xl p-6 border border-slate-200">
+              <div className="bg-white rounded-sm p-6 border border-slate-200">
                 <div className="flex items-start">
                   <Mountain className="h-6 w-6 text-teal-600 mr-3 flex-shrink-0" />
                   <div>
@@ -172,7 +172,7 @@ export default function SoleraAnthemPage() {
                   </div>
                 </div>
               </div>
-              <div className="bg-white rounded-xl p-6 border border-slate-200">
+              <div className="bg-white rounded-sm p-6 border border-slate-200">
                 <div className="flex items-start">
                   <MapPin className="h-6 w-6 text-teal-600 mr-3 flex-shrink-0" />
                   <div>
@@ -186,7 +186,7 @@ export default function SoleraAnthemPage() {
                   </div>
                 </div>
               </div>
-              <div className="bg-white rounded-xl p-6 border border-slate-200">
+              <div className="bg-white rounded-sm p-6 border border-slate-200">
                 <div className="flex items-start">
                   <DollarSign className="h-6 w-6 text-teal-600 mr-3 flex-shrink-0" />
                   <div>
@@ -209,7 +209,7 @@ export default function SoleraAnthemPage() {
           <FiftyFiveFaqs path="/55-plus-communities/solera-anthem" />
 
           {/* CTA */}
-          <section className="text-center bg-teal-600 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
+          <section className="text-center bg-teal-600 text-white rounded-sm p-8 md:p-12 max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
               Tour Solera's 1,200-home campus with nearby Anthem parks
             </h2>

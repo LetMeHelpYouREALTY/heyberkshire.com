@@ -99,7 +99,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
   },
   "/neighborhoods/henderson": {
     h2: "Henderson villages sequenced from one west-valley start",
-    body: "Green Valley, Anthem, Inspirada, Water Street, and Lake Las Vegas are not interchangeable. From Suite 100 we pick two contrasting villages and tour them as a 25–35 minute east run so you compare trees vs new rec campuses in one afternoon.",
+    body: "Green Valley, Anthem, Inspirada, Water Street, and Lake Las Vegas are not interchangeable. From the office we pick two contrasting villages and tour them as a 25–35 minute east run so you compare trees vs new rec campuses in one afternoon.",
     facts: [
       "Nevada's second-largest city; 60+ parks and 15–25 minute Strip drives by village",
       "Coronado High School commute is a common Henderson comparison",
@@ -420,7 +420,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
   },
   "/sellers/relocation": {
     h2: "Las Vegas closing dates lined up with the next city",
-    body: "Destination agents are briefed from this office so your Las Vegas sale and the next purchase share a calendar. Outbound sale coordination is a Suite 100 plus destination-agent call.",
+    body: "Destination agents are briefed from this office so your Las Vegas sale and the next purchase share a calendar. Outbound sale coordination is a the office plus destination-agent call.",
     facts: [
       "Corporate and individual relocations",
       "Named campuses and commute times for the destination if you stay local first",

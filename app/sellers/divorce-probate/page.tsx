@@ -66,7 +66,7 @@ export default function DivorceProbatePage() {
           <LeftoverBand path="/sellers/divorce-probate" slot={1} />
 
           {/* Our Approach */}
-          <section className="mb-16 bg-slate-50 rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
+          <section className="mb-16 bg-ivory rounded-sm p-8 md:p-12 max-w-5xl mx-auto">
             <div className="grid md:grid-cols-3 gap-8">
               <div className="text-center">
                 <div className="bg-white w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 shadow-sm">
@@ -111,7 +111,7 @@ export default function DivorceProbatePage() {
 
           {/* Legal Coordination */}
           <section className="mb-16 max-w-5xl mx-auto">
-            <div className="bg-blue-50 border border-blue-200 rounded-xl p-8">
+            <div className="bg-blue-50 border border-blue-200 rounded-sm p-8">
               <div className="flex items-center mb-4">
                 <FileText className="h-6 w-6 text-blue-600 mr-2" />
                 <h3 className="font-bold text-xl text-slate-900">
@@ -170,7 +170,7 @@ export default function DivorceProbatePage() {
               </p>
             </div>
             <div className="grid md:grid-cols-2 gap-8">
-              <div className="bg-white border border-slate-200 rounded-xl p-6">
+              <div className="bg-white border border-slate-200 rounded-sm p-6">
                 <h3 className="font-bold text-lg text-slate-900 mb-4">
                   Nevada Divorce Sales
                 </h3>
@@ -203,7 +203,7 @@ export default function DivorceProbatePage() {
                   </li>
                 </ul>
               </div>
-              <div className="bg-white border border-slate-200 rounded-xl p-6">
+              <div className="bg-white border border-slate-200 rounded-sm p-6">
                 <h3 className="font-bold text-lg text-slate-900 mb-4">
                   Nevada Probate Sales
                 </h3>
@@ -242,13 +242,13 @@ export default function DivorceProbatePage() {
           <LeftoverBand path="/sellers/divorce-probate" slot={3} />
 
           {/* The Process */}
-          <section className="mb-16 bg-slate-50 rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
+          <section className="mb-16 bg-ivory rounded-sm p-8 md:p-12 max-w-5xl mx-auto">
             <div className="space-y-6">
               <div className="flex items-start">
                 <div className="bg-blue-600 text-white w-10 h-10 rounded-full flex items-center justify-center font-bold mr-4 flex-shrink-0">
                   1
                 </div>
-                <div className="bg-white border border-slate-200 rounded-xl p-6 flex-grow">
+                <div className="bg-white border border-slate-200 rounded-sm p-6 flex-grow">
                   <h3 className="font-bold text-slate-900 mb-2">
                     Confidential Initial Consultation
                   </h3>
@@ -264,7 +264,7 @@ export default function DivorceProbatePage() {
                 <div className="bg-blue-600 text-white w-10 h-10 rounded-full flex items-center justify-center font-bold mr-4 flex-shrink-0">
                   2
                 </div>
-                <div className="bg-white border border-slate-200 rounded-xl p-6 flex-grow">
+                <div className="bg-white border border-slate-200 rounded-sm p-6 flex-grow">
                   <h3 className="font-bold text-slate-900 mb-2">
                     Professional Valuation & Documentation
                   </h3>
@@ -280,7 +280,7 @@ export default function DivorceProbatePage() {
                 <div className="bg-blue-600 text-white w-10 h-10 rounded-full flex items-center justify-center font-bold mr-4 flex-shrink-0">
                   3
                 </div>
-                <div className="bg-white border border-slate-200 rounded-xl p-6 flex-grow">
+                <div className="bg-white border border-slate-200 rounded-sm p-6 flex-grow">
                   <h3 className="font-bold text-slate-900 mb-2">
                     Coordinated Listing Strategy
                   </h3>
@@ -296,7 +296,7 @@ export default function DivorceProbatePage() {
                 <div className="bg-blue-600 text-white w-10 h-10 rounded-full flex items-center justify-center font-bold mr-4 flex-shrink-0">
                   4
                 </div>
-                <div className="bg-white border border-slate-200 rounded-xl p-6 flex-grow">
+                <div className="bg-white border border-slate-200 rounded-sm p-6 flex-grow">
                   <h3 className="font-bold text-slate-900 mb-2">
                     Multi-Party Communication
                   </h3>
@@ -312,7 +312,7 @@ export default function DivorceProbatePage() {
                 <div className="bg-blue-600 text-white w-10 h-10 rounded-full flex items-center justify-center font-bold mr-4 flex-shrink-0">
                   5
                 </div>
-                <div className="bg-white border border-slate-200 rounded-xl p-6 flex-grow">
+                <div className="bg-white border border-slate-200 rounded-sm p-6 flex-grow">
                   <h3 className="font-bold text-slate-900 mb-2">
                     Clean Closing & Distribution
                   </h3>
@@ -333,7 +333,7 @@ export default function DivorceProbatePage() {
           {/* Why Experience Matters */}
           <section className="mb-16 max-w-5xl mx-auto">
             <div className="grid md:grid-cols-3 gap-6">
-              <div className="bg-white border border-slate-200 rounded-xl p-6 text-center">
+              <div className="bg-white border border-slate-200 rounded-sm p-6 text-center">
                 <Shield className="h-10 w-10 text-blue-600 mx-auto mb-4" />
                 <h3 className="font-bold text-slate-900 mb-2">
                   Credibility & Trust
@@ -344,7 +344,7 @@ export default function DivorceProbatePage() {
                   attorneys, judges, and opposing parties for their integrity.
                 </p>
               </div>
-              <div className="bg-white border border-slate-200 rounded-xl p-6 text-center">
+              <div className="bg-white border border-slate-200 rounded-sm p-6 text-center">
                 <Scale className="h-10 w-10 text-blue-600 mx-auto mb-4" />
                 <h3 className="font-bold text-slate-900 mb-2">
                   Professional Standards
@@ -355,7 +355,7 @@ export default function DivorceProbatePage() {
                   paper trail for legal proceedings.
                 </p>
               </div>
-              <div className="bg-white border border-slate-200 rounded-xl p-6 text-center">
+              <div className="bg-white border border-slate-200 rounded-sm p-6 text-center">
                 <Users className="h-10 w-10 text-blue-600 mx-auto mb-4" />
                 <h3 className="font-bold text-slate-900 mb-2">
                   Expert Network
@@ -373,7 +373,7 @@ export default function DivorceProbatePage() {
           <ExpertQuote path="/sellers/divorce-probate" />
 
           {/* CTA */}
-          <section className="text-center bg-slate-800 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
+          <section className="text-center bg-slate-800 text-white rounded-sm p-8 md:p-12 max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
               Call the office — this file is not a group showing
             </h2>

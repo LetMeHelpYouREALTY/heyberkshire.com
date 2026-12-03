@@ -30,7 +30,7 @@ export const supportFaqs: Record<string, SupportFaqCopy> = {
         a: "RealScout widgets appear here and on /listings. Matching stays in RealScout; we sequence the drive from this desk. Agent ID QWdlbnQtMjI1MDUw. Call the office after you save a list.",
       },
       {
-        q: "What hours is Suite 100 open for a walk-in?",
+        q: "What hours is the office open for a walk-in?",
         a: "Monday–Friday 9am–6pm, Saturday 10am–4pm, Sunday by appointment. Directions and Google Reviews are in the footer on every page.",
       },
       {
@@ -40,10 +40,10 @@ export const supportFaqs: Record<string, SupportFaqCopy> = {
     ],
   },
   "/contact": {
-    h2: "Walk-in, Calendly, or call — how Suite 100 actually answers",
+    h2: "Walk-in, Calendly, or call — how the office actually answers",
     items: [
       {
-        q: "Can I walk into Suite 100 without a Calendly hold?",
+        q: "Can I walk into the office without a Calendly hold?",
         a: "Yes during posted hours: Monday–Friday 9am–6pm, Saturday 10am–4pm, Sunday by appointment. Address is the Lake Mead Blvd office. Call or text Dr. Jan if you are already in the parking lot.",
       },
       {
@@ -98,7 +98,7 @@ export const supportFaqs: Record<string, SupportFaqCopy> = {
       },
       {
         q: "Where are HOA dues checked before I write an offer from this search?",
-        a: "At Suite 100 or on the listing packet before the offer. This page last published HOA ranges from about $25/month for basic maintenance to $400+/month for guard-gated product, with many streets in a $50–$150 band. Confirm the packet for the APN — not this range.",
+        a: "At the office or on the listing packet before the offer. This page last published HOA ranges from about $25/month for basic maintenance to $400+/month for guard-gated product, with many streets in a $50–$150 band. Confirm the packet for the APN — not this range.",
       },
     ],
   },
@@ -149,7 +149,7 @@ export const supportFaqs: Record<string, SupportFaqCopy> = {
     items: [
       {
         q: "Where are these 2026 forces applied to a specific ZIP?",
-        a: "At Suite 100. California inbound demand, data-center hiring, no state income tax, new-construction inventory, and mortgage-rate ranges are briefing notes — not a forecast letter.",
+        a: "At the office. California inbound demand, data-center hiring, no state income tax, new-construction inventory, and mortgage-rate ranges are briefing notes — not a forecast letter.",
       },
       {
         q: "What median and DOM did the insights page last publish for January 2026?",

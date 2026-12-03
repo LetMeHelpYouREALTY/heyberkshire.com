@@ -8,7 +8,7 @@ import { realscout } from "@/lib/contact";
 export default function RealScoutListings() {
   return (
     <section
-      className="py-16 md:py-24 bg-slate-50"
+      className="py-16 md:py-24 bg-ivory"
       aria-labelledby="featured-properties-heading"
     >
       <div className="container mx-auto px-4">

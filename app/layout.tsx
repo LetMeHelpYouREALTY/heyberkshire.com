@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { GeistSans } from "geist/font/sans";
+import { Cormorant_Garamond } from "next/font/google";
 import "./globals.css";
 import { headers } from "next/headers";
 import { getDomainConfig, isKnownHost } from "@/lib/domain-config";
@@ -17,6 +18,13 @@ import { photos } from "@/lib/media";
 import { generateWebSiteSchema, combineSchemas } from "@/lib/schema";
 import { buildSiteNodes } from "@/lib/entity-schema";
 import { realscout, nap, resolveSiteUrl } from "@/lib/contact";
+
+const display = Cormorant_Garamond({
+  subsets: ["latin"],
+  weight: ["500", "600", "700"],
+  display: "swap",
+  variable: "--font-display",
+});
 
 export async function generateMetadata(): Promise<Metadata> {
   const domain = (await headers()).get("x-domain") || "";
@@ -66,7 +74,7 @@ export default async function RootLayout({
   );
 
   return (
-    <html lang="en" className={GeistSans.className}>
+    <html lang="en" className={`${GeistSans.className} ${display.variable}`}>
       <head>
         <link rel="preconnect" href="https://em.realscout.com" />
         <link rel="dns-prefetch" href="https://em.realscout.com" />

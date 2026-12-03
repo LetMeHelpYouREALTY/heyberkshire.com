@@ -69,7 +69,7 @@ export default function WhyChooseUs() {
             return (
               <div
                 key={feature.title}
-                className="flex flex-col items-center text-center p-6 rounded-lg hover:bg-slate-50 transition-colors"
+                className="flex flex-col items-center text-center p-6 rounded-sm hover:bg-ivory transition-colors"
               >
                 <div className="bg-blue-100 rounded-full p-4 mb-4">
                   <Icon className="h-8 w-8 text-blue-600" aria-hidden="true" />

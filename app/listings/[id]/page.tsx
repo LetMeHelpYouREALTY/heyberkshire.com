@@ -48,7 +48,7 @@ export default async function PropertyPage(props: PropertyPageProps) {
               meet at the property. Dr. Jan Duffy can pull the listing packet,
               comps, and a private showing time.
             </p>
-            <div className="relative h-64 md:h-80 rounded-lg overflow-hidden mb-6">
+            <div className="relative h-64 md:h-80 rounded-sm overflow-hidden mb-6">
               <Image
                 src={mediaUrl(photos.homeHero.src)}
                 alt={photos.homeHero.alt}
@@ -96,7 +96,7 @@ export default async function PropertyPage(props: PropertyPageProps) {
             </div>
           </div>
           <aside className="md:col-span-1">
-            <div className="bg-white border border-slate-200 rounded-lg p-6 sticky top-24">
+            <div className="bg-white border border-slate-200 rounded-sm p-6 sticky top-24">
               <h2 className="text-xl font-bold text-slate-900 mb-2">
                 Dr. Jan Duffy
               </h2>

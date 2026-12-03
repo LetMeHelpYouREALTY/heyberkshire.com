@@ -26,7 +26,7 @@ export default function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="bg-slate-900 text-white">
+    <footer className="bg-blue-900 text-white">
       <div className="container mx-auto px-4 py-12 md:py-16">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12">
           <div>
@@ -224,7 +224,7 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="mt-10 rounded-lg overflow-hidden border border-slate-800">
+        <div className="mt-10 rounded-sm overflow-hidden border border-blue-800">
           <iframe
             title="Map to the Dr. Jan Duffy office in Las Vegas"
             src={maps.embedSrc}
@@ -234,7 +234,7 @@ export default function Footer() {
           />
         </div>
 
-        <div className="border-t border-slate-800 mt-8 pt-8">
+        <div className="border-t border-blue-800 mt-8 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
             <p className="text-slate-400 text-sm text-center md:text-left">
               © {currentYear} {nap.shortName}, REALTOR®. All rights reserved.

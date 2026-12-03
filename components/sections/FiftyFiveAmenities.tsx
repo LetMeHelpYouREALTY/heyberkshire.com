@@ -33,7 +33,7 @@ export default function FiftyFiveAmenities({ path }: FiftyFiveAmenitiesProps) {
         {copy.pins.map((pin) => (
           <div
             key={pin.name}
-            className="bg-white border border-slate-200 rounded-xl p-6"
+            className="bg-white border border-slate-200 rounded-sm p-6"
           >
             <h3 className="font-bold text-slate-900 mb-2">{pin.name}</h3>
             <p className="text-slate-600 text-sm">{pin.note}</p>

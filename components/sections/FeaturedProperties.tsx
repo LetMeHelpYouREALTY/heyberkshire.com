@@ -18,7 +18,7 @@ interface Property {
 }
 
 const PropertyCard = ({ property }: { property: Property }) => (
-  <div className="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
+  <div className="bg-white rounded-sm shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
     <div className="relative h-48 md:h-64">
       <Image
         src={mediaUrl(property.image)}
@@ -93,7 +93,7 @@ const properties: Property[] = [
 
 export default function FeaturedProperties() {
   return (
-    <section className="py-16 md:py-24 bg-slate-50">
+    <section className="py-16 md:py-24 bg-ivory">
       <div className="container mx-auto px-4">
         <div className="flex flex-col md:flex-row justify-between items-center mb-12">
           <div>

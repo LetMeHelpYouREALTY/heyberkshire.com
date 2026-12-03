@@ -67,7 +67,7 @@ export const neighborhoodAmenities: Record<string, NeighborhoodAmenityCopy> = {
       },
       {
         name: "Downtown Summerlin",
-        note: "High-end retail after the gate. Same west-valley clock as Suite 100 — 15–20 minutes from The Ridges streets.",
+        note: "High-end retail after the gate. Same west-valley clock as the office — 15–20 minutes from The Ridges streets.",
       },
       {
         name: "Henderson Executive Airport",
@@ -121,7 +121,7 @@ export const neighborhoodAmenities: Record<string, NeighborhoodAmenityCopy> = {
       },
       {
         name: "Centennial Hills Hospital",
-        note: "Full-service hospital and ER on the US-95 corridor. Suite 100 is a separate west-valley start — we do not pretend it is next door.",
+        note: "Full-service hospital and ER on the US-95 corridor. The office is a separate west-valley start — we do not pretend it is next door.",
       },
       {
         name: "Centennial Center retail",

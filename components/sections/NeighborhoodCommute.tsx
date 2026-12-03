@@ -22,11 +22,11 @@ export default function NeighborhoodCommute({
         photo={commutePhotoForPath(path)}
         priority
       />
-      <div className="bg-white border border-slate-200 rounded-xl p-6">
+      <div className="bg-white border border-slate-200 rounded-sm p-6">
         <p className="text-slate-700 mb-4">{copy.body}</p>
         <div className="overflow-x-auto mb-4">
-          <table className="w-full border border-slate-200 rounded-lg">
-            <thead className="bg-slate-50">
+          <table className="w-full border border-slate-200 rounded-sm">
+            <thead className="bg-ivory">
               <tr>
                 <th className="px-4 py-3 text-left text-sm font-semibold text-slate-900">
                   Pin

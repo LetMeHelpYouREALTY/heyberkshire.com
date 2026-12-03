@@ -44,7 +44,7 @@ export const neighborhoodFaqs: Record<string, NeighborhoodFaqCopy> = {
     ],
   },
   "/neighborhoods/summerlin": {
-    h2: "Summerlin questions we actually answer before we leave Suite 100",
+    h2: "Summerlin questions we actually answer before we leave the office",
     items: [
       {
         q: "How long is a Summerlin village tour from the office?",
@@ -86,7 +86,7 @@ export const neighborhoodFaqs: Record<string, NeighborhoodFaqCopy> = {
     ],
   },
   "/neighborhoods/southern-highlands": {
-    h2: "I-15 south questions: clubhouse, Harry Reid, and Suite 100",
+    h2: "I-15 south questions: clubhouse, Harry Reid, and the office",
     items: [
       {
         q: "How far is Southern Highlands from the office versus Harry Reid?",
@@ -128,7 +128,7 @@ export const neighborhoodFaqs: Record<string, NeighborhoodFaqCopy> = {
     ],
   },
   "/neighborhoods/centennial-hills": {
-    h2: "US-95 questions: park loop, Arbor View, and Suite 100",
+    h2: "US-95 questions: park loop, Arbor View, and the office",
     items: [
       {
         q: "Is Centennial Hills a US-95 loop from the office or a 215 hop?",
@@ -212,7 +212,7 @@ export const neighborhoodFaqs: Record<string, NeighborhoodFaqCopy> = {
     ],
   },
   "/neighborhoods/north-las-vegas": {
-    h2: "Aliante rec, Craig Road jobs, and Suite 100 — not a downtown FAQ",
+    h2: "Aliante rec, Craig Road jobs, and the office — not a downtown FAQ",
     items: [
       {
         q: "Is Aliante sequenced with Craig Road from the office?",
@@ -237,7 +237,7 @@ export const neighborhoodFaqs: Record<string, NeighborhoodFaqCopy> = {
     items: [
       {
         q: "Do Mountains Edge tours start at Exploration Peak or at the office?",
-        a: "Suite 100 first (20–30 minutes via the southwest Beltway), then Exploration Peak Park as the trailhead pin on the same showing block. Southern Highlands Golf Club is about 5 miles / 10 minutes if you want a southwest golf comparison the same day.",
+        a: "The office first (20–30 minutes via the southwest Beltway), then Exploration Peak Park as the trailhead pin on the same showing block. Southern Highlands Golf Club is about 5 miles / 10 minutes if you want a southwest golf comparison the same day.",
       },
       {
         q: "What January 2026 median was published for Mountains Edge?",

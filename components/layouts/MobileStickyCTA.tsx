@@ -17,7 +17,7 @@ export default function MobileStickyCTA() {
         </a>
         <Link
           href="/contact"
-          className="flex-1 inline-flex items-center justify-center min-h-[44px] rounded-md border border-slate-300 text-slate-900 font-semibold text-sm hover:bg-slate-50"
+          className="flex-1 inline-flex items-center justify-center min-h-[44px] rounded-md border border-slate-300 text-slate-900 font-semibold text-sm hover:bg-ivory"
         >
           <Mail className="h-4 w-4 mr-2" aria-hidden="true" />
           Message

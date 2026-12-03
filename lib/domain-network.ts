@@ -53,7 +53,8 @@ export const domainNetwork: readonly DomainNetworkEntry[] = [
   {
     domain: "probaterealestatesales.com",
     role: "retained",
-    reason: "High-intent niche site with its own GBP (Probate Real Estate Sales).",
+    reason:
+      "High-intent niche site with its own GBP (Probate Real Estate Sales).",
   },
   {
     domain: "heyberkshire.com",
@@ -93,7 +94,8 @@ export const domainNetwork: readonly DomainNetworkEntry[] = [
     domain: "searchforlasvegashomes.com",
     role: "redirect-proposed",
     target: "https://www.nevadarealestatemarket.com/listings",
-    reason: "Generic home-search domain overlapping the market hub; no GBP pin.",
+    reason:
+      "Generic home-search domain overlapping the market hub; no GBP pin.",
   },
   {
     domain: "lasvegashomeexpert.com",
@@ -105,7 +107,8 @@ export const domainNetwork: readonly DomainNetworkEntry[] = [
     domain: "searchforhomesinhenderson.com",
     role: "redirect-proposed",
     target: "https://www.nevadarealestatemarket.com/neighborhoods/henderson",
-    reason: "Henderson search page; the hub has /neighborhoods/henderson (200).",
+    reason:
+      "Henderson search page; the hub has /neighborhoods/henderson (200).",
   },
   {
     domain: "goodtoknowrealtor.com",

@@ -61,7 +61,7 @@ export const fiftyFiveFaqs: Record<string, FiftyFiveFaqCopy> = {
       },
       {
         q: "Do Sun City Summerlin tours start at the office or at a rec center?",
-        a: "Suite 100 first so age-restriction and HOA questions are on paper. Then we pick the rec center you will actually use. Register before walking model streets.",
+        a: "The office first so age-restriction and HOA questions are on paper. Then we pick the rec center you will actually use. Register before walking model streets.",
       },
     ],
   },

@@ -37,7 +37,7 @@ export const fiftyFiveAmenities: Record<string, FiftyFiveAmenityCopy> = {
   },
   "/55-plus-communities/sun-city-summerlin": {
     h2: "Highland Falls, Palm Valley, Eagle Crest — three courses, four rec buildings",
-    body: "We pick one rec building and one course per visit so you are not touring 7,700 homes in a blur. Suite 100 is 10–15 minutes.",
+    body: "We pick one rec building and one course per visit so you are not touring 7,700 homes in a blur. The office is 10–15 minutes.",
     pins: [
       {
         name: "Mountain Shadows Recreation Center",
@@ -127,7 +127,7 @@ export const fiftyFiveAmenities: Record<string, FiftyFiveAmenityCopy> = {
   },
   "/55-plus-communities/sun-city-aliante": {
     h2: "Aliante rec and golf, then Craig Road — North Las Vegas 55+ pins",
-    body: "Not a Summerlin rec day. Aliante rec sits with desert-hills golf. Suite 100 is a west-valley start; we drive northwest as its own loop.",
+    body: "Not a Summerlin rec day. Aliante rec sits with desert-hills golf. The office is a west-valley start; we drive northwest as its own loop.",
     pins: [
       {
         name: "Sun City Aliante recreation",

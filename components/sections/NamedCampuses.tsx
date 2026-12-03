@@ -20,7 +20,7 @@ export default function NamedCampuses({ path }: NamedCampusesProps) {
         photo={campusPhotoForPath(path)}
         priority
       />
-      <div className="bg-white border border-slate-200 rounded-xl p-6">
+      <div className="bg-white border border-slate-200 rounded-sm p-6">
         <p className="text-slate-700 mb-4">{copy.body}</p>
         <ul className="text-slate-600 text-sm space-y-2 mb-4">
           {copy.campuses.map((campus) => (

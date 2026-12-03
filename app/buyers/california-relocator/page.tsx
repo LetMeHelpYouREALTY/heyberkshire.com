@@ -86,16 +86,16 @@ export default function CaliforniaRelocatorPage() {
           <LeftoverBand path="/buyers/california-relocator" />
 
           {/* Tax Savings Comparison */}
-          <section className="mb-16 bg-gradient-to-br from-green-600 to-green-700 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
+          <section className="mb-16 bg-gradient-to-br from-green-600 to-green-700 text-white rounded-sm p-8 md:p-12 max-w-5xl mx-auto">
             <div className="grid md:grid-cols-3 gap-8 mb-8">
-              <div className="text-center bg-white/10 rounded-xl p-6">
+              <div className="text-center bg-white/10 rounded-sm p-6">
                 <div className="text-4xl font-bold mb-2">0%</div>
                 <div className="text-green-100">Nevada State Income Tax</div>
                 <div className="text-sm text-green-200 mt-2">
                   vs. CA 9.3%-13.3%
                 </div>
               </div>
-              <div className="text-center bg-white/10 rounded-xl p-6">
+              <div className="text-center bg-white/10 rounded-sm p-6">
                 <div className="text-4xl font-bold mb-2">40-60%</div>
                 <div className="text-green-100">
                   Lower published home prices
@@ -104,7 +104,7 @@ export default function CaliforniaRelocatorPage() {
                   January 2026 valley median $450K
                 </div>
               </div>
-              <div className="text-center bg-white/10 rounded-xl p-6">
+              <div className="text-center bg-white/10 rounded-sm p-6">
                 <div className="text-4xl font-bold mb-2">$150K+</div>
                 <div className="text-green-100">5-Year Savings</div>
                 <div className="text-sm text-green-200 mt-2">
@@ -126,7 +126,7 @@ export default function CaliforniaRelocatorPage() {
           {/* What Your CA Equity Buys */}
           <section className="mb-16 max-w-5xl mx-auto">
             <div className="grid md:grid-cols-2 gap-8">
-              <div className="bg-red-50 border border-red-200 rounded-xl p-6">
+              <div className="bg-red-50 border border-red-200 rounded-sm p-6">
                 <div className="flex items-center mb-4">
                   <MapPin className="h-6 w-6 text-red-600 mr-2" />
                   <h3 className="font-bold text-lg text-red-900">
@@ -148,7 +148,7 @@ export default function CaliforniaRelocatorPage() {
                   </li>
                 </ul>
               </div>
-              <div className="bg-green-50 border border-green-200 rounded-xl p-6">
+              <div className="bg-green-50 border border-green-200 rounded-sm p-6">
                 <div className="flex items-center mb-4">
                   <MapPin className="h-6 w-6 text-green-600 mr-2" />
                   <h3 className="font-bold text-lg text-green-900">
@@ -178,7 +178,7 @@ export default function CaliforniaRelocatorPage() {
           {/* Top Neighborhoods for CA Relocators */}
           <section className="mb-16 max-w-5xl mx-auto">
             <div className="grid md:grid-cols-3 gap-6">
-              <div className="bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-shadow">
+              <div className="bg-white border border-slate-200 rounded-sm overflow-hidden shadow-sm hover:shadow-lg transition-shadow">
                 <div className="bg-blue-600 text-white p-4">
                   <h3 className="font-bold text-xl">Summerlin</h3>
                   <p className="text-blue-100 text-sm">Median: $726K</p>
@@ -216,7 +216,7 @@ export default function CaliforniaRelocatorPage() {
                 </div>
               </div>
 
-              <div className="bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-shadow">
+              <div className="bg-white border border-slate-200 rounded-sm overflow-hidden shadow-sm hover:shadow-lg transition-shadow">
                 <div className="bg-green-600 text-white p-4">
                   <h3 className="font-bold text-xl">Henderson / Inspirada</h3>
                   <p className="text-green-100 text-sm">Median: $530K</p>
@@ -254,7 +254,7 @@ export default function CaliforniaRelocatorPage() {
                 </div>
               </div>
 
-              <div className="bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-shadow">
+              <div className="bg-white border border-slate-200 rounded-sm overflow-hidden shadow-sm hover:shadow-lg transition-shadow">
                 <div className="bg-purple-600 text-white p-4">
                   <h3 className="font-bold text-xl">The Ridges</h3>
                   <p className="text-purple-100 text-sm">$1.5M - $10M+</p>
@@ -294,7 +294,7 @@ export default function CaliforniaRelocatorPage() {
           </section>
 
           {/* Remote Work Lifestyle */}
-          <section className="mb-16 bg-slate-50 rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
+          <section className="mb-16 bg-ivory rounded-sm p-8 md:p-12 max-w-5xl mx-auto">
             <div className="flex items-center mb-6">
               <Briefcase className="h-8 w-8 text-blue-600 mr-3" />
               <h2 className="text-3xl font-bold text-slate-900">
@@ -332,7 +332,7 @@ export default function CaliforniaRelocatorPage() {
                   </li>
                 </ul>
               </div>
-              <div className="bg-white rounded-xl p-6 border border-slate-200">
+              <div className="bg-white rounded-sm p-6 border border-slate-200">
                 <h3 className="font-bold text-slate-900 mb-4">
                   Henderson Tech Corridor
                 </h3>

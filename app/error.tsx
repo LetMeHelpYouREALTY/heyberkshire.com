@@ -35,13 +35,13 @@ export default function Error({
           </button>
           <Link
             href="/"
-            className="inline-flex items-center justify-center border border-slate-300 text-slate-800 px-6 py-3 rounded-md font-semibold hover:bg-slate-50"
+            className="inline-flex items-center justify-center border border-slate-300 text-slate-800 px-6 py-3 rounded-md font-semibold hover:bg-ivory"
           >
             Back to Home
           </Link>
           <a
             href={ctaPhone.href}
-            className="inline-flex items-center justify-center border border-slate-300 text-slate-800 px-6 py-3 rounded-md font-semibold hover:bg-slate-50"
+            className="inline-flex items-center justify-center border border-slate-300 text-slate-800 px-6 py-3 rounded-md font-semibold hover:bg-ivory"
           >
             Call {ctaPhone.display}
           </a>

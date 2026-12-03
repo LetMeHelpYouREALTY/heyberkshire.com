@@ -23,7 +23,7 @@ export type NeighborhoodParkCopy = {
 export const neighborhoodParks: Record<string, NeighborhoodParkCopy> = {
   "/neighborhoods/centennial-hills": {
     h3: "120-acre Centennial Hills Park vs Floyd Lamb lakes — two northwest rec acres",
-    body: "We measure park acreage on the same US-95 afternoon as mountain-view streets. Suite 100 is 15–20 minutes west. Do not treat a listing photo as the park.",
+    body: "We measure park acreage on the same US-95 afternoon as mountain-view streets. The office is 15–20 minutes west. Do not treat a listing photo as the park.",
     pins: [
       {
         name: "Centennial Hills Park",
@@ -45,7 +45,7 @@ export const neighborhoodParks: Record<string, NeighborhoodParkCopy> = {
   },
   "/neighborhoods/mountains-edge": {
     h3: "Exploration Peak summit trail vs Mountains Edge Regional Park splash pad",
-    body: "Southwest rec is two parks, not one caption. We walk a trail at Exploration Peak before the splash pad so acreage and elevation are facts. Suite 100 is 20–30 minutes via the Beltway.",
+    body: "Southwest rec is two parks, not one caption. We walk a trail at Exploration Peak before the splash pad so acreage and elevation are facts. The office is 20–30 minutes via the Beltway.",
     pins: [
       {
         name: "Exploration Peak Park",

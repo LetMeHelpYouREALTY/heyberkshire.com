@@ -65,7 +65,7 @@ export default function ReviewsSection({
 }: ReviewsSectionProps) {
   return (
     <section
-      className={`py-16 md:py-24 bg-slate-50 ${className}`}
+      className={`py-16 md:py-24 bg-ivory ${className}`}
       aria-labelledby={showHeading ? "reviews-heading" : undefined}
       aria-label={showHeading ? undefined : "Google reviews"}
     >
@@ -89,7 +89,7 @@ export default function ReviewsSection({
             {reviews.map((review) => (
               <article
                 key={review.id}
-                className="bg-white rounded-lg shadow-lg p-6 hover:shadow-xl transition-shadow"
+                className="bg-white rounded-sm shadow-lg p-6 hover:shadow-xl transition-shadow"
               >
                 <div className="flex items-center mb-4">
                   <div className="relative w-16 h-16 rounded-full overflow-hidden mr-4 flex-shrink-0">

@@ -80,7 +80,7 @@ export default function HendersonPage() {
 
           {/* Market Stats */}
           <section
-            className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto"
+            className="mb-16 bg-blue-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto"
             data-market-snapshot="/neighborhoods/henderson"
           >
             <h2 className="scroll-mt-32 text-2xl font-bold mb-8 text-center">

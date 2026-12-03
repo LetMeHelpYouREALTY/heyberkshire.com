@@ -269,7 +269,7 @@ export default function FiftyFiveCommunitiesPage() {
 
           {/* Age Requirements */}
           <section className="mb-16 max-w-5xl mx-auto">
-            <div className="bg-blue-50 border-l-4 border-blue-600 rounded-r-xl p-8">
+            <div className="bg-blue-50 border-l-4 border-gold-400 rounded-r-xl p-8">
               <div className="flex items-start">
                 <Users className="h-8 w-8 text-blue-600 mr-4 flex-shrink-0 mt-1" />
                 <div>
@@ -305,9 +305,9 @@ export default function FiftyFiveCommunitiesPage() {
               {communities.map((community) => (
                 <div
                   key={community.name}
-                  className="bg-white border border-slate-200 rounded-xl overflow-hidden hover:shadow-lg transition-shadow"
+                  className="bg-white border border-slate-200 rounded-sm overflow-hidden hover:shadow-lg transition-shadow"
                 >
-                  <div className="bg-slate-900 text-white p-6">
+                  <div className="bg-blue-900 text-white p-6">
                     <h3 className="text-xl font-bold mb-1">{community.name}</h3>
                     <div className="flex items-center text-slate-300 text-sm">
                       <MapPin className="h-4 w-4 mr-1" />
@@ -482,7 +482,7 @@ export default function FiftyFiveCommunitiesPage() {
           </section>
 
           {/* Final CTA */}
-          <section className="text-center bg-gradient-to-r from-blue-600 to-blue-700 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
+          <section className="text-center bg-gradient-to-r from-blue-600 to-blue-700 text-white rounded-sm p-8 md:p-12 max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
               Compare two 55+ campuses from the office — west first, Henderson
               second
