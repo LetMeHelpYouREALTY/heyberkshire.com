@@ -1,6 +1,6 @@
 /**
  * Single source of truth for NAP, phones, hours, maps, and social.
- * One line sitewide: (702) 500-1955 matches the Google Business Profile.
+ * Phone (702) 500-1955 is this brand line. This site is not a neighborhood pin.
  * (702) 222-1964 is reserved for client emails and texts; never publish it here.
  */
 
@@ -63,17 +63,17 @@ export const nap = {
   license: "S.0197614.LLC",
   email: "homes@heyberkshire.com",
   emailHref: "mailto:homes@heyberkshire.com",
-  street: "9406 W Lake Mead Blvd, Suite 100",
+  street: "Office of record published at drjanduffy.com",
   city: "Las Vegas",
   state: "NV",
-  zip: "89134",
-  fullAddress: "9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134",
+  zip: "89148",
+  fullAddress: "Office of record: https://www.drjanduffy.com",
 } as const;
 
 export const geo = {
-  /** Matches GBP pin */
-  latitude: 36.1941,
-  longitude: -115.2678,
+  /** Southwest office of record. The pin itself lives on drjanduffy.com. */
+  latitude: 36.0704151,
+  longitude: -115.2848931,
 } as const;
 
 export const businessHours = [

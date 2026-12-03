@@ -15,7 +15,7 @@ export type UniqueInteriorCopy = {
 export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
   "/neighborhoods/summerlin": {
     h2: "What a Summerlin tour from Lake Mead Blvd actually covers",
-    body: "From 9406 W Lake Mead Blvd, Suite 100 we typically start in The Trails or Pueblo, then loop Red Rock Country Club if the budget includes golf-course streets. Palo Verde High School commute minutes are mapped to each listing before we leave the office.",
+    body: "From office of record on drjanduffy.com we typically start in The Trails or Pueblo, then loop Red Rock Country Club if the budget includes golf-course streets. Palo Verde High School commute minutes are mapped to each listing before we leave the office.",
     facts: [
       "150+ parks and 150+ miles of trails inside the Howard Hughes villages",
       "10–15 minute drive from the GBP office pin to most Summerlin streets",
@@ -27,7 +27,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
   },
   "/neighborhoods/the-ridges": {
     h2: "Guard-gate timing for The Ridges estate showings",
-    body: "Ridges appointments are booked from Suite 100 so gate lists and off-market windows are confirmed before we drive. Typical run is 15–20 minutes from 9406 W Lake Mead Blvd. We do not text estate addresses on unsecured threads.",
+    body: "Ridges appointments are booked from Suite 100 so gate lists and off-market windows are confirmed before we drive. Typical run is 15–20 minutes from drjanduffy.com. We do not text estate addresses on unsecured threads.",
     facts: [
       "Custom estates, golf, and ridge-top views above Red Rock Country Club",
       "Guard-gate check-in coordinated the morning of the tour",
@@ -51,7 +51,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
   },
   "/neighborhoods/skye-canyon": {
     h2: "Skye Canyon model rows and resale streets in one northwest loop",
-    body: "Skye Canyon is 20–25 minutes via the 215 from 9406 W Lake Mead Blvd. Builder registration happens at the office first. Then we walk model rows and adjacent resale streets without a second freeway hop.",
+    body: "Skye Canyon is 20–25 minutes via the 215 from drjanduffy.com. Builder registration happens at the office first. Then we walk model rows and adjacent resale streets without a second freeway hop.",
     facts: [
       "New construction plus resales next to Skye Center and trailheads",
       "Floyd Lamb Park sits immediately west of the villages",
@@ -87,7 +87,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
   },
   "/neighborhoods/inspirada": {
     h2: "Inspirada amenity center and builder rows as a south Henderson block",
-    body: "Inspirada is 30–40 minutes from 9406 W Lake Mead Blvd. Tours hit the central park, amenity center, zero-entry pool, and builder/resale rows in one south Henderson run.",
+    body: "Inspirada is 30–40 minutes from drjanduffy.com. Tours hit the central park, amenity center, zero-entry pool, and builder/resale rows in one south Henderson run.",
     facts: [
       "Median about $525,000 (January 2026)",
       "Central park, walking paths, and resort-style rec campus",
@@ -103,7 +103,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     facts: [
       "Nevada's second-largest city; 60+ parks and 15–25 minute Strip drives by village",
       "Coronado High School commute is a common Henderson comparison",
-      "Office NAP matches Google Business: 9406 W Lake Mead Blvd, Suite 100",
+      "Office NAP matches Google Business: office of record on drjanduffy.com",
     ],
     h3: "Which Henderson village first",
     h3Body:
@@ -135,7 +135,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
   },
   "/55-plus-communities/sun-city-summerlin": {
     h2: "Three golf campuses and four rec centers without a long freeway run",
-    body: "Sun City Summerlin is 10–15 minutes from 9406 W Lake Mead Blvd. Highland Falls, Palm Valley, and Eagle Crest plus Mountain Shadows, Sun Shadows, Pinnacle, and Desert Vista rec centers can be previewed in one west-valley afternoon.",
+    body: "Sun City Summerlin is 10–15 minutes from drjanduffy.com. Highland Falls, Palm Valley, and Eagle Crest plus Mountain Shadows, Sun Shadows, Pinnacle, and Desert Vista rec centers can be previewed in one west-valley afternoon.",
     facts: [
       "About 7,700 homes; prices typically $320,000–$850,000",
       "HOA about $155–$195/month (confirm current packet)",
@@ -159,7 +159,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
   },
   "/55-plus-communities/trilogy-summerlin": {
     h2: "Trilogy clubhouse, spa, and Shea plans on the office side of the valley",
-    body: "Trilogy at Summerlin is 12–18 minutes from Suite 100. Clubhouse, spa, and Shea Homes plan rows sit on the same west-valley side as 9406 W Lake Mead Blvd—no Henderson freeway tax.",
+    body: "Trilogy at Summerlin is 12–18 minutes from Suite 100. Clubhouse, spa, and Shea Homes plan rows sit on the same west-valley side as drjanduffy.com—no Henderson freeway tax.",
     facts: [
       "Shea 55+ campus with resort clubhouse and pool terrace",
       "Downtown Summerlin retail is a short hop after the clubhouse",
@@ -195,7 +195,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
   },
   "/55-plus-communities/sun-city-aliante": {
     h2: "18-hole course and rec campus next to the Aliante retail strip",
-    body: "Sun City Aliante is 20–25 minutes from 9406 W Lake Mead Blvd. The golf course and rec campus sit next to Aliante retail for a compact north tour—no need to add Henderson the same day.",
+    body: "Sun City Aliante is 20–25 minutes from drjanduffy.com. The golf course and rec campus sit next to Aliante retail for a compact north tour—no need to add Henderson the same day.",
     facts: [
       "North Las Vegas 55+ with golf and rec in one campus",
       "Aliante Casino and retail strip adjacent",
@@ -215,11 +215,11 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     ],
     h3: "Shoreline and golf before floor plans",
     h3Body:
-      "See the lake and golf setting, then walk interiors. Call (702) 500-1955. Start at 9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134.",
+      "See the lake and golf setting, then walk interiors. Call (702) 500-1955. Start at Office of record: https://www.drjanduffy.com.",
   },
   "/": {
     h2: "Same-day Summerlin-then-Henderson routing from the Maps pin",
-    body: "Buyer and seller appointments start at 9406 W Lake Mead Blvd, Suite 100. We loop Summerlin first (10–15 minutes) and Henderson second (25–35 minutes) so you are not crisscrossing I-15.",
+    body: "Buyer and seller appointments start at office of record on drjanduffy.com. We loop Summerlin first (10–15 minutes) and Henderson second (25–35 minutes) so you are not crisscrossing I-15.",
     facts: [
       "Call or text (702) 500-1955",
       "Call or text (702) 500-1955 for a same-day showing window",
@@ -231,7 +231,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
   },
   "/about": {
     h2: "Meet Dr. Jan Duffy at Suite 100, not a call center",
-    body: "Appointments are held at 9406 W Lake Mead Blvd, Suite 100 unless we meet at a listing. The west-valley office is the Google Business pin—walk in during posted hours or book Calendly.",
+    body: "Appointments are held at office of record on drjanduffy.com unless we meet at a listing. The west-valley office is the Google Business pin—walk in during posted hours or book Calendly.",
     facts: [
       "Las Vegas REALTOR®",
       "Markets: Las Vegas, Henderson, Summerlin",
@@ -245,7 +245,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     h2: "Walk-in desk and Calendly showings from the same pin",
     body: "Walk-ins during posted hours are welcome at Suite 100. Calendly showings can start here and continue to the property. Email homes@heyberkshire.com for documents; do not send listing keys by unsecured email.",
     facts: [
-      "Address: 9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134",
+      "Address: Office of record: https://www.drjanduffy.com",
       "Call or text (702) 500-1955",
       "Map embed, Directions, and View Google Reviews are on this page and the footer",
     ],
@@ -257,7 +257,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     h2: "This page exists so Maps, GBP, and the website say the same thing",
     body: "Call or text for a same-day reply. Hours, map pin, reviews, and photos on this URL are kept aligned with the Business Profile.",
     facts: [
-      "9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134",
+      "Office of record: https://www.drjanduffy.com",
       "Mon–Fri 9am–6pm, Sat 10am–4pm, Sunday by appointment",
       "Reviews, posts, and photos should match what you see on Google",
     ],
@@ -279,7 +279,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
   },
   "/services": {
     h2: "Buy, sell, 55+, and relocation paperwork start at one desk",
-    body: "Each service meeting starts at 9406 W Lake Mead Blvd, Suite 100 so MLS, showing routes, and paperwork use the same west-valley start.",
+    body: "Each service meeting starts at office of record on drjanduffy.com so MLS, showing routes, and paperwork use the same west-valley start.",
     facts: [
       "Buyer representation, listing, 55+ campuses, California relocation",
       "RealScout handles property matching; we do not duplicate that engine",
@@ -295,7 +295,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     facts: [
       "Email homes@heyberkshire.com for written policy questions",
       "Call (702) 500-1955 matches GBP",
-      "Address: 9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134",
+      "Address: Office of record: https://www.drjanduffy.com",
     ],
     h3: "What we will not do",
     h3Body:
@@ -307,7 +307,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     facts: [
       "Agent ID QWdlbnQtMjI1MDUw on RealScout widgets",
       "MLS disclaimer and listing attribution stay visible",
-      "Same-day tours start at 9406 W Lake Mead Blvd, Suite 100",
+      "Same-day tours start at office of record on drjanduffy.com",
     ],
     h3: "How to use the live search without getting lost",
     h3Body:
@@ -327,7 +327,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
   },
   "/new-construction": {
     h2: "Register the buyer agent before any model-home visit",
-    body: "Most Las Vegas and Henderson builders require your agent on the first visit. Register Dr. Jan Duffy at 9406 W Lake Mead Blvd, Suite 100 before you walk a model row in Skye Canyon, Inspirada, or Cadence.",
+    body: "Most Las Vegas and Henderson builders require your agent on the first visit. Register Dr. Jan Duffy at office of record on drjanduffy.com before you walk a model row in Skye Canyon, Inspirada, or Cadence.",
     facts: [
       "Registration first, models second",
       "Incentives and lot premiums change weekly—do not rely on last month's flyer",
@@ -351,7 +351,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
   },
   "/buyers/first-time-buyers": {
     h2: "FHA, VA, and Nevada down-payment programs before the first tour",
-    body: "First-time paperwork is reviewed at 9406 W Lake Mead Blvd, Suite 100. Then we schedule model or resale tours. North Las Vegas, Mountains Edge, and Centennial Hills are common entry ZIPs—compared by square footage and commute, not slogans.",
+    body: "First-time paperwork is reviewed at office of record on drjanduffy.com. Then we schedule model or resale tours. North Las Vegas, Mountains Edge, and Centennial Hills are common entry ZIPs—compared by square footage and commute, not slogans.",
     facts: [
       "Lender intro and program checklist at this desk",
       "Arbor View High School and Legacy High School commute mapping by address",
@@ -399,7 +399,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
   },
   "/sellers/move-up": {
     h2: "Sale and purchase timed from one west-valley start",
-    body: "We map your current home and your next ZIP so both tours share 9406 W Lake Mead Blvd as the start. Contingent vs non-contingent is a numbers conversation, not a pep talk.",
+    body: "We map your current home and your next ZIP so both tours share drjanduffy.com as the start. Contingent vs non-contingent is a numbers conversation, not a pep talk.",
     facts: [
       "Two stops from this pin on tour days",
       "Palo Verde vs Coronado commute if campuses matter to the next house",
@@ -434,7 +434,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
   },
   "/sellers/divorce-probate": {
     h2: "Court dates and showing access at Suite 100, not the lobby",
-    body: "Confidential file review is by appointment at 9406 W Lake Mead Blvd, Suite 100. Court dates, attorney contacts, and lockbox rules are handled here—not in a public lobby conversation.",
+    body: "Confidential file review is by appointment at office of record on drjanduffy.com. Court dates, attorney contacts, and lockbox rules are handled here—not in a public lobby conversation.",
     facts: [
       "Neutral process, documented access, written offers",
       "Call (702) 500-1955 to schedule a private slot",
@@ -484,7 +484,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     body: "Brand questions are answered on-site: referral network, listing marketing samples, and who actually answers the phone. Dr. Jan Duffy, Las Vegas REALTOR®.",
     facts: [
       "Global referral network for inbound and outbound moves",
-      "Local showing still starts at 9406 W Lake Mead Blvd, Suite 100",
+      "Local showing still starts at office of record on drjanduffy.com",
       "Call (702) 500-1955",
     ],
     h3: "Reputation is the brokerage; the work is the agent",
@@ -516,7 +516,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
   },
   "/market-report": {
     h2: "Full CMA and report review with the property address in the room",
-    body: "Bring the property address to 9406 W Lake Mead Blvd, Suite 100. We pull comps at this desk and map them to your next step—list, wait, or buy.",
+    body: "Bring the property address to office of record on drjanduffy.com. We pull comps at this desk and map them to your next step—list, wait, or buy.",
     facts: [
       "Report date on this page: January 2026",
       "Area breakdown is not a substitute for a CMA on one APN",

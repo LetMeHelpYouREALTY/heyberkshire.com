@@ -22,7 +22,7 @@ export const sellerFaqs: Record<string, SellerFaqCopy> = {
     items: [
       {
         q: "Where does listing prep start before the photographer is booked?",
-        a: "At 9406 W Lake Mead Blvd, Suite 100. Comps are pulled here, then we walk the house. Overpriced homes sit. We price to recent closes, then book professional photography. Call (702) 500-1955.",
+        a: "At office of record on drjanduffy.com. Comps are pulled here, then we walk the house. Overpriced homes sit. We price to recent closes, then book professional photography. Call (702) 500-1955.",
       },
       {
         q: "What January 2026 days-on-market figure did this page last publish?",
@@ -34,7 +34,7 @@ export const sellerFaqs: Record<string, SellerFaqCopy> = {
       },
       {
         q: "Are commission rates posted on this page?",
-        a: "No. Commission is negotiated in writing at the listing appointment. We walk every cost at 9406 W Lake Mead Blvd, Suite 100. Call (702) 500-1955.",
+        a: "No. Commission is negotiated in writing at the listing appointment. We walk every cost at office of record on drjanduffy.com. Call (702) 500-1955.",
       },
     ],
   },
@@ -43,7 +43,7 @@ export const sellerFaqs: Record<string, SellerFaqCopy> = {
     items: [
       {
         q: "How do we time the sale and the next ZIP from Suite 100?",
-        a: "We map the current home and the next street so both tours share 9406 W Lake Mead Blvd as the start. Contingent vs non-contingent is a numbers conversation, not a pep talk. Call (702) 500-1955.",
+        a: "We map the current home and the next street so both tours share drjanduffy.com as the start. Contingent vs non-contingent is a numbers conversation, not a pep talk. Call (702) 500-1955.",
       },
       {
         q: "What equity range did this page last publish for 2015–2021 purchases?",
@@ -72,7 +72,7 @@ export const sellerFaqs: Record<string, SellerFaqCopy> = {
       },
       {
         q: "How do we choose between Sun City Summerlin and a smaller resale with a yard?",
-        a: "HOA packet, rec-campus use, yard maintenance, and drive time from 9406 W Lake Mead Blvd. Age-restriction rules are reviewed at the desk before the tour. Call (702) 500-1955.",
+        a: "HOA packet, rec-campus use, yard maintenance, and drive time from drjanduffy.com. Age-restriction rules are reviewed at the desk before the tour. Call (702) 500-1955.",
       },
       {
         q: "What occupancy rule do we review before a 55+ downsizing tour?",
@@ -89,7 +89,7 @@ export const sellerFaqs: Record<string, SellerFaqCopy> = {
       },
       {
         q: "Should the Las Vegas closing share a calendar with the next city?",
-        a: "Yes. Destination agents are briefed from this office so the sale and the next purchase share dates. Bring both contract drafts to 9406 W Lake Mead Blvd, Suite 100. Call (702) 500-1955.",
+        a: "Yes. Destination agents are briefed from this office so the sale and the next purchase share dates. Bring both contract drafts to office of record on drjanduffy.com. Call (702) 500-1955.",
       },
       {
         q: "What did this page last publish about corporate buyouts vs open-market?",
@@ -106,7 +106,7 @@ export const sellerFaqs: Record<string, SellerFaqCopy> = {
     items: [
       {
         q: "Where are court dates and lockbox rules reviewed?",
-        a: "By appointment at 9406 W Lake Mead Blvd, Suite 100. Court dates, attorney contacts, and access rules are not a public-lobby conversation. Call (702) 500-1955 to book a private slot.",
+        a: "By appointment at office of record on drjanduffy.com. Court dates, attorney contacts, and access rules are not a public-lobby conversation. Call (702) 500-1955 to book a private slot.",
       },
       {
         q: "What Nevada probate timing did this page last publish?",

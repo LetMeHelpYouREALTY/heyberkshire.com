@@ -57,7 +57,7 @@ const personSchema = {
     name: "Berkshire Hathaway HomeServices Nevada Properties",
     address: {
       "@type": "PostalAddress",
-      streetAddress: "9406 W Lake Mead Blvd, Suite 100",
+      streetAddress: "office of record on drjanduffy.com",
       addressLocality: "Las Vegas",
       addressRegion: "NV",
       postalCode: "89134",
@@ -189,7 +189,7 @@ export default function AboutPage() {
                     <div className="flex items-start text-slate-700">
                       <MapPin className="h-5 w-5 mr-3 text-blue-600 mt-0.5" />
                       <address className="not-italic">
-                        9406 W Lake Mead Blvd, Suite 100
+                        office of record on drjanduffy.com
                         <br />
                         Las Vegas, NV 89134
                       </address>
@@ -201,7 +201,7 @@ export default function AboutPage() {
                   </div>
                   <div className="rounded-lg overflow-hidden mt-6 border border-slate-200">
                     <iframe
-                      title="Map to the office at 9406 W Lake Mead Blvd"
+                      title="Map to the office at drjanduffy.com"
                       src={maps.embedSrc}
                       className="w-full h-56"
                       loading="lazy"
@@ -321,7 +321,7 @@ export default function AboutPage() {
           {/* Why Dr. Jan Duffy Section */}
           <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-6xl mx-auto">
             <h2 className="scroll-mt-32 text-3xl md:text-4xl font-bold mb-4 text-center">
-              Appointments at 9406 W Lake Mead Blvd
+              Appointments at drjanduffy.com
             </h2>
             <p className="text-slate-300 text-center max-w-3xl mx-auto mb-8">
               Appointments start at Suite 100. Call or text (702) 500-1955, the
@@ -374,7 +374,7 @@ export default function AboutPage() {
               100
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              Files start at 9406 W Lake Mead Blvd, Suite 100. Summerlin is
+              Files start at office of record on drjanduffy.com. Summerlin is
               10–15 minutes. The Ridges gate is 15–20. Henderson is 25–35 via
               I-215 east. North Las Vegas new construction is a separate
               afternoon. Call (702) 500-1955.

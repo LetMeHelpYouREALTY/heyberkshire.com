@@ -27,7 +27,7 @@ export const neighborhoodAmenities: Record<string, NeighborhoodAmenityCopy> = {
     pins: [
       {
         name: "Downtown Summerlin",
-        note: "10–15 minutes from 9406 W Lake Mead Blvd. Apple, Nordstrom, and the movie house on the same west loop as The Trails.",
+        note: "10–15 minutes from drjanduffy.com. Apple, Nordstrom, and the movie house on the same west loop as The Trails.",
       },
       {
         name: "The District at Green Valley Ranch",

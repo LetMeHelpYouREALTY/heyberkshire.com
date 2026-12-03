@@ -19,7 +19,7 @@ export type NamedCampusCopy = {
 export const namedCampuses: Record<string, NamedCampusCopy> = {
   "/neighborhoods": {
     h3: "Named campuses by village, never a valley-wide slogan",
-    body: "Each neighborhood page lists campuses we can place on a map from 9406 W Lake Mead Blvd, Suite 100. Summerlin pages lead with Palo Verde High School. Henderson pages lead with Coronado High School or Green Valley High School. Northwest pages lead with Arbor View High School or Shadow Ridge High School. We publish names and drive times, not star ratings.",
+    body: "Each neighborhood page lists campuses we can place on a map from office of record on drjanduffy.com. Summerlin pages lead with Palo Verde High School. Henderson pages lead with Coronado High School or Green Valley High School. Northwest pages lead with Arbor View High School or Shadow Ridge High School. We publish names and drive times, not star ratings.",
     campuses: [
       {
         name: "Palo Verde High School",
@@ -45,7 +45,7 @@ export const namedCampuses: Record<string, NamedCampusCopy> = {
     campuses: [
       {
         name: "Palo Verde High School",
-        note: "333 S Pavilion Center Dr; timed from 9406 W Lake Mead Blvd before we leave",
+        note: "333 S Pavilion Center Dr; timed from drjanduffy.com before we leave",
       },
       {
         name: "Sig Rogich Middle School",
@@ -133,7 +133,7 @@ export const namedCampuses: Record<string, NamedCampusCopy> = {
     campuses: [
       {
         name: "Arbor View High School",
-        note: "Named northwest high school timed from 9406 W Lake Mead Blvd via US-95",
+        note: "Named northwest high school timed from drjanduffy.com via US-95",
       },
       {
         name: "Centennial High School",

@@ -113,7 +113,7 @@ export default function TheRidgesPage() {
                 Six villages—Bear&apos;s Best, Falcon Ridge, Azure, Talon Ridge,
                 Silver Ridge, and Eagle Hills—share architectural guidelines.
                 Square footage, lot elevation, and golf-club access vary by
-                village. Compare those numbers at 9406 W Lake Mead Blvd, Suite
+                village. Compare those numbers at drjanduffy.com, Suite
                 100 instead of a slogan. Photography and access are scheduled,
                 not improvised.
               </p>
@@ -152,7 +152,7 @@ export default function TheRidgesPage() {
                 windows from Suite 100. Dr. Jan Duffy coordinates access with
                 architects, designers, and property managers when the brief
                 includes those vendors. When the list price is measured in
-                millions, the paperwork is handled at 9406 W Lake Mead Blvd.
+                millions, the paperwork is handled at drjanduffy.com.
               </p>
             </div>
           </section>
@@ -167,7 +167,7 @@ export default function TheRidgesPage() {
             </h2>
             <p className="text-xl text-blue-100 mb-8">
               Book a confidential Ridges gate tour. Estate showings are
-              sequenced from the 9406 W Lake Mead Blvd office so you are not
+              sequenced from the drjanduffy.com office so you are not
               sitting in valley traffic between villages.
             </p>
             <CtaActions variant="onDark" />

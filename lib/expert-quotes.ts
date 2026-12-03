@@ -19,7 +19,7 @@ export const expertQuotes: Record<string, ExpertQuoteCopy> = {
   "/neighborhoods/summerlin": {
     h2: "Which Summerlin village I drive first from Suite 100",
     quote:
-      "I start in The Trails or Pueblo, then Downtown Summerlin if retail is on the brief. Red Rock trailheads are the same west clock. Palo Verde High School commute minutes are mapped to the listing before we leave 9406 W Lake Mead Blvd.",
+      "I start in The Trails or Pueblo, then Downtown Summerlin if retail is on the brief. Red Rock trailheads are the same west clock. Palo Verde High School commute minutes are mapped to the listing before we leave drjanduffy.com.",
   },
   "/neighborhoods/the-ridges": {
     h2: "Gate lists stay off the group text",
@@ -69,7 +69,7 @@ export const expertQuotes: Record<string, ExpertQuoteCopy> = {
   "/55-plus-communities": {
     h2: "HOA packets at the desk, clubhouses on the drive",
     quote:
-      "Sun City Summerlin is 10–15 minutes. Anthem campuses are 30–35. We review occupancy rules at 9406 W Lake Mead Blvd before we drive. Do not tour four rec buildings and a Henderson clubhouse the same afternoon.",
+      "Sun City Summerlin is 10–15 minutes. Anthem campuses are 30–35. We review occupancy rules at drjanduffy.com before we drive. Do not tour four rec buildings and a Henderson clubhouse the same afternoon.",
   },
   "/55-plus-communities/sun-city-summerlin": {
     h2: "One rec building and one course — not 7,700 homes in a blur",
@@ -109,7 +109,7 @@ export const expertQuotes: Record<string, ExpertQuoteCopy> = {
   "/": {
     h2: "Same-day routing starts at the Maps pin, not a call center",
     quote:
-      "Buyer and seller appointments start at 9406 W Lake Mead Blvd, Suite 100. Summerlin first, Henderson second, so you are not crisscrossing I-15. Call or text (702) 500-1955.",
+      "Buyer and seller appointments start at office of record on drjanduffy.com. Summerlin first, Henderson second, so you are not crisscrossing I-15. Call or text (702) 500-1955.",
   },
   "/about": {
     h2: "Appointments are at Suite 100",
@@ -119,12 +119,12 @@ export const expertQuotes: Record<string, ExpertQuoteCopy> = {
   "/contact": {
     h2: "Walk-ins and Calendly showings use the same pin",
     quote:
-      "Documents go to homes@heyberkshire.com. Do not send listing keys by unsecured email. Call or text (702) 500-1955. Office NAP matches Google Business: 9406 W Lake Mead Blvd, Suite 100.",
+      "Documents go to homes@heyberkshire.com. Do not send listing keys by unsecured email. Call or text (702) 500-1955. Office NAP matches Google Business: office of record on drjanduffy.com.",
   },
   "/google-business": {
     h2: "Maps, GBP, and this page must say the same NAP",
     quote:
-      "9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134. Call (702) 500-1955. If a directory disagrees, we fix the directory — not this page.",
+      "Office of record: https://www.drjanduffy.com. Call (702) 500-1955. If a directory disagrees, we fix the directory — not this page.",
   },
   "/faq": {
     h2: "Bring a ZIP and a pre-approval to the live Q&A",
@@ -139,7 +139,7 @@ export const expertQuotes: Record<string, ExpertQuoteCopy> = {
   "/security-policy": {
     h2: "Showing access stays at Suite 100, not unsecured email",
     quote:
-      "We do not collect listing keys by open email. Data and lockbox questions are handled at 9406 W Lake Mead Blvd. Call (702) 500-1955.",
+      "We do not collect listing keys by open email. Data and lockbox questions are handled at drjanduffy.com. Call (702) 500-1955.",
   },
   "/listings": {
     h2: "Save the RealScout results, then we sequence the tour",
@@ -179,7 +179,7 @@ export const expertQuotes: Record<string, ExpertQuoteCopy> = {
   "/sellers": {
     h2: "Day-one pricing from comps, not from a portal estimate",
     quote:
-      "We pull comps at the desk, then go on-site for photos. Overpricing from a Zestimate costs days on market. Call (702) 500-1955 with the APN. 9406 W Lake Mead Blvd, Suite 100.",
+      "We pull comps at the desk, then go on-site for photos. Overpricing from a Zestimate costs days on market. Call (702) 500-1955 with the APN. office of record on drjanduffy.com.",
   },
   "/sellers/move-up": {
     h2: "Your current house and the next ZIP share one tour clock",
@@ -204,7 +204,7 @@ export const expertQuotes: Record<string, ExpertQuoteCopy> = {
   "/relocation": {
     h2: "I will not crisscross I-15 four times on a tour week",
     quote:
-      "Day one west-valley, day two east-valley, day three 55+ or builder rows if needed. I will not crisscross I-15 four times. Call (702) 500-1955. Start at 9406 W Lake Mead Blvd, Suite 100.",
+      "Day one west-valley, day two east-valley, day three 55+ or builder rows if needed. I will not crisscross I-15 four times. Call (702) 500-1955. Start at office of record on drjanduffy.com.",
   },
   "/investment-properties": {
     h2: "Check HOA rental caps at the desk before any investment loop",
@@ -219,7 +219,7 @@ export const expertQuotes: Record<string, ExpertQuoteCopy> = {
   "/why-berkshire-hathaway": {
     h2: "See marketing samples at Suite 100 before you sign",
     quote:
-      "I show marketing samples and referral paths at 9406 W Lake Mead Blvd. Call (702) 500-1955.",
+      "I show marketing samples and referral paths at drjanduffy.com. Call (702) 500-1955.",
   },
   "/market-insights": {
     h2: "Apply January 2026 numbers to your ZIP, then we drive",
@@ -229,7 +229,7 @@ export const expertQuotes: Record<string, ExpertQuoteCopy> = {
   "/market-update": {
     h2: "A metro headline is not a CMA for your address",
     quote:
-      "Weekly stats are a snapshot. I will not price your house from a metro headline. Call (702) 500-1955. Bring the APN to 9406 W Lake Mead Blvd, Suite 100.",
+      "Weekly stats are a snapshot. I will not price your house from a metro headline. Call (702) 500-1955. Bring the APN to office of record on drjanduffy.com.",
   },
   "/market-report": {
     h2: "Full CMA with the property address in the room",

@@ -23,7 +23,7 @@ export const communityHighlights: Record<string, CommunityHighlightCopy> = {
     pins: [
       {
         name: "150+ parks and 150+ trail miles",
-        note: "Howard Hughes villages share the trail spine. We walk one park and one trailhead the same afternoon as The Trails or Pueblo — typically 10–15 minutes from 9406 W Lake Mead Blvd.",
+        note: "Howard Hughes villages share the trail spine. We walk one park and one trailhead the same afternoon as The Trails or Pueblo — typically 10–15 minutes from drjanduffy.com.",
       },
       {
         name: "Nine golf campuses including Red Rock Country Club",
@@ -37,7 +37,7 @@ export const communityHighlights: Record<string, CommunityHighlightCopy> = {
     pins: [
       {
         name: "About 900 custom home sites",
-        note: "Typical list prices exceed $2 million. Photography and access are scheduled from 9406 W Lake Mead Blvd, Suite 100 — usually 15–20 minutes to the guardhouse.",
+        note: "Typical list prices exceed $2 million. Photography and access are scheduled from office of record on drjanduffy.com — usually 15–20 minutes to the guardhouse.",
       },
       {
         name: "Bear's Best Golf Club inside the plat",
@@ -65,7 +65,7 @@ export const communityHighlights: Record<string, CommunityHighlightCopy> = {
     pins: [
       {
         name: "Active builder model rows",
-        note: "Register Dr. Jan as buyer agent before the first model visit. Plans and lot premiums change by phase; we pull the current sheet at 9406 W Lake Mead Blvd.",
+        note: "Register Dr. Jan as buyer agent before the first model visit. Plans and lot premiums change by phase; we pull the current sheet at drjanduffy.com.",
       },
       {
         name: "Resales next to Floyd Lamb Park",
@@ -117,7 +117,7 @@ export const communityHighlights: Record<string, CommunityHighlightCopy> = {
   },
   "/neighborhoods/inspirada": {
     h3: "Toll Brothers and Lennar rows around a 2,000-acre rec campus",
-    body: "Inspirada is 30–40 minutes from 9406 W Lake Mead Blvd. The rec campus is the point of the drive. Builder registration still starts at the west-valley office.",
+    body: "Inspirada is 30–40 minutes from drjanduffy.com. The rec campus is the point of the drive. Builder registration still starts at the west-valley office.",
     pins: [
       {
         name: "Town Center resort pool and 10+ miles of paths",

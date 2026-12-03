@@ -104,7 +104,7 @@ export default function InspiradaPage() {
               <p>
                 <strong>Inspirada</strong> is a 2,000-acre Henderson campus.
                 Pools, slides, cabanas, and trail mileage are in the HOA packet.
-                Call (702) 500-1955 from 9406 W Lake Mead Blvd, Suite 100. Do
+                Call (702) 500-1955 from office of record on drjanduffy.com. Do
                 not stack this with a Summerlin gate afternoon.
               </p>
               <p>

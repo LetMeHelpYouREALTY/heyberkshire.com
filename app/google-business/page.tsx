@@ -184,7 +184,7 @@ export default function GoogleBusinessPage() {
             />
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-6">
               Hours on this URL must match Google Business. Walk-ins welcome
-              during posted hours. Call (702) 500-1955. 9406 W Lake Mead Blvd,
+              during posted hours. Call (702) 500-1955. drjanduffy.com,
               Suite 100, Las Vegas, NV 89134.
             </p>
             <div className="bg-slate-50 rounded-xl p-6">
@@ -209,7 +209,7 @@ export default function GoogleBusinessPage() {
             data-leftover-band="/google-business#3"
           >
             <h2 className="text-3xl font-bold text-slate-900 mb-6 text-center">
-              Maps pin at 9406 W Lake Mead Blvd — Directions and Google Reviews
+              Maps pin at drjanduffy.com — Directions and Google Reviews
               on this URL
             </h2>
             <HeadingPhoto
@@ -224,7 +224,7 @@ export default function GoogleBusinessPage() {
             </p>
             <div className="rounded-xl overflow-hidden border border-slate-200 mb-6">
               <iframe
-                title="Map to the office at 9406 W Lake Mead Blvd"
+                title="Map to the office at drjanduffy.com"
                 src={maps.embedSrc}
                 className="w-full h-72"
                 loading="lazy"
@@ -295,7 +295,7 @@ export default function GoogleBusinessPage() {
           <section className="max-w-4xl mx-auto">
             <div className="bg-slate-900 text-white rounded-2xl p-8 md:p-12 text-center">
               <h2 className="text-3xl font-bold mb-4">
-                The Maps pin is 9406 W Lake Mead Blvd, Suite 100 — start there
+                The Maps pin is office of record on drjanduffy.com — start there
               </h2>
               <p className="text-xl text-slate-300 mb-8">
                 Contact Dr. Jan Duffy for a free consultation about buying or

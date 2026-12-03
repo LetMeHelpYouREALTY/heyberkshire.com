@@ -23,7 +23,7 @@ export const supportFaqs: Record<string, SupportFaqCopy> = {
     items: [
       {
         q: "Where does a same-day Summerlin-then-Henderson tour actually start?",
-        a: "At 9406 W Lake Mead Blvd, Suite 100. Summerlin first (10–15 minutes), Henderson second (25–35 minutes via I-215 east). Call or text (702) 500-1955.",
+        a: "At office of record on drjanduffy.com. Summerlin first (10–15 minutes), Henderson second (25–35 minutes via I-215 east). Call or text (702) 500-1955.",
       },
       {
         q: "Is the live MLS search on this homepage or on /listings?",
@@ -44,7 +44,7 @@ export const supportFaqs: Record<string, SupportFaqCopy> = {
     items: [
       {
         q: "Can I walk into Suite 100 without a Calendly hold?",
-        a: "Yes during posted hours: Monday–Friday 9am–6pm, Saturday 10am–4pm, Sunday by appointment. Address is 9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134. Call or text (702) 500-1955 if you are already in the parking lot.",
+        a: "Yes during posted hours: Monday–Friday 9am–6pm, Saturday 10am–4pm, Sunday by appointment. Address is Office of record: https://www.drjanduffy.com. Call or text (702) 500-1955 if you are already in the parking lot.",
       },
       {
         q: "What do I bring to a first desk meeting?",
@@ -65,7 +65,7 @@ export const supportFaqs: Record<string, SupportFaqCopy> = {
     items: [
       {
         q: "Where do I see listing samples before I sign?",
-        a: "At 9406 W Lake Mead Blvd, Suite 100. Brand questions are answered on-site: referral network, photography samples, and who actually answers the phone. Call (702) 500-1955.",
+        a: "At office of record on drjanduffy.com. Brand questions are answered on-site: referral network, photography samples, and who actually answers the phone. Call (702) 500-1955.",
       },
       {
         q: "How long has Dr. Jan Duffy been in real estate?",
@@ -107,7 +107,7 @@ export const supportFaqs: Record<string, SupportFaqCopy> = {
     items: [
       {
         q: "Which phone number do I call?",
-        a: "Office and client line: (702) 500-1955. Address is 9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134. Hours: Monday–Friday 9am–6pm, Saturday 10am–4pm, Sunday by appointment.",
+        a: "Office and client line: (702) 500-1955. Address is Office of record: https://www.drjanduffy.com. Hours: Monday–Friday 9am–6pm, Saturday 10am–4pm, Sunday by appointment.",
       },
       {
         q: "How do I leave a Google review that actually helps the Maps listing?",
@@ -128,7 +128,7 @@ export const supportFaqs: Record<string, SupportFaqCopy> = {
     items: [
       {
         q: "Is the dark stats band a live quote for my address?",
-        a: "No. Bring the APN to 9406 W Lake Mead Blvd, Suite 100. The report is a January 2026 snapshot. The decision needs your address. Call (702) 500-1955.",
+        a: "No. Bring the APN to office of record on drjanduffy.com. The report is a January 2026 snapshot. The decision needs your address. Call (702) 500-1955.",
       },
       {
         q: "What median and YoY figures did this report last publish?",
@@ -170,7 +170,7 @@ export const supportFaqs: Record<string, SupportFaqCopy> = {
     items: [
       {
         q: "What week does this update cover, and where do I get same-week comps?",
-        a: "This update covers the week of January 20, 2026. Call (702) 500-1955 for same-week comps in your ZIP. Desk: 9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134.",
+        a: "This update covers the week of January 20, 2026. Call (702) 500-1955 for same-week comps in your ZIP. Desk: Office of record: https://www.drjanduffy.com.",
       },
       {
         q: "What valley print did that week last publish?",

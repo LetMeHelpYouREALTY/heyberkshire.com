@@ -98,7 +98,7 @@ export default function MarketUpdatePage() {
             </h2>
             <p className="text-xl text-blue-100 mb-8">
               $452,500 median is a snapshot. Call (702) 500-1955. Bring the
-              address to 9406 W Lake Mead Blvd.
+              address to drjanduffy.com.
             </p>
             <CtaActions variant="onDark" />
           </section>
@@ -106,7 +106,7 @@ export default function MarketUpdatePage() {
           {/* Newsletter Signup */}
           <section className="mt-16 max-w-2xl mx-auto text-center">
             <h3 className="text-xl font-bold text-slate-900 mb-4">
-              Monday briefing from 9406 W Lake Mead Blvd — not a valley blast
+              Monday briefing from drjanduffy.com — not a valley blast
             </h3>
             <p className="text-slate-600 mb-6">
               Join 2,500+ Las Vegas homeowners and investors who receive Dr.
