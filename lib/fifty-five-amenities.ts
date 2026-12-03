@@ -19,7 +19,7 @@ export type FiftyFiveAmenityCopy = {
 export const fiftyFiveAmenities: Record<string, FiftyFiveAmenityCopy> = {
   "/55-plus-communities": {
     h2: "Which rec campus we walk first from Suite 100",
-    body: "Sun City Summerlin is 10–15 minutes. Anthem campuses are 30–35. We review HOA packets at 9406 W Lake Mead Blvd before we drive to clubhouses.",
+    body: "Sun City Summerlin is 10–15 minutes. Anthem campuses are 30–35. We review HOA packets at drjanduffy.com before we drive to clubhouses.",
     pins: [
       {
         name: "Sun City Summerlin rec",

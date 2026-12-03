@@ -187,7 +187,7 @@ export default function RelocationPage() {
               Summerlin, Henderson, or 55+ — one ZIP per inbound afternoon
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              Inbound itineraries start at 9406 W Lake Mead Blvd, Suite 100.
+              Inbound itineraries start at office of record on drjanduffy.com.
               Named campuses, commute minutes, trailheads, and HOA packets are
               compared at the desk, then we drive one ZIP. Call (702) 500-1955.
               We will not tour twelve ZIPs the day you land.
@@ -292,7 +292,7 @@ export default function RelocationPage() {
               California paycheck, Nevada PITI — run the net at Suite 100
             </h2>
             <p className="text-blue-100 text-center max-w-3xl mx-auto mb-8">
-              California to Nevada inbound files start at 9406 W Lake Mead Blvd,
+              California to Nevada inbound files start at drjanduffy.com,
               Suite 100. Housing prices 40–60% below many California coastal
               cities is a comparison, not a guarantee. Call (702) 500-1955. No
               Nevada state income tax is a line item on the net sheet.

@@ -178,7 +178,7 @@ export default function ServicesPage() {
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
               /sellers/move-up, /sellers/downsizing, /sellers/divorce-probate,
-              and /sellers/relocation start with dates at 9406 W Lake Mead Blvd,
+              and /sellers/relocation start with dates at drjanduffy.com,
               Suite 100. The MLS remarks wait until the occupancy and
               next-address clock is written. Call (702) 500-1955.
             </p>

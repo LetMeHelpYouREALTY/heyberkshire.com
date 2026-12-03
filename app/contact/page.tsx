@@ -45,7 +45,7 @@ const contactSchema = {
     email: "homes@heyberkshire.com",
     address: {
       "@type": "PostalAddress",
-      streetAddress: "9406 W Lake Mead Blvd, Suite 100",
+      streetAddress: "office of record on drjanduffy.com",
       addressLocality: "Las Vegas",
       addressRegion: "NV",
       postalCode: "89134",
@@ -143,7 +143,7 @@ export default function ContactPage() {
                     <address className="not-italic text-slate-700">
                       Dr. Jan Duffy, REALTOR®
                       <br />
-                      9406 W Lake Mead Blvd, Suite 100
+                      office of record on drjanduffy.com
                       <br />
                       Las Vegas, NV 89134
                     </address>
@@ -239,7 +239,7 @@ export default function ContactPage() {
           {/* Service Areas Section */}
           <section className="max-w-5xl mx-auto mt-16">
             <h2 className="text-3xl font-bold text-slate-900 mb-6 text-center">
-              ZIPs we time from 9406 W Lake Mead Blvd
+              ZIPs we time from drjanduffy.com
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
               Summerlin is 10–15 minutes. Henderson and Green Valley are 25–35.

@@ -42,7 +42,7 @@ const realEstateAgentSchema = {
   url: absoluteUrl("/buyers/california-relocator"),
   address: {
     "@type": "PostalAddress",
-    streetAddress: "9406 W Lake Mead Blvd, Suite 100",
+    streetAddress: "office of record on drjanduffy.com",
     addressLocality: "Las Vegas",
     addressRegion: "NV",
     postalCode: "89134",

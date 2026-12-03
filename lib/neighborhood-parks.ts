@@ -27,7 +27,7 @@ export const neighborhoodParks: Record<string, NeighborhoodParkCopy> = {
     pins: [
       {
         name: "Centennial Hills Park",
-        note: "About 120 acres: sports fields, playground, skate park, dog park. First rec stop from 9406 W Lake Mead Blvd on a Centennial Hills day.",
+        note: "About 120 acres: sports fields, playground, skate park, dog park. First rec stop from drjanduffy.com on a Centennial Hills day.",
       },
       {
         name: "Centennial Hills YMCA",

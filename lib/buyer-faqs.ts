@@ -22,7 +22,7 @@ export const buyerFaqs: Record<string, BuyerFaqCopy> = {
     items: [
       {
         q: "Where does buyer-agent onboarding start before the first tour?",
-        a: "At 9406 W Lake Mead Blvd, Suite 100. RealScout does matching; we sequence the drives and the offer. Call (702) 500-1955 when pre-approval is in hand.",
+        a: "At office of record on drjanduffy.com. RealScout does matching; we sequence the drives and the offer. Call (702) 500-1955 when pre-approval is in hand.",
       },
       {
         q: "What down-payment types did this page last publish for Las Vegas?",
@@ -43,7 +43,7 @@ export const buyerFaqs: Record<string, BuyerFaqCopy> = {
     items: [
       {
         q: "What paperwork do we review at Suite 100 before an FHA or VA tour?",
-        a: "Lender intro, program checklist, and pre-approval status at 9406 W Lake Mead Blvd, Suite 100. Then we schedule model or resale tours. Call (702) 500-1955.",
+        a: "Lender intro, program checklist, and pre-approval status at office of record on drjanduffy.com. Then we schedule model or resale tours. Call (702) 500-1955.",
       },
       {
         q: "What 2026 FHA loan limit did this page last publish for Clark County?",
@@ -85,7 +85,7 @@ export const buyerFaqs: Record<string, BuyerFaqCopy> = {
     items: [
       {
         q: "Do Ridges gate codes go on a group text from this luxury search page?",
-        a: "No. The Ridges is typically 15–20 minutes from Suite 100. Gate codes and off-market windows are confirmed at 9406 W Lake Mead Blvd, Suite 100. We do not send a PDF of 40 estates. Call (702) 500-1955.",
+        a: "No. The Ridges is typically 15–20 minutes from Suite 100. Gate codes and off-market windows are confirmed at office of record on drjanduffy.com. We do not send a PDF of 40 estates. Call (702) 500-1955.",
       },
       {
         q: "What December 2025 luxury median did this page last publish?",

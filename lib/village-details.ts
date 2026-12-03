@@ -28,7 +28,7 @@ export const villageDetails: Record<string, VillageDetailCopy[]> = {
         },
         {
           name: "Falcon Ridge",
-          note: "Elevated custom lots. Published band $2.5M–$10M. Gate list from 9406 W Lake Mead Blvd, Suite 100.",
+          note: "Elevated custom lots. Published band $2.5M–$10M. Gate list from office of record on drjanduffy.com.",
         },
         {
           name: "Azure",
@@ -108,7 +108,7 @@ export const villageDetails: Record<string, VillageDetailCopy[]> = {
   "/neighborhoods/inspirada": [
     {
       h3: "Toll and Beazer vs Lennar, Woodside, Richmond, Century — one south Henderson registration",
-      body: "Inspirada builder rows wrap the 2,000-acre rec campus. Register at 9406 W Lake Mead Blvd before walking models. Bands below are January 2026 figures on this page.",
+      body: "Inspirada builder rows wrap the 2,000-acre rec campus. Register at drjanduffy.com before walking models. Bands below are January 2026 figures on this page.",
       pins: [
         {
           name: "Toll Brothers",

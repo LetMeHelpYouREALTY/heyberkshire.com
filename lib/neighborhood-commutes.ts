@@ -4,7 +4,7 @@
  * (office-to-village) plus the prior destination tables. Harry Reid
  * International Airport is the current LAS name (renamed 2021). Dated 2026-09-15.
  * Do not treat these as live Google Maps ETAs — we re-time the listing street
- * from 9406 W Lake Mead Blvd, Suite 100 before a showing.
+ * from office of record on drjanduffy.com before a showing.
  */
 
 export type CommutePin = {
@@ -22,7 +22,7 @@ export type NeighborhoodCommuteCopy = {
 export const neighborhoodCommutes: Record<string, NeighborhoodCommuteCopy> = {
   "/neighborhoods": {
     h3: "One west-valley start, two contrasting afternoon loops",
-    body: "Comparison tours leave 9406 W Lake Mead Blvd, Suite 100. Summerlin villages are typically 10–15 minutes. Green Valley is a 25–35 minute I-215 east run. We do not send you across the valley twice in one day unless the listings require it.",
+    body: "Comparison tours leave office of record on drjanduffy.com. Summerlin villages are typically 10–15 minutes. Green Valley is a 25–35 minute I-215 east run. We do not send you across the valley twice in one day unless the listings require it.",
     pins: [
       {
         pin: "Office, Suite 100",
@@ -51,7 +51,7 @@ export const neighborhoodCommutes: Record<string, NeighborhoodCommuteCopy> = {
     body: "Most Summerlin streets are 10–15 minutes from Suite 100. We time Palo Verde High School on Pavilion Center Drive before we leave, then add Red Rock Canyon Scenic Drive on the west end of the same loop. Harry Reid International is a Charleston / 215 run from central Summerlin, previously published at about 15 miles and 20 minutes off-peak.",
     pins: [
       {
-        pin: "9406 W Lake Mead Blvd, Suite 100",
+        pin: "office of record on drjanduffy.com",
         typical: "Tour start",
         why: "GBP office pin; The Trails or Pueblo is the usual first stop",
       },
@@ -75,7 +75,7 @@ export const neighborhoodCommutes: Record<string, NeighborhoodCommuteCopy> = {
   },
   "/neighborhoods/the-ridges": {
     h3: "Gate-list minutes from Suite 100, then Downtown Summerlin after the ridge",
-    body: "Ridges showings are 15–20 minutes from 9406 W Lake Mead Blvd once the gate list is confirmed. Downtown Summerlin was previously published at 3 miles / about 8 minutes from the gates. Henderson Executive (HND) is the private-aviation pin on this page — 12 miles / about 18 minutes on the prior table — not a copied Strip row.",
+    body: "Ridges showings are 15–20 minutes from drjanduffy.com once the gate list is confirmed. Downtown Summerlin was previously published at 3 miles / about 8 minutes from the gates. Henderson Executive (HND) is the private-aviation pin on this page — 12 miles / about 18 minutes on the prior table — not a copied Strip row.",
     pins: [
       {
         pin: "Suite 100 gate-list desk",
@@ -127,7 +127,7 @@ export const neighborhoodCommutes: Record<string, NeighborhoodCommuteCopy> = {
   },
   "/neighborhoods/skye-canyon": {
     h3: "215 northwest: register at Suite 100, then Floyd Lamb before the models",
-    body: "Skye Canyon is 20–25 minutes via the 215 from 9406 W Lake Mead Blvd. Builder registration happens at the office first. Floyd Lamb Park is adjacent (about 5 minutes on the prior table). Centennial Hills is the 5 mile / about 10 minute comparison so you are not mixing two northwest master plans by accident.",
+    body: "Skye Canyon is 20–25 minutes via the 215 from drjanduffy.com. Builder registration happens at the office first. Floyd Lamb Park is adjacent (about 5 minutes on the prior table). Centennial Hills is the 5 mile / about 10 minute comparison so you are not mixing two northwest master plans by accident.",
     pins: [
       {
         pin: "Suite 100 builder registration",
@@ -231,7 +231,7 @@ export const neighborhoodCommutes: Record<string, NeighborhoodCommuteCopy> = {
   },
   "/neighborhoods/inspirada": {
     h3: "South Henderson rec campus first, Green Valley second — one east day",
-    body: "Inspirada is 30–40 minutes from 9406 W Lake Mead Blvd. Tours hit the central park and amenity center, then Green Valley (previously 5 miles / about 10 minutes) if you want 35-year-old trees on the same day. Harry Reid International was 10 miles / about 15 minutes off-peak on the prior Inspirada table.",
+    body: "Inspirada is 30–40 minutes from drjanduffy.com. Tours hit the central park and amenity center, then Green Valley (previously 5 miles / about 10 minutes) if you want 35-year-old trees on the same day. Harry Reid International was 10 miles / about 15 minutes off-peak on the prior Inspirada table.",
     pins: [
       {
         pin: "Suite 100 to Inspirada Town Center",

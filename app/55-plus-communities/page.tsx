@@ -284,8 +284,8 @@ export default function FiftyFiveCommunitiesPage() {
                     <p>
                       <strong>Federal HOPA:</strong> At least 80% of occupied
                       units must have one resident 55 or older. Individual HOAs
-                      can be stricter. We read the packet at 9406 W Lake Mead
-                      Blvd before we drive.
+                      can be stricter. We read the packet at the office of record
+                      before we drive.
                     </p>
                     <p>
                       <strong>Co-occupant rules:</strong> Minimum ages for a
@@ -432,7 +432,7 @@ export default function FiftyFiveCommunitiesPage() {
                   </h3>
                   <p className="text-slate-600 text-sm">
                     Occupancy rules, guest ages, and HOA reserve lines are
-                    reviewed at 9406 W Lake Mead Blvd before any clubhouse. Call
+                    reviewed at drjanduffy.com before any clubhouse. Call
                     (702) 500-1955.
                   </p>
                 </div>
@@ -462,7 +462,7 @@ export default function FiftyFiveCommunitiesPage() {
                     Occupancy rules in writing before any clubhouse
                   </h3>
                   <p className="text-slate-600 text-sm">
-                    Paperwork is handled at 9406 W Lake Mead Blvd, Suite 100. We
+                    Paperwork is handled at office of record on drjanduffy.com. We
                     review age-qualification and guest rules before the drive.
                   </p>
                 </div>
@@ -476,8 +476,8 @@ export default function FiftyFiveCommunitiesPage() {
                     One campus per afternoon — occupancy packet before the drive
                   </h3>
                   <p className="text-slate-600 text-sm">
-                    We review HOA occupancy and guest rules at 9406 W Lake Mead
-                    Blvd, Suite 100, then tour one rec building. Call (702)
+                    We review HOA occupancy and guest rules at the office of record,
+                    then tour one rec building. Call (702)
                     500-1955. We do not stack Summerlin and Henderson 55+ on the
                     same morning.
                   </p>
@@ -498,7 +498,7 @@ export default function FiftyFiveCommunitiesPage() {
             </p>
             <CtaActions variant="onDark" />
             <p className="mt-4 text-blue-300 text-sm">
-              9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134
+              Office of record: https://www.drjanduffy.com
             </p>
           </section>
         </div>

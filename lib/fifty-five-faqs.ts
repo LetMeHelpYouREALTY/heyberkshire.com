@@ -27,12 +27,12 @@ export const fiftyFiveFaqs: Record<string, FiftyFiveFaqCopy> = {
     h2: "Which 55+ campus do we time first from Suite 100?",
     items: [
       {
-        q: "Which 55+ campus do we time first from 9406 W Lake Mead Blvd?",
+        q: "Which 55+ campus do we time first from drjanduffy.com?",
         a: "Sun City Summerlin is 10–15 minutes from Suite 100. Anthem campuses are 30–35 minutes. We review HOA packets and HOPA occupancy rules at the desk before we drive to clubhouses. Call (702) 500-1955.",
       },
       {
         q: "What HOPA occupancy rule do you review before a clubhouse tour?",
-        a: "HOPA requires at least 80% of occupied units to have one resident 55 or older. Most campuses allow a younger spouse. Solera at Anthem requires all residents 55+ — confirm that packet in writing. The office is at 9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134.",
+        a: "HOPA requires at least 80% of occupied units to have one resident 55 or older. Most campuses allow a younger spouse. Solera at Anthem requires all residents 55+ — confirm that packet in writing. The office is at Office of record: https://www.drjanduffy.com.",
       },
       {
         q: "What January 2026 price band did this hub last publish?",
@@ -49,7 +49,7 @@ export const fiftyFiveFaqs: Record<string, FiftyFiveFaqCopy> = {
     items: [
       {
         q: "Can we preview rec centers and golf campuses in one west-valley afternoon?",
-        a: "Yes. Sun City Summerlin is 10–15 minutes from 9406 W Lake Mead Blvd. Highland Falls, Palm Valley, and Eagle Crest plus Mountain Shadows, Sun Shadows, Pinnacle, and Desert Vista rec centers can be sequenced the same afternoon. Call (702) 500-1955.",
+        a: "Yes. Sun City Summerlin is 10–15 minutes from drjanduffy.com. Highland Falls, Palm Valley, and Eagle Crest plus Mountain Shadows, Sun Shadows, Pinnacle, and Desert Vista rec centers can be sequenced the same afternoon. Call (702) 500-1955.",
       },
       {
         q: "What January 2026 price and HOA range was published for Sun City Summerlin?",
@@ -91,7 +91,7 @@ export const fiftyFiveFaqs: Record<string, FiftyFiveFaqCopy> = {
     items: [
       {
         q: "How far is the Trilogy clubhouse from Suite 100?",
-        a: "Trilogy at Summerlin is 12–18 minutes from 9406 W Lake Mead Blvd. Clubhouse, spa, and Shea Homes plan rows sit on the same west-valley side as the office — no Henderson freeway tax. Call (702) 500-1955.",
+        a: "Trilogy at Summerlin is 12–18 minutes from drjanduffy.com. Clubhouse, spa, and Shea Homes plan rows sit on the same west-valley side as the office — no Henderson freeway tax. Call (702) 500-1955.",
       },
       {
         q: "What January 2026 price and HOA range was published for Trilogy?",
@@ -103,7 +103,7 @@ export const fiftyFiveFaqs: Record<string, FiftyFiveFaqCopy> = {
       },
       {
         q: "Do we register at the office before walking Shea plan rows?",
-        a: "Yes. Register for a private tour at Suite 100 so the amenity you pay HOA for is the first stop, then walk plans. Paperwork is handled at 9406 W Lake Mead Blvd, Suite 100.",
+        a: "Yes. Register for a private tour at Suite 100 so the amenity you pay HOA for is the first stop, then walk plans. Paperwork is handled at office of record on drjanduffy.com.",
       },
     ],
   },
@@ -112,7 +112,7 @@ export const fiftyFiveFaqs: Record<string, FiftyFiveFaqCopy> = {
     items: [
       {
         q: "Do Heritage showings start with a gate list from Suite 100?",
-        a: "Yes. Heritage at Stonebridge is 12–18 minutes from the GBP office. We put you on the guest list from 9406 W Lake Mead Blvd, Suite 100 so arrival is not improvised. Call (702) 500-1955.",
+        a: "Yes. Heritage at Stonebridge is 12–18 minutes from the GBP office. We put you on the guest list from office of record on drjanduffy.com so arrival is not improvised. Call (702) 500-1955.",
       },
       {
         q: "What January 2026 price and HOA range was published for Heritage at Stonebridge?",
@@ -154,7 +154,7 @@ export const fiftyFiveFaqs: Record<string, FiftyFiveFaqCopy> = {
     items: [
       {
         q: "Is Sun City Aliante sequenced as a north loop from Suite 100?",
-        a: "Yes. Sun City Aliante is 20–25 minutes from 9406 W Lake Mead Blvd. The golf course and rec campus sit next to Aliante retail for a compact north tour. Call (702) 500-1955.",
+        a: "Yes. Sun City Aliante is 20–25 minutes from drjanduffy.com. The golf course and rec campus sit next to Aliante retail for a compact north tour. Call (702) 500-1955.",
       },
       {
         q: "What January 2026 price and HOA range was published for Sun City Aliante?",
@@ -183,7 +183,7 @@ export const fiftyFiveFaqs: Record<string, FiftyFiveFaqCopy> = {
       },
       {
         q: "What do we time before floor plans — shoreline or golf?",
-        a: "Shoreline and golf setting first, then interiors. The longer drive is the trade for water and golf context. Start at 9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134.",
+        a: "Shoreline and golf setting first, then interiors. The longer drive is the trade for water and golf context. Start at Office of record: https://www.drjanduffy.com.",
       },
       {
         q: "Do we mix Summerlin 55+ into a Lake Las Vegas morning?",

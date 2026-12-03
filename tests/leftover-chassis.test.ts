@@ -159,7 +159,7 @@ const pages: { file: string; needles: string[]; banned: string[] }[] = [
       '<LeftoverBand path="/google-business" />',
       '<LeftoverBand path="/google-business" slot={1} />',
       "Mon–Fri 9am–6pm, Sat 10am–4pm at Suite 100",
-      "Maps pin at 9406 W Lake Mead Blvd",
+      "Maps pin at drjanduffy.com",
     ],
     banned: [
       ">Real Estate Services<",

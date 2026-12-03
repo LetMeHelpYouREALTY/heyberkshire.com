@@ -20,7 +20,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/": [
     {
       h2: "Google Reviews on this homepage — open them from the Maps pin, then book Suite 100",
-      body: "Reviews on this URL support Maps ranking for 9406 W Lake Mead Blvd, Suite 100. Call (702) 500-1955. Named campuses and commute minutes beat a slogan row.",
+      body: "Reviews on this URL support Maps ranking for office of record on drjanduffy.com. Call (702) 500-1955. Named campuses and commute minutes beat a slogan row.",
       pins: [
         {
           name: "Reviews on the pin",
@@ -42,7 +42,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
     },
     {
       h2: "Call (702) 500-1955 from this homepage — Summerlin 10–15 or Henderson 25–35 from W Lake Mead Blvd",
-      body: "The Maps pin is this desk. Live MLS is RealScout. We sequence the first loop from 9406 W Lake Mead Blvd, Suite 100. Call (702) 500-1955.",
+      body: "The Maps pin is this desk. Live MLS is RealScout. We sequence the first loop from office of record on drjanduffy.com. Call (702) 500-1955.",
       pins: [
         {
           name: "Buyer file",
@@ -66,7 +66,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/55-plus-communities/sun-city-anthem": [
     {
       h2: "Anthem Center 64,000 sq ft, then Liberty, Independence, and Heritage by elevation",
-      body: "Sun City Anthem is 30–35 minutes from 9406 W Lake Mead Blvd, Suite 100. Occupancy rules are reviewed at the desk before the Henderson drive. Call (702) 500-1955. Do not mix this with a Summerlin 55+ morning.",
+      body: "Sun City Anthem is 30–35 minutes from office of record on drjanduffy.com. Occupancy rules are reviewed at the desk before the Henderson drive. Call (702) 500-1955. Do not mix this with a Summerlin 55+ morning.",
       pins: [
         {
           name: "Anthem Center",
@@ -90,7 +90,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/55-plus-communities": [
     {
       h2: "Occupancy packets at Suite 100, then one rec campus — not a slogan grid",
-      body: "HOPA occupancy is reviewed at 9406 W Lake Mead Blvd before we drive. Sun City Summerlin is 10–15 minutes. Anthem campuses are 30–35. Call (702) 500-1955. Nevada has no state income tax; HOA dues still apply.",
+      body: "HOPA occupancy is reviewed at drjanduffy.com before we drive. Sun City Summerlin is 10–15 minutes. Anthem campuses are 30–35. Call (702) 500-1955. Nevada has no state income tax; HOA dues still apply.",
       pins: [
         {
           name: "HOA-maintained exteriors",
@@ -112,7 +112,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
     },
     {
       h2: "25,000+ 55+ homes, $280K–$1.2M published bands, HOA $140–$350 — packet at Suite 100",
-      body: "January 2026 snapshot on this hub. Occupancy rules are reviewed at 9406 W Lake Mead Blvd before any clubhouse. Call (702) 500-1955. Pick one west campus or one Henderson campus.",
+      body: "January 2026 snapshot on this hub. Occupancy rules are reviewed at drjanduffy.com before any clubhouse. Call (702) 500-1955. Pick one west campus or one Henderson campus.",
       pins: [
         {
           name: "West first",
@@ -158,7 +158,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/buyers/luxury-homes-las-vegas": [
     {
       h2: "Ridges gate, MacDonald Strip view, or Lake Las Vegas shoreline — pick the first clock",
-      body: "This URL is buyer luxury search. Gate codes stay off group texts. The /luxury-homes hub is listing-or-search intake. Call (702) 500-1955 from 9406 W Lake Mead Blvd, Suite 100.",
+      body: "This URL is buyer luxury search. Gate codes stay off group texts. The /luxury-homes hub is listing-or-search intake. Call (702) 500-1955 from office of record on drjanduffy.com.",
       pins: [
         {
           name: "The Ridges",
@@ -180,7 +180,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
     },
     {
       h2: "+161% since 2015, $1.45M Dec 2025 luxury median, 60% cash — dated at this desk",
-      body: "Numbers on this URL are a snapshot, not a CMA for one lot. Gate lists stay off group texts. Call (702) 500-1955 from 9406 W Lake Mead Blvd, Suite 100.",
+      body: "Numbers on this URL are a snapshot, not a CMA for one lot. Gate lists stay off group texts. Call (702) 500-1955 from office of record on drjanduffy.com.",
       pins: [
         {
           name: "+161% since 2015",
@@ -212,7 +212,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "Off-market window",
-          note: "Private showing blocks are booked from 9406 W Lake Mead Blvd. Addresses stay off unsecured threads.",
+          note: "Private showing blocks are booked from drjanduffy.com. Addresses stay off unsecured threads.",
         },
         {
           name: "Buyer search vs listing hub",
@@ -226,7 +226,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
     },
     {
       h2: "$1.2M luxury median, 890 $1M+ listings, 45 DOM, +8.5% YoY — January 2026 on this hub",
-      body: "Snapshot on this listing-or-search URL. A Ridges CMA is not a MacDonald Highlands CMA. Call (702) 500-1955. 9406 W Lake Mead Blvd, Suite 100.",
+      body: "Snapshot on this listing-or-search URL. A Ridges CMA is not a MacDonald Highlands CMA. Call (702) 500-1955. office of record on drjanduffy.com.",
       pins: [
         {
           name: "$1.2M luxury median",
@@ -250,7 +250,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/security-policy": [
     {
       h2: "Lockbox, showing logs, and wire instructions stay at Suite 100 — not unsecured email",
-      body: "Report security@heyberkshire.com or call (702) 500-1955. Desk reply within 48 hours. 9406 W Lake Mead Blvd, Suite 100. We do not collect listing keys by open email.",
+      body: "Report security@heyberkshire.com or call (702) 500-1955. Desk reply within 48 hours. office of record on drjanduffy.com. We do not collect listing keys by open email.",
       pins: [
         {
           name: "security@heyberkshire.com",
@@ -320,7 +320,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
       pins: [
         {
           name: "Correct domain",
-          note: "heyberkshire.com with the padlock. Maps pin is 9406 W Lake Mead Blvd, Suite 100.",
+          note: "heyberkshire.com with the padlock. Maps pin is office of record on drjanduffy.com.",
         },
         {
           name: "Out of scope",
@@ -340,7 +340,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/services": [
     {
       h2: "Buyer, listing, 55+, and relocation desks — pick the file type first",
-      body: "Each service meeting starts at 9406 W Lake Mead Blvd, Suite 100 so MLS, showing routes, and paperwork share one start. Call (702) 500-1955.",
+      body: "Each service meeting starts at office of record on drjanduffy.com so MLS, showing routes, and paperwork share one start. Call (702) 500-1955.",
       pins: [
         {
           name: "Buyer representation",
@@ -408,7 +408,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
     },
     {
       h2: "$450K median, 28 DOM, 4,850 listings, +4.2% YoY — valley snapshot at Suite 100, not your street CMA",
-      body: "January 2026 figures on this search hub. Offer math lives on /buyers. Call (702) 500-1955. 9406 W Lake Mead Blvd, Suite 100.",
+      body: "January 2026 figures on this search hub. Offer math lives on /buyers. Call (702) 500-1955. office of record on drjanduffy.com.",
       pins: [
         {
           name: "$450K median",
@@ -432,7 +432,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/why-berkshire-hathaway": [
     {
       h2: "Who does the work at Suite 100",
-      body: "Ask who photographs, who writes remarks, who negotiates. Dr. Jan Duffy, 9406 W Lake Mead Blvd, Suite 100. Call (702) 500-1955. Dr. Duffy Group career sales: $127M+.",
+      body: "Ask who photographs, who writes remarks, who negotiates. Dr. Jan Duffy, office of record on drjanduffy.com. Call (702) 500-1955. Dr. Duffy Group career sales: $127M+.",
       pins: [
         {
           name: "Brokerage on the contract",
@@ -454,7 +454,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
     },
     {
       h2: "Who photographs YOUR listing at Suite 100",
-      body: "The file is this desk. Ask for listing-marketing samples at 9406 W Lake Mead Blvd before you sign. Call (702) 500-1955.",
+      body: "The file is this desk. Ask for listing-marketing samples at drjanduffy.com before you sign. Call (702) 500-1955.",
       pins: [
         {
           name: "Parent on the letterhead",
@@ -478,7 +478,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/new-construction": [
     {
       h2: "Register at Suite 100, then one builder corridor — Toll, Lennar, KB, or Shea",
-      body: "Most Las Vegas and Henderson builders require your agent on the first visit. Register Dr. Jan Duffy at 9406 W Lake Mead Blvd before Skye Canyon, Inspirada, or Cadence. Call (702) 500-1955.",
+      body: "Most Las Vegas and Henderson builders require your agent on the first visit. Register Dr. Jan Duffy at drjanduffy.com before Skye Canyon, Inspirada, or Cadence. Call (702) 500-1955.",
       pins: [
         {
           name: "Toll Brothers",
@@ -508,7 +508,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "South Henderson rows",
-          note: "Inspirada and Cadence on an east clock. 25–35 minutes from 9406 W Lake Mead Blvd.",
+          note: "Inspirada and Cadence on an east clock. 25–35 minutes from drjanduffy.com.",
         },
         {
           name: "Southwest rows",
@@ -544,7 +544,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
     },
     {
       h2: "Rate buydown, design-studio credit, lot premium — negotiated after registration, not at the model desk",
-      body: "Builder credits belong on the contract, not a lobby flyer. Register Dr. Jan at 9406 W Lake Mead Blvd first. Call (702) 500-1955.",
+      body: "Builder credits belong on the contract, not a lobby flyer. Register Dr. Jan at drjanduffy.com first. Call (702) 500-1955.",
       pins: [
         {
           name: "Closing-cost and rate credits",
@@ -568,7 +568,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/google-business": [
     {
       h2: "Maps, hours, and reviews on this URL must match the Business Profile",
-      body: "Name, address, and office line (702) 500-1955 match GBP. 9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134. Inconsistent NAP is a Maps ranking leak.",
+      body: "Name, address, and office line (702) 500-1955 match GBP. Office of record: https://www.drjanduffy.com. Inconsistent NAP is a Maps ranking leak.",
       pins: [
         {
           name: "Call",
@@ -602,7 +602,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "Where",
-          note: "9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134. Summerlin 10–15 minutes. Henderson 25–35 via I-215 east.",
+          note: "Office of record: https://www.drjanduffy.com. Summerlin 10–15 minutes. Henderson 25–35 via I-215 east.",
         },
         {
           name: "Hours",
@@ -612,7 +612,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
     },
     {
       h2: "Mon–Fri 9am–6pm, Sat 10am–4pm at Suite 100 — Sunday by appointment",
-      body: "Hours on this URL must match Google Business. Walk-ins welcome during posted hours. Call (702) 500-1955. 9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134.",
+      body: "Hours on this URL must match Google Business. Walk-ins welcome during posted hours. Call (702) 500-1955. Office of record: https://www.drjanduffy.com.",
       pins: [
         {
           name: "Monday–Friday",
@@ -633,7 +633,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
       ],
     },
     {
-      h2: "Maps pin at 9406 W Lake Mead Blvd — Directions and Google Reviews on this URL",
+      h2: "Maps pin at drjanduffy.com — Directions and Google Reviews on this URL",
       body: "The embed, Get Directions, and View Google Reviews buttons are the GBP actions. Call or text (702) 500-1955.",
       pins: [
         {
@@ -650,7 +650,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "Address line",
-          note: "9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134. Same as the footer NAP.",
+          note: "Office of record: https://www.drjanduffy.com. Same as the footer NAP.",
         },
       ],
     },
@@ -658,7 +658,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/sellers": [
     {
       h2: "Photographer, remarks, and comps scoped at Suite 100 before go-live",
-      body: "Listing files start at 9406 W Lake Mead Blvd, Suite 100. Photos and MLS remarks wait until the walkthrough. Call (702) 500-1955. We do not promise a portal we cannot name.",
+      body: "Listing files start at office of record on drjanduffy.com. Photos and MLS remarks wait until the walkthrough. Call (702) 500-1955. We do not promise a portal we cannot name.",
       pins: [
         {
           name: "Syndication punch list",
@@ -684,7 +684,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
       pins: [
         {
           name: "Valuation",
-          note: "Open /home-valuation. Comps at 9406 W Lake Mead Blvd before photographer day.",
+          note: "Open /home-valuation. Comps at drjanduffy.com before photographer day.",
         },
         {
           name: "Prep punch list",
@@ -724,7 +724,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
     },
     {
       h2: "Photo set, MLS remarks, HOA vendor list, and showing calendar — initialed at Suite 100",
-      body: "What you get when you list is a punch list, not a slogan. Call (702) 500-1955. 9406 W Lake Mead Blvd, Suite 100. We do not promise a portal we cannot name.",
+      body: "What you get when you list is a punch list, not a slogan. Call (702) 500-1955. office of record on drjanduffy.com. We do not promise a portal we cannot name.",
       pins: [
         {
           name: "Photography",
@@ -770,7 +770,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/sellers/downsizing": [
     {
       h2: "List the larger house, then one 55+ rec campus — same afternoon from Suite 100",
-      body: "Sun City Summerlin is 10–15 minutes from 9406 W Lake Mead Blvd. Occupancy rules are reviewed before the clubhouse. Call (702) 500-1955. Do not guess at square footage you have not walked.",
+      body: "Sun City Summerlin is 10–15 minutes from drjanduffy.com. Occupancy rules are reviewed before the clubhouse. Call (702) 500-1955. Do not guess at square footage you have not walked.",
       pins: [
         {
           name: "Sun City Summerlin",
@@ -792,7 +792,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
     },
     {
       h2: "55+ rec campus, single-story, or condo sq ft — next file at Suite 100",
-      body: "Sun City Summerlin is 10–15 minutes from 9406 W Lake Mead Blvd. Occupancy rules before the clubhouse. Call (702) 500-1955. Published 55+ band on this page: $375K–$650K.",
+      body: "Sun City Summerlin is 10–15 minutes from drjanduffy.com. Occupancy rules before the clubhouse. Call (702) 500-1955. Published 55+ band on this page: $375K–$650K.",
       pins: [
         {
           name: "55+ rec",
@@ -840,7 +840,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
       pins: [
         {
           name: "CMA",
-          note: "APN at 9406 W Lake Mead Blvd. January 2026 valley median $450K is not your number.",
+          note: "APN at drjanduffy.com. January 2026 valley median $450K is not your number.",
         },
         {
           name: "Occupancy packet",
@@ -872,7 +872,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "Two stops from this pin",
-          note: "Current house and next ZIP share 9406 W Lake Mead Blvd as the start.",
+          note: "Current house and next ZIP share drjanduffy.com as the start.",
         },
         {
           name: "Contingent vs non-contingent",
@@ -898,13 +898,13 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "Two files",
-          note: "Current APN and next ZIP share 9406 W Lake Mead Blvd. Call (702) 500-1955.",
+          note: "Current APN and next ZIP share drjanduffy.com. Call (702) 500-1955.",
         },
       ],
     },
     {
       h2: "List this APN and date the next one on one Suite 100 calendar",
-      body: "Sale and purchase share one clock at 9406 W Lake Mead Blvd. Call (702) 500-1955. Contingency language is written before you list.",
+      body: "Sale and purchase share one clock at drjanduffy.com. Call (702) 500-1955. Contingency language is written before you list.",
       pins: [
         {
           name: "Current listing",
@@ -972,7 +972,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/sellers/relocation": [
     {
       h2: "Las Vegas sale calendar plus a named agent in the next city",
-      body: "Outbound files start at Suite 100. Destination agents are briefed from 9406 W Lake Mead Blvd so two closings do not collide. Call (702) 500-1955.",
+      body: "Outbound files start at Suite 100. Destination agents are briefed from drjanduffy.com so two closings do not collide. Call (702) 500-1955.",
       pins: [
         {
           name: "Remote listing",
@@ -994,7 +994,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
     },
     {
       h2: "Listing photos, lockbox, and showing logs run from Suite 100",
-      body: "You can leave. The Las Vegas file stays at 9406 W Lake Mead Blvd. Call (702) 500-1955. Addresses stay off group texts.",
+      body: "You can leave. The Las Vegas file stays at drjanduffy.com. Call (702) 500-1955. Addresses stay off group texts.",
       pins: [
         {
           name: "Remote listing",
@@ -1038,7 +1038,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
     },
     {
       h2: "California, Texas, Arizona destination desks — intro from Suite 100",
-      body: "Outbound is a named agent in the next city, briefed from 9406 W Lake Mead Blvd. Call (702) 500-1955. We do not invent a destination inventory count.",
+      body: "Outbound is a named agent in the next city, briefed from drjanduffy.com. Call (702) 500-1955. We do not invent a destination inventory count.",
       pins: [
         {
           name: "California",
@@ -1060,7 +1060,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
     },
     {
       h2: "CMA, listing window, remote closing — six steps dated at Suite 100",
-      body: "The sequence is written at 9406 W Lake Mead Blvd. Call (702) 500-1955. We do not skip the CMA because the job-start is next month.",
+      body: "The sequence is written at drjanduffy.com. Call (702) 500-1955. We do not skip the CMA because the job-start is next month.",
       pins: [
         {
           name: "CMA",
@@ -1082,7 +1082,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
     },
     {
       h2: "Inbound to 89134: named ZIP, then a dated CMA at Suite 100",
-      body: "If the file is inbound, start at 9406 W Lake Mead Blvd. Call (702) 500-1955. One ZIP per afternoon. Named campuses at ccsd.net/zoning by address.",
+      body: "If the file is inbound, start at drjanduffy.com. Call (702) 500-1955. One ZIP per afternoon. Named campuses at ccsd.net/zoning by address.",
       pins: [
         {
           name: "Summerlin",
@@ -1106,7 +1106,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/sellers/divorce-probate": [
     {
       h2: "Court orders, lockbox rules, and showing logs at Suite 100 — not the lobby",
-      body: "Confidential review is by appointment at 9406 W Lake Mead Blvd, Suite 100. Letters testamentary or court orders come with you. Call (702) 500-1955.",
+      body: "Confidential review is by appointment at office of record on drjanduffy.com. Letters testamentary or court orders come with you. Call (702) 500-1955.",
       pins: [
         {
           name: "Divorce file",
@@ -1128,7 +1128,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
     },
     {
       h2: "Court dates, two signatures, and one listing file at Suite 100",
-      body: "Confidential review is by appointment at 9406 W Lake Mead Blvd. Call (702) 500-1955. We do not brief the lobby.",
+      body: "Confidential review is by appointment at drjanduffy.com. Call (702) 500-1955. We do not brief the lobby.",
       pins: [
         {
           name: "Divorce file",
@@ -1194,7 +1194,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
     },
     {
       h2: "50,000-agent letterhead, then this file stays confidential at Suite 100",
-      body: "Documentation standards are followed on every file. The file still sits at 9406 W Lake Mead Blvd. Call (702) 500-1955.",
+      body: "Documentation standards are followed on every file. The file still sits at drjanduffy.com. Call (702) 500-1955.",
       pins: [
         {
           name: "Paper trail",
@@ -1218,7 +1218,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/relocation": [
     {
       h2: "No state income tax is a line item — then one Summerlin or Henderson clock",
-      body: "Inbound math starts at 9406 W Lake Mead Blvd, Suite 100. Housing prices 40–60% below many California coastal cities is a comparison, not a guarantee. Call (702) 500-1955.",
+      body: "Inbound math starts at office of record on drjanduffy.com. Housing prices 40–60% below many California coastal cities is a comparison, not a guarantee. Call (702) 500-1955.",
       pins: [
         {
           name: "Nevada tax line",
@@ -1240,7 +1240,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
     },
     {
       h2: "Utility setup, HOA packets, and one inbound ZIP — punch list at Suite 100",
-      body: "Relocation is a dated list, not a caption. Call (702) 500-1955. 9406 W Lake Mead Blvd, Suite 100. We do not tour twelve ZIPs the day you land.",
+      body: "Relocation is a dated list, not a caption. Call (702) 500-1955. office of record on drjanduffy.com. We do not tour twelve ZIPs the day you land.",
       pins: [
         {
           name: "HOA packet",
@@ -1302,13 +1302,13 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "$1M+ $1.2M median",
-          note: "45 DOM. Gate lists from 9406 W Lake Mead Blvd. Confirm the week you tour.",
+          note: "45 DOM. Gate lists from drjanduffy.com. Confirm the week you tour.",
         },
       ],
     },
     {
       h2: "Rates, 4,850 listings, and 28 DOM — dated at Suite 100, not a caption",
-      body: "January 2026 snapshot on this page. Apply it to one APN at 9406 W Lake Mead Blvd. Call (702) 500-1955. California inbound is a net-sheet talk, not a slogan.",
+      body: "January 2026 snapshot on this page. Apply it to one APN at drjanduffy.com. Call (702) 500-1955. California inbound is a net-sheet talk, not a slogan.",
       pins: [
         {
           name: "California inbound",
@@ -1332,7 +1332,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/investment-properties": [
     {
       h2: "HOA rental caps and rent comps at Suite 100 before any area drive",
-      body: "Cap-rate review happens at 9406 W Lake Mead Blvd. Then one ZIP cluster: North Las Vegas, Henderson, or southwest. Call (702) 500-1955. We check rental rules before you fly in.",
+      body: "Cap-rate review happens at drjanduffy.com. Then one ZIP cluster: North Las Vegas, Henderson, or southwest. Call (702) 500-1955. We check rental rules before you fly in.",
       pins: [
         {
           name: "No state income tax",
@@ -1375,7 +1375,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
       ],
     },
     {
-      h2: "Rental-cap packets and property-manager referrals — initialed at 9406 W Lake Mead Blvd",
+      h2: "Rental-cap packets and property-manager referrals — initialed at drjanduffy.com",
       body: "What you get is a punch list: rent comps, HOA rules, 1031 window. Call (702) 500-1955. We do not promise a portal we cannot name.",
       pins: [
         {
@@ -1420,7 +1420,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
     },
     {
       h2: "DOM, rent comps, and HOA rental rules — dated the day we pull them",
-      body: "Metrics without an APN are a snapshot. Bring target cap rate and cash-to-close to 9406 W Lake Mead Blvd. Call (702) 500-1955.",
+      body: "Metrics without an APN are a snapshot. Bring target cap rate and cash-to-close to drjanduffy.com. Call (702) 500-1955.",
       pins: [
         {
           name: "Cap rate",
@@ -1466,7 +1466,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/home-valuation": [
     {
       h2: "Zestimate screenshots stay in the parking lot — comps are pulled at Suite 100",
-      body: "Bring the APN to 9406 W Lake Mead Blvd. AVMs miss interiors and HOA packets. Call (702) 500-1955. A 10% miss on $450K is $45K — we will not invent your number.",
+      body: "Bring the APN to drjanduffy.com. AVMs miss interiors and HOA packets. Call (702) 500-1955. A 10% miss on $450K is $45K — we will not invent your number.",
       pins: [
         {
           name: "MLS comps",
@@ -1512,7 +1512,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/buyers/first-time-buyers": [
     {
       h2: "FHA 3.5% at $498,257, VA 0% down, or a builder credit — pick the file type",
-      body: "Lender letter is reviewed at 9406 W Lake Mead Blvd, Suite 100 before the first two-ZIP tour. 2026 FHA limit cited on this page: $498,257. Call (702) 500-1955. Confirm with your lender the week you write.",
+      body: "Lender letter is reviewed at office of record on drjanduffy.com before the first two-ZIP tour. 2026 FHA limit cited on this page: $498,257. Call (702) 500-1955. Confirm with your lender the week you write.",
       pins: [
         {
           name: "FHA",
@@ -1580,7 +1580,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/contact": [
     {
       h2: "Walk-in hours and (702) 500-1955 at Suite 100 — the Maps pin is this desk",
-      body: "9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134. Call (702) 500-1955. Dr. Duffy Group career sales: $127M+. Map, Directions, and Google Reviews stay on this URL.",
+      body: "Office of record: https://www.drjanduffy.com. Call (702) 500-1955. Dr. Duffy Group career sales: $127M+. Map, Directions, and Google Reviews stay on this URL.",
       pins: [
         {
           name: "Call or text (702) 500-1955",
@@ -1591,7 +1591,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
           note: "Documents only. Do not send listing keys by unsecured email.",
         },
         {
-          name: "9406 W Lake Mead Blvd, Suite 100",
+          name: "office of record on drjanduffy.com",
           note: "Las Vegas, NV 89134. Visitor parking faces W Lake Mead Blvd.",
         },
         {
@@ -1618,7 +1618,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "Maps pin",
-          note: "9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134.",
+          note: "Office of record: https://www.drjanduffy.com.",
         },
       ],
     },
@@ -1626,7 +1626,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/market-insights": [
     {
       h2: "37% California in-migration, 0% NV state income tax, $1B+ data-center spend — apply at Suite 100",
-      body: "Figures on this page are January 2026 snapshots. They are not a CMA for your APN. Call (702) 500-1955. We apply them at 9406 W Lake Mead Blvd, then drive one ZIP.",
+      body: "Figures on this page are January 2026 snapshots. They are not a CMA for your APN. Call (702) 500-1955. We apply them at drjanduffy.com, then drive one ZIP.",
       pins: [
         {
           name: "37% California buyers",
@@ -1656,7 +1656,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "25–35 minute drive",
-          note: "From 9406 W Lake Mead Blvd to Henderson listings. Confirm traffic the morning you tour.",
+          note: "From drjanduffy.com to Henderson listings. Confirm traffic the morning you tour.",
         },
         {
           name: "Fiber and power",
@@ -1735,7 +1735,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
       ],
     },
     {
-      h2: "Apply 2026 forces to one APN: buyer letter or listing CMA at 9406 W Lake Mead Blvd",
+      h2: "Apply 2026 forces to one APN: buyer letter or listing CMA at drjanduffy.com",
       body: "Inventory is wider than 2021–2023 on this page, but well-priced homes still move. Call (702) 500-1955. Builder credits belong on /new-construction after you register Dr. Jan.",
       pins: [
         {
@@ -1776,7 +1776,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "26 DOM / 98.2% list-to-sale",
-          note: "Urgency and close-to-ask are dated. Bring the APN to 9406 W Lake Mead Blvd.",
+          note: "Urgency and close-to-ask are dated. Bring the APN to drjanduffy.com.",
         },
       ],
     },
@@ -1786,7 +1786,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
       pins: [
         {
           name: "The Ridges",
-          note: "15–20 minutes to the guardhouse from 9406 W Lake Mead Blvd. Confirm the list that morning.",
+          note: "15–20 minutes to the guardhouse from drjanduffy.com. Confirm the list that morning.",
         },
         {
           name: "8,400 sq ft",
@@ -1894,7 +1894,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
     },
     {
       h2: "Two-ZIP tour, named-campus commute minutes, RealScout match — book from W Lake Mead Blvd",
-      body: "Area tours start at 9406 W Lake Mead Blvd, Suite 100. We map Palo Verde, Coronado, Arbor View, and Legacy High School minutes at ccsd.net/zoning by address. Call (702) 500-1955.",
+      body: "Area tours start at office of record on drjanduffy.com. We map Palo Verde, Coronado, Arbor View, and Legacy High School minutes at ccsd.net/zoning by address. Call (702) 500-1955.",
       pins: [
         {
           name: "Area tours",
@@ -1918,7 +1918,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/neighborhoods/the-ridges": [
     {
       h2: "900 homesites on 793 acres — Bear's Best, Falcon Ridge, Azure, Talon Ridge from Suite 100",
-      body: "Gate lists are confirmed at 9406 W Lake Mead Blvd, Suite 100 before the 15–20 minute drive. Call (702) 500-1955. January 2026 on this page: $2.5M median, 67 DOM, 42 listings. Architectural guidelines vary by village — compare lot elevation and golf access at the desk.",
+      body: "Gate lists are confirmed at office of record on drjanduffy.com before the 15–20 minute drive. Call (702) 500-1955. January 2026 on this page: $2.5M median, 67 DOM, 42 listings. Architectural guidelines vary by village — compare lot elevation and golf access at the desk.",
       pins: [
         {
           name: "Bear's Best",
@@ -1942,7 +1942,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/neighborhoods/summerlin": [
     {
       h2: "$625K median, 22 DOM, 342 listings, +6.8% YoY — Downtown Summerlin vs Red Rock from Suite 100",
-      body: "The snapshot on this URL is not a CMA for your street. Call (702) 500-1955. Palo Verde High School commute minutes by address at 9406 W Lake Mead Blvd, Suite 100. 10–15 minute west-valley clock.",
+      body: "The snapshot on this URL is not a CMA for your street. Call (702) 500-1955. Palo Verde High School commute minutes by address at office of record on drjanduffy.com. 10–15 minute west-valley clock.",
       pins: [
         {
           name: "Downtown Summerlin",
@@ -1966,7 +1966,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/neighborhoods/southern-highlands": [
     {
       h2: "$750K median, 35 DOM, 156 listings, +7.2% YoY — I-15 south golf-and-ridge from Suite 100",
-      body: "Southern Highlands is 25–35 minutes via I-15 south from 9406 W Lake Mead Blvd, Suite 100. Call (702) 500-1955. Robert Trent Jones Jr. scorecard 74.1 / 140 is on this page — HOA and golf membership rules are confirmed the week you tour.",
+      body: "Southern Highlands is 25–35 minutes via I-15 south from office of record on drjanduffy.com. Call (702) 500-1955. Robert Trent Jones Jr. scorecard 74.1 / 140 is on this page — HOA and golf membership rules are confirmed the week you tour.",
       pins: [
         {
           name: "Clubhouse / fairways",
@@ -1990,7 +1990,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/neighborhoods/skye-canyon": [
     {
       h2: "$550K median, 21 DOM, 124 listings — Skye Center then Floyd Lamb after Suite 100 registration",
-      body: "Builder registration happens at 9406 W Lake Mead Blvd, Suite 100 before any northwest model row. Call (702) 500-1955. Then Skye Center, splash pad, and Floyd Lamb Park sit on a 20–25 minute 215 clock.",
+      body: "Builder registration happens at office of record on drjanduffy.com before any northwest model row. Call (702) 500-1955. Then Skye Center, splash pad, and Floyd Lamb Park sit on a 20–25 minute 215 clock.",
       pins: [
         {
           name: "Skye Center",
@@ -2014,7 +2014,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/neighborhoods/centennial-hills": [
     {
       h2: "$495K median, 25 DOM, 203 listings — Arbor View High School commute from Suite 100",
-      body: "Centennial Hills is 15–20 minutes via US-95 from 9406 W Lake Mead Blvd, Suite 100. Call (702) 500-1955. Mountain-view lots near Centennial Hills Park vs closer-in streets toward the hospital campus — compare square footage, not a slogan.",
+      body: "Centennial Hills is 15–20 minutes via US-95 from office of record on drjanduffy.com. Call (702) 500-1955. Mountain-view lots near Centennial Hills Park vs closer-in streets toward the hospital campus — compare square footage, not a slogan.",
       pins: [
         {
           name: "Centennial Hills Park",
@@ -2038,7 +2038,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/neighborhoods/green-valley": [
     {
       h2: "$520K median, 26 DOM, 187 listings — 1988 canopy and The District from Suite 100",
-      body: "Green Valley is 25–35 minutes via I-215 east from 9406 W Lake Mead Blvd, Suite 100. Call (702) 500-1955. Founded in 1988: 35-year street trees and larger lots than most newer Henderson villages. The District is the tour midpoint.",
+      body: "Green Valley is 25–35 minutes via I-215 east from office of record on drjanduffy.com. Call (702) 500-1955. Founded in 1988: 35-year street trees and larger lots than most newer Henderson villages. The District is the tour midpoint.",
       pins: [
         {
           name: "The District",
@@ -2062,7 +2062,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/neighborhoods/henderson": [
     {
       h2: "$485K median, 24 DOM, 1,280 listings — two Henderson villages per afternoon from Suite 100",
-      body: "Green Valley, Anthem, Inspirada, Water Street, and Lake Las Vegas are not interchangeable. Call (702) 500-1955. From 9406 W Lake Mead Blvd, Suite 100 we pick two contrasting villages on a 25–35 minute east run.",
+      body: "Green Valley, Anthem, Inspirada, Water Street, and Lake Las Vegas are not interchangeable. Call (702) 500-1955. From office of record on drjanduffy.com we pick two contrasting villages on a 25–35 minute east run.",
       pins: [
         {
           name: "Green Valley",
@@ -2086,7 +2086,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/neighborhoods/inspirada": [
     {
       h2: "$525K median, 23 DOM, 98 listings — Town Center rec on a 2,000-acre Henderson plat from Suite 100",
-      body: "Inspirada is 30–40 minutes from 9406 W Lake Mead Blvd, Suite 100. Call (702) 500-1955. Tours hit the central park, amenity center, and zero-entry pool in one south Henderson run. Builder registration still starts at this desk.",
+      body: "Inspirada is 30–40 minutes from office of record on drjanduffy.com. Call (702) 500-1955. Tours hit the central park, amenity center, and zero-entry pool in one south Henderson run. Builder registration still starts at this desk.",
       pins: [
         {
           name: "Town Center",
@@ -2110,7 +2110,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/neighborhoods/north-las-vegas": [
     {
       h2: "$385K median, 32 DOM, 892 listings — Aliante rec vs Craig Road from Suite 100",
-      body: "North Las Vegas is 20–25 minutes via US-95 / I-15 from 9406 W Lake Mead Blvd, Suite 100. Call (702) 500-1955. Aliante recreation, Craig Road employment corridors, and new-construction villages are sequenced together — not mixed with a Henderson afternoon.",
+      body: "North Las Vegas is 20–25 minutes via US-95 / I-15 from office of record on drjanduffy.com. Call (702) 500-1955. Aliante recreation, Craig Road employment corridors, and new-construction villages are sequenced together — not mixed with a Henderson afternoon.",
       pins: [
         {
           name: "Aliante rec",
@@ -2134,7 +2134,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/neighborhoods/mountains-edge": [
     {
       h2: "$475K median, 27 DOM, 234 listings — Exploration Peak then I-15/Blue Diamond from Suite 100",
-      body: "Mountains Edge is 20–30 minutes via the southwest Beltway from 9406 W Lake Mead Blvd, Suite 100. Call (702) 500-1955. Trailheads at Exploration Peak and tile-roof resale streets fit a single southwest loop. Strip about 15–20 minutes; Harry Reid International (LAS) about 20 minutes.",
+      body: "Mountains Edge is 20–30 minutes via the southwest Beltway from office of record on drjanduffy.com. Call (702) 500-1955. Trailheads at Exploration Peak and tile-roof resale streets fit a single southwest loop. Strip about 15–20 minutes; Harry Reid International (LAS) about 20 minutes.",
       pins: [
         {
           name: "Exploration Peak",
@@ -2158,7 +2158,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/about": [
     {
       h2: "Ridges $1M+ files, Toll Brothers registration, Sun City packets, CA net sheets — one desk",
-      body: "Pick a file type at 9406 W Lake Mead Blvd, Suite 100. Call (702) 500-1955. We do not route you through a call center.",
+      body: "Pick a file type at office of record on drjanduffy.com. Call (702) 500-1955. We do not route you through a call center.",
       pins: [
         {
           name: "Residential resale",
@@ -2180,7 +2180,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
     },
     {
       h2: "Google reviews on this URL — Maps ranking uses the Suite 100 pin",
-      body: "Review schema and the Google Reviews link stay aligned with 9406 W Lake Mead Blvd, Suite 100. Call (702) 500-1955.",
+      body: "Review schema and the Google Reviews link stay aligned with office of record on drjanduffy.com. Call (702) 500-1955.",
       pins: [
         {
           name: "View Google Reviews",
@@ -2204,7 +2204,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/buyers/california-relocator": [
     {
       h2: "0% NV income tax vs CA 9.3%–13.3% — $25,000+ on a $250K W-2 at Suite 100",
-      body: "Run the net sheet at 9406 W Lake Mead Blvd before you fly. Nevada has no state income tax. HOA, property tax, and insurance still apply. Call (702) 500-1955.",
+      body: "Run the net sheet at drjanduffy.com before you fly. Nevada has no state income tax. HOA, property tax, and insurance still apply. Call (702) 500-1955.",
       pins: [
         {
           name: "0% NV state income tax",
@@ -2234,7 +2234,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "$700K / 3,000 sq ft Summerlin",
-          note: "4BR/3BA example plus cash left. 10–15 minutes from 9406 W Lake Mead Blvd.",
+          note: "4BR/3BA example plus cash left. 10–15 minutes from drjanduffy.com.",
         },
         {
           name: "$550K Henderson 4BR",
@@ -2270,7 +2270,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
     },
     {
       h2: "Video net sheet at Suite 100, then a three-day inbound week — not a tax slogan",
-      body: "Bring California proceeds and a target ZIP. Nevada has no state income tax; HOA still applies. Call (702) 500-1955. 9406 W Lake Mead Blvd, Suite 100.",
+      body: "Bring California proceeds and a target ZIP. Nevada has no state income tax; HOA still applies. Call (702) 500-1955. office of record on drjanduffy.com.",
       pins: [
         {
           name: "Video intake",
@@ -2310,7 +2310,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "+4.2% year over year",
-          note: "Cited on this page. Your ZIP can differ. Two-ZIP tour from 9406 W Lake Mead Blvd.",
+          note: "Cited on this page. Your ZIP can differ. Two-ZIP tour from drjanduffy.com.",
         },
       ],
     },
@@ -2318,7 +2318,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/faq": [
     {
       h2: "Accordion closed? Call (702) 500-1955 or book Calendly at Suite 100",
-      body: "FAQ copy is the desk version of the same questions. Bring a ZIP and a pre-approval. 9406 W Lake Mead Blvd, Suite 100 is about 10 minutes from most Summerlin villages. Call (702) 500-1955.",
+      body: "FAQ copy is the desk version of the same questions. Bring a ZIP and a pre-approval. office of record on drjanduffy.com is about 10 minutes from most Summerlin villages. Call (702) 500-1955.",
       pins: [
         {
           name: "Live Q&A",
@@ -2334,14 +2334,14 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "Maps pin",
-          note: "9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134.",
+          note: "Office of record: https://www.drjanduffy.com.",
         },
       ],
     },
   ],
   "/55-plus-communities/sun-city-summerlin": [
     {
-      h2: "7,700 homes, four rec campuses, 10–15 minutes from 9406 W Lake Mead Blvd",
+      h2: "7,700 homes, four rec campuses, 10–15 minutes from drjanduffy.com",
       body: "Highland Falls, Palm Valley, and Eagle Crest are three courses. Mountain Shadows, Sun Shadows, Pinnacle, and Desert Vista are four rec buildings. Call (702) 500-1955. HOA cited on this page: $155–$195. Age-restriction rules at Suite 100 first.",
       pins: [
         {
@@ -2382,7 +2382,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "Do not add Anthem",
-          note: "Henderson 55+ is a separate east clock. Call (702) 500-1955 from 9406 W Lake Mead Blvd.",
+          note: "Henderson 55+ is a separate east clock. Call (702) 500-1955 from drjanduffy.com.",
         },
       ],
     },
@@ -2390,7 +2390,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/55-plus-communities/heritage-stonebridge": [
     {
       h2: "Staffed gate, 1,100+ homes, Downtown Summerlin retail — 12–18 minutes from Suite 100",
-      body: "Guest lists are booked from 9406 W Lake Mead Blvd so arrival is not improvised. Call (702) 500-1955. Published band on this page: $400K–$750K. HOA $175–$220. This is not a 7,700-home campus.",
+      body: "Guest lists are booked from drjanduffy.com so arrival is not improvised. Call (702) 500-1955. Published band on this page: $400K–$750K. HOA $175–$220. This is not a 7,700-home campus.",
       pins: [
         {
           name: "Staffed gate",
@@ -2418,7 +2418,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
       pins: [
         {
           name: "Occupancy in writing",
-          note: "This campus is all-55+. Packet at 9406 W Lake Mead Blvd before the drive.",
+          note: "This campus is all-55+. Packet at drjanduffy.com before the drive.",
         },
         {
           name: "Clubhouse and pool",
@@ -2438,7 +2438,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/55-plus-communities/sun-city-aliante": [
     {
       h2: "42,000 sq ft rec, 18-hole course, 2,800+ homes — 20–25 minutes north from Suite 100",
-      body: "Golf and rec sit next to the Aliante retail strip. Call (702) 500-1955. Occupancy rules at 9406 W Lake Mead Blvd before the north loop. Do not add Henderson the same day.",
+      body: "Golf and rec sit next to the Aliante retail strip. Call (702) 500-1955. Occupancy rules at drjanduffy.com before the north loop. Do not add Henderson the same day.",
       pins: [
         {
           name: "42,000 sq ft rec",
@@ -2462,7 +2462,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/55-plus-communities/del-webb-lake-las-vegas": [
     {
       h2: "$400K–$900K, pickleball, 320-acre lake — 35–45 minutes from Suite 100",
-      body: "Del Webb at Lake Las Vegas is a 2016-to-present 55+ campus. Occupancy at 9406 W Lake Mead Blvd before the Henderson drive. Call (702) 500-1955. HOA cited on this page: $200–$280. Do not stack with a Summerlin 55+ morning.",
+      body: "Del Webb at Lake Las Vegas is a 2016-to-present 55+ campus. Occupancy at drjanduffy.com before the Henderson drive. Call (702) 500-1955. HOA cited on this page: $200–$280. Do not stack with a Summerlin 55+ morning.",
       pins: [
         {
           name: "320-acre lake",

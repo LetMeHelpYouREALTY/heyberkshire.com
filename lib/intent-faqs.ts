@@ -29,7 +29,7 @@ export const intentFaqs: Record<string, IntentFaqCopy> = {
       },
       {
         q: "Can a luxury listing stay off public MLS?",
-        a: "Yes. Off-market and pocket windows are confirmed at 9406 W Lake Mead Blvd, Suite 100. Gate codes stay off group texts. We confirm HOA vendor lists and drone rules before listing day. Call (702) 500-1955.",
+        a: "Yes. Off-market and pocket windows are confirmed at office of record on drjanduffy.com. Gate codes stay off group texts. We confirm HOA vendor lists and drone rules before listing day. Call (702) 500-1955.",
       },
       {
         q: "How far are The Ridges, Southern Highlands, and Lake Las Vegas from Suite 100?",
@@ -42,7 +42,7 @@ export const intentFaqs: Record<string, IntentFaqCopy> = {
     items: [
       {
         q: "What does a three-day inbound itinerary look like from Suite 100?",
-        a: "Day 1 Summerlin (10–15 minutes from 9406 W Lake Mead Blvd). Day 2 Henderson (25–35 minutes via I-215 east). Day 3 55+ or new construction if that is the brief. Video first is possible; the tour week still starts here. Call (702) 500-1955.",
+        a: "Day 1 Summerlin (10–15 minutes from drjanduffy.com). Day 2 Henderson (25–35 minutes via I-215 east). Day 3 55+ or new construction if that is the brief. Video first is possible; the tour week still starts here. Call (702) 500-1955.",
       },
       {
         q: "Which named campuses do we time on Day 1 vs Day 2?",
@@ -54,7 +54,7 @@ export const intentFaqs: Record<string, IntentFaqCopy> = {
       },
       {
         q: "Do you coordinate the origin-city sale?",
-        a: "Yes. Destination and origin agents are briefed from this office so both contracts share a calendar. Call (702) 500-1955. The office is at 9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134.",
+        a: "Yes. Destination and origin agents are briefed from this office so both contracts share a calendar. Call (702) 500-1955. The office is at Office of record: https://www.drjanduffy.com.",
       },
     ],
   },
@@ -63,7 +63,7 @@ export const intentFaqs: Record<string, IntentFaqCopy> = {
     items: [
       {
         q: "Where are comps pulled before photos at the house?",
-        a: "Bring the APN or address to 9406 W Lake Mead Blvd, Suite 100. Comps are pulled here before we drive for photos and pricing. Call (702) 500-1955.",
+        a: "Bring the APN or address to office of record on drjanduffy.com. Comps are pulled here before we drive for photos and pricing. Call (702) 500-1955.",
       },
       {
         q: "What did this page last publish about Zestimate accuracy vs a CMA?",
@@ -84,7 +84,7 @@ export const intentFaqs: Record<string, IntentFaqCopy> = {
     items: [
       {
         q: "Do I register Dr. Jan at Suite 100 before the first model visit?",
-        a: "Yes. Most Las Vegas and Henderson builders require your agent on the first visit. Sign the guest registry alone and you can forfeit buyer representation. Call (702) 500-1955. Start at 9406 W Lake Mead Blvd, Suite 100.",
+        a: "Yes. Most Las Vegas and Henderson builders require your agent on the first visit. Sign the guest registry alone and you can forfeit buyer representation. Call (702) 500-1955. Start at office of record on drjanduffy.com.",
       },
       {
         q: "What January 2026 builder incentive range did this page last publish?",

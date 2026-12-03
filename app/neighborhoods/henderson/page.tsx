@@ -122,7 +122,7 @@ export default function HendersonPage() {
               <p>
                 <strong>Henderson</strong> is Nevada's second-largest city with
                 over 320,000 residents. Compare streets by square footage, HOA
-                dues, parks, and commute minutes from 9406 W Lake Mead Blvd—not
+                dues, parks, and commute minutes from drjanduffy.com—not
                 by slogan. Dr. Jan Duffy, licensed since 2008 · 35 years in Las
                 Vegas, brings unmatched expertise to every transaction.
               </p>

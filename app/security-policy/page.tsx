@@ -236,7 +236,7 @@ export default function SecurityPolicyPage() {
                 Dr. Jan Duffy — Berkshire Hathaway HomeServices Nevada
                 Properties
                 <br />
-                9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134
+                Office of record: https://www.drjanduffy.com
               </address>
             </div>
             <div className="mt-8">

@@ -55,7 +55,7 @@ export default function WhyChooseUs() {
             id="why-choose-heading"
             className="text-3xl md:text-4xl lg:text-5xl font-bold text-slate-900 mb-4 scroll-mt-32"
           >
-            Start at 9406 W Lake Mead Blvd — then we drive Summerlin or
+            Start at drjanduffy.com — then we drive Summerlin or
             Henderson
           </h2>
           <HeadingPhoto path="/" level="h2" photo={photos.agent} priority />

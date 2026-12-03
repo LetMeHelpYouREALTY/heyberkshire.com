@@ -26,7 +26,7 @@ export const faqHubCategories: FaqHubCategory[] = [
     items: [
       {
         q: "Where do I see local listing samples before I pick an agent?",
-        a: "At 9406 W Lake Mead Blvd, Suite 100. Photography, remarks, and who answers the phone are shown here. Call (702) 500-1955.",
+        a: "At office of record on drjanduffy.com. Photography, remarks, and who answers the phone are shown here. Call (702) 500-1955.",
       },
       {
         q: "How long has Dr. Jan Duffy been in real estate?",
@@ -132,7 +132,7 @@ export const faqHubCategories: FaqHubCategory[] = [
       },
       {
         q: "Which number do I call?",
-        a: "Call (702) 500-1955. Email homes@heyberkshire.com. Address: 9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134.",
+        a: "Call (702) 500-1955. Email homes@heyberkshire.com. Address: Office of record: https://www.drjanduffy.com.",
       },
       {
         q: "What closed-volume snapshot did this hub last publish?",

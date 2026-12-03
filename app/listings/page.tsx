@@ -238,7 +238,7 @@ export default function ListingsPage() {
               Live MLS from Suite 100, then the first two ZIP loops
             </h2>
             <p className="text-slate-300 text-center max-w-3xl mx-auto mb-8">
-              Search is opened at 9406 W Lake Mead Blvd. Dr. Jan Duffy sequences
+              Search is opened at drjanduffy.com. Dr. Jan Duffy sequences
               Summerlin 10–15 minutes west, then a Henderson loop if that is the
               brief. Call (702) 500-1955.
             </p>

@@ -141,8 +141,7 @@ export default function HeritageAtStonebridgePage() {
           {/* Location Benefits */}
           <section className="mb-16 bg-slate-50 rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-6 text-center">
-              Downtown Summerlin retail, 12–18 minutes from 9406 W Lake Mead
-              Blvd
+              Downtown Summerlin retail, 12–18 minutes from the office of record
             </h2>
             <div className="grid md:grid-cols-2 gap-6">
               <div className="bg-white rounded-xl p-6 border border-slate-200">
@@ -222,7 +221,7 @@ export default function HeritageAtStonebridgePage() {
             </p>
             <CtaActions variant="onDark" />
             <p className="text-purple-200">
-              The Heritage gate is 12–18 minutes from 9406 W Lake Mead Blvd,
+              The Heritage gate is 12–18 minutes from drjanduffy.com,
               next to Downtown Summerlin.
             </p>
           </section>

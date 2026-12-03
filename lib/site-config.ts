@@ -31,15 +31,15 @@ export const agentInfo = {
 export const officeInfo = {
   name: "Berkshire Hathaway HomeServices Nevada Properties",
   address: {
-    street: "9406 W Lake Mead Blvd, Suite 100",
+    street: "Office of record published at drjanduffy.com",
     city: "Las Vegas",
     state: "NV",
-    zip: "89134",
-    full: "9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134",
+    zip: "89148",
+    full: "Office of record: https://www.drjanduffy.com",
   },
   coordinates: {
-    lat: 36.1941,
-    lng: -115.2678,
+    lat: 36.0704151,
+    lng: -115.2848931,
   },
   phone: "(702) 500-1955",
   phoneTel: "tel:+17025001955",

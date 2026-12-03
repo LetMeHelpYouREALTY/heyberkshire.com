@@ -192,7 +192,7 @@ export default function BuyersPage() {
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
               Published January 2026 bands, not a live quote. Square footage,
-              HOA dues, and commute minutes from 9406 W Lake Mead Blvd beat a
+              HOA dues, and commute minutes from drjanduffy.com beat a
               slogan. Named campuses are mapped by address at ccsd.net/zoning.
             </p>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -297,7 +297,7 @@ export default function BuyersPage() {
               Buyer-agency paperwork at Suite 100 before any model row
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              Representation is signed at 9406 W Lake Mead Blvd, Suite 100. Call
+              Representation is signed at office of record on drjanduffy.com. Call
               (702) 500-1955 before the first builder visit.
             </p>
             <div className="grid md:grid-cols-4 gap-6">
@@ -341,7 +341,7 @@ export default function BuyersPage() {
                   <TrendingUp className="h-7 w-7 text-blue-600" />
                 </div>
                 <h3 className="font-bold text-slate-900 mb-2">
-                  Offer math at 9406 W Lake Mead Blvd
+                  Offer math at drjanduffy.com
                 </h3>
                 <p className="text-slate-600 text-sm">
                   500+ Dr. Duffy Group sales. Escalation and inspection terms
@@ -359,7 +359,7 @@ export default function BuyersPage() {
           {/* CTA */}
           <section className="text-center bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              Register as buyer agent at 9406 W Lake Mead Blvd before any model
+              Register as buyer agent at drjanduffy.com before any model
             </h2>
             <p className="text-xl text-slate-300 mb-8">
               Questions about buying in Las Vegas? Call or text Dr. Jan Duffy
