@@ -1,0 +1,15 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?drjanetduffy\\.com"
+        }
+      ],
+      "destination": "https://www.drjanduffy.com/",
+      "permanent": true
+    }
+  ]
+}

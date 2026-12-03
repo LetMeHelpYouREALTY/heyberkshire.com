@@ -20,13 +20,13 @@ import {
   businessHours,
 } from "@/lib/contact";
 
-import { businessInfo, generateLocalBusinessSchema } from "@/lib/gbp-schema";
+import { businessInfo } from "@/lib/gbp-schema";
 
 export const metadata: Metadata = pageMetadata({
   path: "/google-business",
   title: "Dr. Jan Duffy, REALTOR® | Las Vegas Real Estate",
   description:
-    "Dr. Jan Duffy is a trusted Las Vegas REALTOR®, licensed since 2008 · 35 years in Las Vegas. Specializing in Summerlin, Henderson, 55+ communities, California relocation, and luxury homes. Call (702) 500-1955.",
+    "Dr. Jan Duffy is a trusted Las Vegas REALTOR®, licensed since 2008 · 35 years in Las Vegas. Specializing in Summerlin, Henderson, 55+ communities, California relocation, and luxury homes.",
   keywords: [
     "Dr. Jan Duffy realtor",
     "Las Vegas real estate agent",
@@ -45,16 +45,8 @@ export const metadata: Metadata = pageMetadata({
 });
 
 export default function GoogleBusinessPage() {
-  const localBusinessSchema = generateLocalBusinessSchema();
-
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(localBusinessSchema),
-        }}
-      />
       <main id="main-content" className="pb-16">
         <div className="container mx-auto px-4">
           <section className="max-w-5xl mx-auto mb-16">
@@ -174,7 +166,8 @@ export default function GoogleBusinessPage() {
             data-leftover-band="/google-business#2"
           >
             <h2 className="text-3xl font-bold text-slate-900 mb-6 text-center">
-              Mon–Fri 9am–6pm, Sat 10am–4pm at Suite 100 — Sunday by appointment
+              Mon–Fri 9am–6pm, Sat 10am–4pm at the office — Sunday by
+              appointment
             </h2>
             <HeadingPhoto
               path="/google-business"
@@ -184,8 +177,8 @@ export default function GoogleBusinessPage() {
             />
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-6">
               Hours on this URL must match Google Business. Walk-ins welcome
-              during posted hours. Call (702) 500-1955. 9406 W Lake Mead Blvd,
-              Suite 100, Las Vegas, NV 89134.
+              during posted hours. 9406 W Lake Mead Blvd, Suite 100, Las Vegas,
+              NV 89134.
             </p>
             <div className="bg-slate-50 rounded-xl p-6">
               <div className="flex items-center gap-2 mb-4">
@@ -220,7 +213,7 @@ export default function GoogleBusinessPage() {
             />
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-6">
               The embed, Get Directions, and View Google Reviews buttons are the
-              GBP actions. Call or text (702) 500-1955.
+              GBP actions.
             </p>
             <div className="rounded-xl overflow-hidden border border-slate-200 mb-6">
               <iframe

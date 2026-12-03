@@ -11,6 +11,7 @@ import { combineSchemas, schemaToJsonLd } from "@/lib/schema";
 import { headers } from "next/headers";
 import { absoluteUrl } from "@/lib/seo";
 import { resolveSiteUrl } from "@/lib/contact";
+import { entityIds } from "@/lib/entity";
 
 interface SchemaScriptProps {
   /** Single schema object */
@@ -123,7 +124,7 @@ export async function ReviewSchema({
   const schema: Record<string, unknown> = {
     "@context": "https://schema.org",
     "@type": "RealEstateAgent",
-    "@id": `${siteUrl}#organization`,
+    "@id": entityIds.organization,
     name: "Dr. Jan Duffy - Berkshire Hathaway HomeServices Nevada Properties",
   };
 

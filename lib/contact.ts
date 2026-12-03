@@ -4,6 +4,8 @@
  * (702) 222-1964 is reserved for client emails and texts; never publish it here.
  */
 
+import { bioFacts } from "./bio-facts";
+
 /** Canonical production origin for heyberkshire (www, not apex). */
 export const HEYBERKSHIRE_CANONICAL = "https://www.heyberkshire.com";
 
@@ -59,8 +61,8 @@ export const officePhone = {
 export const nap = {
   name: "Dr. Jan Duffy, REALTOR®",
   shortName: "Dr. Jan Duffy",
-  brokerage: "Berkshire Hathaway HomeServices Nevada Properties",
-  license: "S.0197614.LLC",
+  brokerage: bioFacts.brokerage.name,
+  license: bioFacts.license.number,
   email: "homes@heyberkshire.com",
   emailHref: "mailto:homes@heyberkshire.com",
   street: "9406 W Lake Mead Blvd, Suite 100",
@@ -68,6 +70,21 @@ export const nap = {
   state: "NV",
   zip: "89134",
   fullAddress: "9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134",
+} as const;
+
+/**
+ * Registered BHHS Nevada Properties office listed on bhhs.com, bhhsnv.com,
+ * Realtor.com and the "Sunset" Google Business Profile. Distinct from the
+ * agent's consultation office in `nap`. Which one is "primary" is decided in
+ * lib/entity.ts (`PRIMARY_OFFICE`), nowhere else.
+ */
+export const brokerageOffice = {
+  name: "Berkshire Hathaway HomeServices Nevada Properties, Southwest Office",
+  street: "8850 W Sunset Rd, Suite 200",
+  city: "Las Vegas",
+  state: "NV",
+  zip: "89148",
+  fullAddress: "8850 W Sunset Rd, Suite 200, Las Vegas, NV 89148",
 } as const;
 
 export const geo = {

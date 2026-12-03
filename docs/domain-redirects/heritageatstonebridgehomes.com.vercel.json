@@ -1,0 +1,15 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?heritageatstonebridgehomes\\.com"
+        }
+      ],
+      "destination": "https://heritagestonebridge.com/",
+      "permanent": true
+    }
+  ]
+}

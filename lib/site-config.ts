@@ -1,6 +1,8 @@
 // Site Configuration - HeyBerkshire.com
 // Berkshire Hathaway HomeServices Nevada Properties
 
+import { bioFacts, careerVolumeLine, experienceLine } from "./bio-facts";
+
 export const siteConfig = {
   name: "HeyBerkshire",
   fullName: "Berkshire Hathaway HomeServices Nevada Properties",
@@ -18,7 +20,7 @@ export const siteConfig = {
 export const agentInfo = {
   name: "Dr. Jan Duffy",
   title: "REALTOR®",
-  license: "S.0197614.LLC",
+  license: bioFacts.license.number,
   phone: "(702) 500-1955",
   phoneFormatted: "(702) 500-1955",
   phoneTel: "tel:+17025001955",
@@ -83,15 +85,16 @@ export const marketStats = {
 
 // Agent Stats
 export const agentStats = {
-  servingSince: 2008,
-  transactionsClosed: 500,
-  volumeClosed: "$127M+",
+  servingSince: bioFacts.careerStartYear,
+  transactionsClosed: bioFacts.career.transactionsClosed,
+  volumeClosed: bioFacts.career.volumeDisplay,
   // Verified on Realtor.com, Oct 29 2026. Not emitted as AggregateRating JSON-LD
   // (Google treats a business's own rating markup as self-serving).
   averageRating: 5.0,
   reviewCount: 50,
   reviewSourceName: "Realtor.com",
-  reviewSourceUrl: "https://www.realtor.com/realestateagents/63340593275bf055fedf5ff1",
+  reviewSourceUrl:
+    "https://www.realtor.com/realestateagents/63340593275bf055fedf5ff1",
 };
 
 // Value Propositions
@@ -100,7 +103,7 @@ export const valuePropositions = {
   trust:
     "Berkshire Hathaway HomeServices is the only real estate brand backed by Warren Buffett's Berkshire Hathaway Inc. This means unmatched financial stability, ethical standards, and a global referral network of 50,000+ agents.",
   expertise:
-    "Licensed since 2008 · 35 years in Las Vegas with $127M+ in Dr. Duffy Group career sales, Dr. Jan Duffy combines deep local market knowledge with personalized service.",
+    `${experienceLine} with ${careerVolumeLine}, Dr. Jan Duffy combines deep local market knowledge with personalized service.`,
 };
 
 // Neighborhoods served

@@ -14,12 +14,8 @@ import MobileStickyCTA from "@/components/layouts/MobileStickyCTA";
 import InnerPageChrome from "@/components/layouts/InnerPageChrome";
 import { absoluteUrl } from "@/lib/seo";
 import { photos } from "@/lib/media";
-import {
-  generateOrganizationSchema,
-  generateWebSiteSchema,
-  combineSchemas,
-} from "@/lib/schema";
-import { generateLocalBusinessSchema } from "@/lib/gbp-schema";
+import { generateWebSiteSchema, combineSchemas } from "@/lib/schema";
+import { buildSiteNodes } from "@/lib/entity-schema";
 import { realscout, nap, resolveSiteUrl } from "@/lib/contact";
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -65,8 +61,7 @@ export default async function RootLayout({
   const domain = (await headers()).get("x-domain") || "";
   const siteUrl = resolveSiteUrl(domain);
   const siteSchemas = combineSchemas(
-    generateLocalBusinessSchema(siteUrl),
-    generateOrganizationSchema(siteUrl),
+    ...buildSiteNodes(domain),
     generateWebSiteSchema(siteUrl),
   );
 

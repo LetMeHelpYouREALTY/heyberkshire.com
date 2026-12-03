@@ -1,7 +1,8 @@
 // Google Business Profile Schema Data
 // Supports GBP ranking factors: Relevance, Distance, Prominence
 
-import { HEYBERKSHIRE_CANONICAL, SITE_URL } from "./contact";
+import { bioFacts, careerVolumeLine, experienceLine } from "./bio-facts";
+import { HEYBERKSHIRE_CANONICAL, socialProfiles } from "./contact";
 
 export const businessInfo = {
   // NAP - Must match GBP exactly
@@ -21,7 +22,7 @@ export const businessInfo = {
   url: HEYBERKSHIRE_CANONICAL,
 
   // Business Details
-  license: "S.0197614.LLC",
+  license: bioFacts.license.number,
   priceRange: "$$",
 
   // Hours - Match GBP exactly
@@ -145,12 +146,14 @@ export const businessInfo = {
   },
 
   // Social profiles for sameAs schema
-  socialProfiles: [
-    "https://www.facebook.com/drjanduffy",
-    "https://www.instagram.com/drjanduffy",
-    "https://www.linkedin.com/in/drjanduffy",
-    "https://www.youtube.com/@drjanduffy",
-    "https://twitter.com/drjanduffy",
+  socialProfiles: Object.values(socialProfiles),
+
+  knowsAbout: [
+    "Las Vegas real estate",
+    "Summerlin homes",
+    "Henderson homes",
+    "55+ communities",
+    "California relocation",
   ],
 
   // Languages spoken
@@ -160,15 +163,15 @@ export const businessInfo = {
   paymentAccepted: ["Credit Card", "Check", "Wire Transfer"],
 
   // Year established
-  foundingDate: "2010",
+  foundingDate: String(bioFacts.careerStartYear),
 };
 
 // 750-word GBP Description (3 sections)
 export const gbpDescription = {
   // Section 1: Who you are/mission (~250 words)
-  whoWeAre: `Dr. Jan Duffy is a trusted REALTOR® who has been licensed since 2008 · 35 years in Las Vegas. Dr. Jan combines local expertise with world-class resources to deliver exceptional results for buyers and sellers alike.
+  whoWeAre: `Dr. Jan Duffy is a trusted REALTOR® who has been ${experienceLine.charAt(0).toLowerCase()}${experienceLine.slice(1)}. Dr. Jan combines local expertise with world-class resources to deliver exceptional results for buyers and sellers alike.
 
-With $127M+ in Dr. Duffy Group career sales and hundreds of satisfied clients, Dr. Jan has earned a reputation for integrity, market knowledge, and personalized service. Whether you're a first-time buyer navigating the process, a luxury home seeker exploring The Ridges or MacDonald Highlands, or a California buyer relocating for Nevada's tax advantages, Dr. Jan provides the guidance you need to make confident real estate decisions.`,
+With ${careerVolumeLine} and hundreds of satisfied clients, Dr. Jan has earned a reputation for integrity, market knowledge, and personalized service. Whether you're a first-time buyer navigating the process, a luxury home seeker exploring The Ridges or MacDonald Highlands, or a California buyer relocating for Nevada's tax advantages, Dr. Jan provides the guidance you need to make confident real estate decisions.`,
 
   // Section 2: What/why - Value proposition (~250 words)
   whatWeDo: `What sets Dr. Jan apart is a commitment to education and advocacy. Clients receive comprehensive market analysis, expert negotiation, and honest advice—not sales pressure. Dr. Jan offers a nationwide referral network, world-class marketing for sellers, and off-market opportunities for buyers.
@@ -240,106 +243,6 @@ export const gbpFAQs = [
       "Yes! Dr. Jan provides investment property consulting including rental property analysis, cap rate calculations, short-term rental regulations, and multi-family opportunities across the Las Vegas Valley. Contact (702) 500-1955 for investment property guidance.",
   },
 ];
-
-// Generate LocalBusiness Schema
-export function generateLocalBusinessSchema(
-  siteUrl: string = SITE_URL,
-): Record<string, unknown> {
-  const origin = siteUrl.replace(/\/$/, "");
-  return {
-    "@context": "https://schema.org",
-    "@type": "RealEstateAgent",
-    "@id": `${origin}/#organization`,
-    name: businessInfo.name,
-    image: [
-      `${origin}/images/dr-jan-duffy.jpg`,
-      `${origin}/images/hero/office-lake-mead-blvd.jpg`,
-      `${origin}/images/hero/west-las-vegas-office-exterior.jpg`,
-    ],
-    logo: `${origin}/images/dr-jan-duffy.jpg`,
-    url: origin,
-    telephone: businessInfo.phone.tel,
-    email: businessInfo.email,
-    priceRange: businessInfo.priceRange,
-    hasMap:
-      "https://www.google.com/maps/search/?api=1&query=9406+W+Lake+Mead+Blvd+Suite+100+Las+Vegas+NV+89134",
-    openingHours: ["Mo-Fr 09:00-18:00", "Sa 10:00-16:00"],
-    knowsAbout: [
-      "Las Vegas real estate",
-      "Summerlin homes",
-      "Henderson homes",
-      "55+ communities",
-      "California relocation",
-    ],
-    address: {
-      "@type": "PostalAddress",
-      ...businessInfo.address,
-    },
-    geo: {
-      "@type": "GeoCoordinates",
-      latitude: businessInfo.geo.latitude,
-      longitude: businessInfo.geo.longitude,
-    },
-    openingHoursSpecification: [
-      {
-        "@type": "OpeningHoursSpecification",
-        dayOfWeek: "Monday",
-        opens: "09:00",
-        closes: "18:00",
-      },
-      {
-        "@type": "OpeningHoursSpecification",
-        dayOfWeek: "Tuesday",
-        opens: "09:00",
-        closes: "18:00",
-      },
-      {
-        "@type": "OpeningHoursSpecification",
-        dayOfWeek: "Wednesday",
-        opens: "09:00",
-        closes: "18:00",
-      },
-      {
-        "@type": "OpeningHoursSpecification",
-        dayOfWeek: "Thursday",
-        opens: "09:00",
-        closes: "18:00",
-      },
-      {
-        "@type": "OpeningHoursSpecification",
-        dayOfWeek: "Friday",
-        opens: "09:00",
-        closes: "18:00",
-      },
-      {
-        "@type": "OpeningHoursSpecification",
-        dayOfWeek: "Saturday",
-        opens: "10:00",
-        closes: "16:00",
-      },
-    ],
-    areaServed: businessInfo.serviceAreas.map((area) => ({
-      "@type": "City",
-      name: area,
-    })),
-    hasOfferCatalog: {
-      "@type": "OfferCatalog",
-      name: "Real Estate Services",
-      itemListElement: businessInfo.services.map((service) => ({
-        "@type": "Offer",
-        itemOffered: {
-          "@type": "Service",
-          name: service.name,
-          description: service.description,
-        },
-      })),
-    },
-    sameAs: [
-      ...businessInfo.socialProfiles,
-      "https://www.google.com/maps/search/?api=1&query=9406+W+Lake+Mead+Blvd+Suite+100+Las+Vegas+NV+89134",
-    ],
-  };
-}
 
 // Generate FAQPage Schema
 export function generateFAQSchema(faqs = gbpFAQs) {

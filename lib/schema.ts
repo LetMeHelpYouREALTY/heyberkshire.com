@@ -7,7 +7,8 @@
  */
 
 import { SITE_URL } from "./contact";
-import { siteConfig, agentInfo, officeInfo } from "./site-config";
+import { entityIds } from "./entity";
+import { siteConfig } from "./site-config";
 
 // ============================================================================
 // Types
@@ -64,161 +65,9 @@ export interface SeniorCommunityData {
 
 const BASE_URL = SITE_URL;
 
-// Social media profiles (to be updated with actual URLs)
-export const socialProfiles = {
-  facebook: "https://www.facebook.com/heyberkshire",
-  instagram: "https://www.instagram.com/heyberkshire",
-  linkedin: "https://www.linkedin.com/in/drjanduffy",
-  tiktok: "https://www.tiktok.com/@heyberkshire",
-  youtube: "https://www.youtube.com/@heyberkshire",
-};
-
 // ============================================================================
 // Core Schema Generators
-// ============================================================================
-
-/**
- * Generate RealEstateAgent schema (LocalBusiness subtype)
- * Used site-wide in the root layout
- */
-export function generateRealEstateAgentSchema() {
-  return {
-    "@context": "https://schema.org",
-    "@type": "RealEstateAgent",
-    "@id": `${BASE_URL}#organization`,
-    name: "Dr. Jan Duffy - Berkshire Hathaway HomeServices Nevada Properties",
-    alternateName: [
-      "HeyBerkshire",
-      "BHHS Nevada Properties",
-      "Berkshire Hathaway HomeServices",
-    ],
-    url: BASE_URL,
-    logo: `${BASE_URL}/images/dr-jan-duffy.jpg`,
-    image: `${BASE_URL}/images/dr-jan-duffy.jpg`,
-    description: siteConfig.description,
-    telephone: "+1-702-500-1955",
-    email: agentInfo.email,
-    priceRange: "$385K - $10M+",
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: officeInfo.address.street,
-      addressLocality: officeInfo.address.city,
-      addressRegion: officeInfo.address.state,
-      postalCode: officeInfo.address.zip,
-      addressCountry: "US",
-    },
-    geo: {
-      "@type": "GeoCoordinates",
-      latitude: officeInfo.coordinates.lat,
-      longitude: officeInfo.coordinates.lng,
-    },
-    areaServed: [
-      {
-        "@type": "City",
-        name: "Las Vegas",
-        sameAs: "https://en.wikipedia.org/wiki/Las_Vegas",
-      },
-      {
-        "@type": "City",
-        name: "Henderson",
-        sameAs: "https://en.wikipedia.org/wiki/Henderson,_Nevada",
-      },
-      {
-        "@type": "Place",
-        name: "Summerlin",
-      },
-      {
-        "@type": "City",
-        name: "North Las Vegas",
-      },
-      {
-        "@type": "Place",
-        name: "Green Valley",
-      },
-    ],
-    openingHoursSpecification: [
-      {
-        "@type": "OpeningHoursSpecification",
-        dayOfWeek: [
-          "Monday",
-          "Tuesday",
-          "Wednesday",
-          "Thursday",
-          "Friday",
-          "Saturday",
-          "Sunday",
-        ],
-        opens: "08:00",
-        closes: "20:00",
-      },
-    ],
-    hasCredential: {
-      "@type": "EducationalOccupationalCredential",
-      credentialCategory: "Real Estate License",
-      recognizedBy: {
-        "@type": "Organization",
-        name: "Nevada Real Estate Division",
-      },
-      validIn: {
-        "@type": "State",
-        name: "Nevada",
-      },
-      identifier: agentInfo.license,
-    },
-    sameAs: Object.values(socialProfiles),
-    parentOrganization: {
-      "@type": "Organization",
-      "@id": `${BASE_URL}#parent-organization`,
-      name: "Berkshire Hathaway HomeServices Nevada Properties",
-      url: "https://www.bfrre.com",
-      parentOrganization: {
-        "@type": "Organization",
-        name: "Berkshire Hathaway HomeServices",
-        url: "https://www.bhhs.com",
-        sameAs: "https://en.wikipedia.org/wiki/Berkshire_Hathaway_HomeServices",
-      },
-    },
-    knowsAbout: [
-      "Las Vegas real estate",
-      "Henderson homes",
-      "Summerlin properties",
-      "Luxury homes",
-      "New construction",
-      "Investment properties",
-      "Relocation services",
-      "55+ communities",
-      "First-time homebuyers",
-    ],
-    slogan: "Your Berkshire Hathaway HomeServices expert in Las Vegas",
-  };
-}
-
-/**
- * Generate Organization schema for BHHS brand
- */
-export function generateOrganizationSchema(siteUrl: string = SITE_URL) {
-  const base = siteUrl.replace(/\/$/, "");
-  return {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "@id": `${base}#parent-organization`,
-    name: "Berkshire Hathaway HomeServices Nevada Properties",
-    url: "https://www.bfrre.com",
-    logo: `${base}/favicon-32x32.png`,
-    parentOrganization: {
-      "@type": "Organization",
-      name: "Berkshire Hathaway HomeServices",
-      url: "https://www.bhhs.com",
-      sameAs: [
-        "https://en.wikipedia.org/wiki/Berkshire_Hathaway_HomeServices",
-        "https://www.linkedin.com/company/berkshire-hathaway-homeservices/",
-      ],
-    },
-  };
-}
-
-// ============================================================================
-// Navigation Schema Generators
+// The Person / RealEstateAgent / brokerage nodes live in ./entity-schema.
 // ============================================================================
 
 /**
@@ -250,7 +99,7 @@ export function generateWebSiteSchema(siteUrl: string = SITE_URL) {
     url: base,
     description: siteConfig.description,
     publisher: {
-      "@id": `${base}#organization`,
+      "@id": entityIds.organization,
     },
     potentialAction: {
       "@type": "SearchAction",
@@ -310,7 +159,7 @@ export function generateReviewSchema(reviews: ReviewItem[]) {
   return {
     "@context": "https://schema.org",
     "@type": "RealEstateAgent",
-    "@id": `${BASE_URL}#organization`,
+    "@id": entityIds.organization,
     name: "Dr. Jan Duffy - Berkshire Hathaway HomeServices Nevada Properties",
     review: reviews.map((review) => ({
       "@type": "Review",
@@ -521,7 +370,7 @@ export function generateServiceSchema(service: {
       ? service.url
       : `${BASE_URL}${service.url}`,
     provider: {
-      "@id": `${BASE_URL}#organization`,
+      "@id": entityIds.organization,
     },
     areaServed: service.areaServed || [
       "Las Vegas",
@@ -554,7 +403,7 @@ export function generateWebPageSchema(page: {
       "@id": `${BASE_URL}#website`,
     },
     about: {
-      "@id": `${BASE_URL}#organization`,
+      "@id": entityIds.organization,
     },
     ...(page.datePublished && { datePublished: page.datePublished }),
     ...(page.dateModified && { dateModified: page.dateModified }),
