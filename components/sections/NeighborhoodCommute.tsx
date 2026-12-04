@@ -20,7 +20,6 @@ export default function NeighborhoodCommute({
         path={path}
         level="h3"
         photo={commutePhotoForPath(path)}
-        priority
       />
       <div className="bg-white border border-slate-200 rounded-sm p-6">
         <p className="text-slate-700 mb-4">{copy.body}</p>

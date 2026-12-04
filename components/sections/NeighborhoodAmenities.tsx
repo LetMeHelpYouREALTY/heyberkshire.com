@@ -20,7 +20,6 @@ export default function NeighborhoodAmenities({
         path={path}
         level="h3"
         photo={amenityPhotoForPath(path)}
-        priority
       />
       <p className="text-slate-700 mb-4">{copy.body}</p>
       <div className="bg-white border border-slate-200 rounded-sm p-6">

@@ -18,7 +18,6 @@ export default function NamedCampuses({ path }: NamedCampusesProps) {
         path={path}
         level="h3"
         photo={campusPhotoForPath(path)}
-        priority
       />
       <div className="bg-white border border-slate-200 rounded-sm p-6">
         <p className="text-slate-700 mb-4">{copy.body}</p>

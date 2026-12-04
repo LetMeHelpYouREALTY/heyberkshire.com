@@ -32,7 +32,6 @@ export default function SellerFaqs({ path }: SellerFaqsProps) {
         path={path}
         level="h2"
         photo={sellerFaqPhotoForPath(path)}
-        priority
       />
       <FaqAccordion items={[...copy.items]} />
       <CtaActions variant="onLight" />

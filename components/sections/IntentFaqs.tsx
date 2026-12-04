@@ -32,7 +32,6 @@ export default function IntentFaqs({ path }: IntentFaqsProps) {
         path={path}
         level="h2"
         photo={intentFaqPhotoForPath(path)}
-        priority
       />
       <FaqAccordion items={[...copy.items]} />
       <CtaActions variant="onLight" />

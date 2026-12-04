@@ -32,7 +32,6 @@ export default function NeighborhoodFaqs({ path }: NeighborhoodFaqsProps) {
         path={path}
         level="h2"
         photo={faqPhotoForPath(path)}
-        priority
       />
       <FaqAccordion items={[...copy.items]} />
       <CtaActions variant="onLight" />

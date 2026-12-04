@@ -43,7 +43,6 @@ export default function LeftoverBand({ path, slot = 0 }: LeftoverBandProps) {
         path={path}
         level="h2"
         photo={leftoverPhotoForPath(path, slot)}
-        priority
       />
       <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
         {copy.body}

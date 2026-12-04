@@ -16,16 +16,16 @@ export default {
     // Add security headers
     const securityHeaders = {
       // Content Security Policy
-      'Content-Security-Policy': [
+      "Content-Security-Policy": [
         "default-src 'self'",
-        "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://em.realscout.com https://www.realscout.com https://assets.calendly.com https://www.googletagmanager.com https://www.google-analytics.com https://maps.googleapis.com",
+        "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://em.realscout.com https://www.realscout.com https://assets.calendly.com https://www.googletagmanager.com https://www.google-analytics.com https://widgetbe.com https://challenges.cloudflare.com https://maps.googleapis.com",
         "style-src 'self' 'unsafe-inline' https://em.realscout.com https://www.realscout.com https://assets.calendly.com",
-        "img-src 'self' data: blob: https: http:",
+        "img-src 'self' data: blob: https:",
         "font-src 'self' data: https://assets.calendly.com",
-        "connect-src 'self' https://em.realscout.com https://www.realscout.com https://openrouter.ai https://api.openai.com https://calendly.com https://www.google-analytics.com https://analytics.google.com https://maps.googleapis.com https://*.googleapis.com https://*.gstatic.com",
-        "frame-src 'self' https://em.realscout.com https://www.realscout.com https://calendly.com https://assets.calendly.com https://www.google.com https://maps.google.com https://*.google.com",
+        "connect-src 'self' https://em.realscout.com https://www.realscout.com https://openrouter.ai https://api.openai.com https://calendly.com https://www.google-analytics.com https://analytics.google.com https://*.ingest.sentry.io https://widgetbe.com https://challenges.cloudflare.com https://maps.googleapis.com https://*.googleapis.com https://*.gstatic.com",
+        "frame-src 'self' https://em.realscout.com https://www.realscout.com https://calendly.com https://assets.calendly.com https://www.google.com https://maps.google.com https://*.google.com https://challenges.cloudflare.com",
         "worker-src 'self' blob:",
-      ].join('; '),
+      ].join("; "),
       
       // Strict Transport Security
       'Strict-Transport-Security': 'max-age=63072000; includeSubDomains; preload',

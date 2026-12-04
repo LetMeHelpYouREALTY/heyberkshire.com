@@ -24,7 +24,6 @@ export default function ExpertQuote({ path }: ExpertQuoteProps) {
         path={path}
         level="h2"
         photo={quotePhotoForPath(path)}
-        priority
       />
       <blockquote className="bg-blue-50 border-l-4 border-gold-400 rounded-r-xl p-8 mb-6">
         <p className="text-lg text-slate-700 mb-4">“{copy.quote}”</p>

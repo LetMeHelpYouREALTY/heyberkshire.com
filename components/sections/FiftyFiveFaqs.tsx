@@ -32,7 +32,6 @@ export default function FiftyFiveFaqs({ path }: FiftyFiveFaqsProps) {
         path={path}
         level="h2"
         photo={fiftyFiveFaqPhotoForPath(path)}
-        priority
       />
       <FaqAccordion items={[...copy.items]} />
       <CtaActions variant="onLight" />

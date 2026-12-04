@@ -20,7 +20,6 @@ export default function NeighborhoodParks({ path }: NeighborhoodParksProps) {
         path={path}
         level="h3"
         photo={parkPhotoForPath(path)}
-        priority
       />
       <p className="text-slate-700 mb-4">{copy.body}</p>
       <div className="bg-green-50 border border-green-200 rounded-sm p-6">

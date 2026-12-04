@@ -27,7 +27,6 @@ export default function VillageDetails({
         path={path}
         level="h3"
         photo={villageDetailPhotoForPath(path, slot)}
-        priority
       />
       <p className="text-slate-700 mb-4">{copy.body}</p>
       <div className="grid md:grid-cols-2 gap-4">

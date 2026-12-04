@@ -40,19 +40,6 @@ const nextConfig = {
     ];
   },
 
-  // Python API rewrites
-  rewrites: async () => {
-    return [
-      {
-        source: "/api/:path*",
-        destination:
-          process.env.NODE_ENV === "development"
-            ? "http://127.0.0.1:5328/api/:path*"
-            : "/api/",
-      },
-    ];
-  },
-
   // Enhanced security headers including CSP for RealScout widget
   async headers() {
     return [
@@ -66,7 +53,7 @@ const nextConfig = {
               "default-src 'self'",
               "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://em.realscout.com https://www.realscout.com https://assets.calendly.com https://www.googletagmanager.com https://www.google-analytics.com https://widgetbe.com https://challenges.cloudflare.com https://maps.googleapis.com",
               "style-src 'self' 'unsafe-inline' https://em.realscout.com https://www.realscout.com https://assets.calendly.com",
-              "img-src 'self' data: blob: https: http:",
+              "img-src 'self' data: blob: https:",
               "font-src 'self' data: https://assets.calendly.com",
               "connect-src 'self' https://em.realscout.com https://www.realscout.com https://openrouter.ai https://api.openai.com https://calendly.com https://www.google-analytics.com https://analytics.google.com https://*.ingest.sentry.io https://widgetbe.com https://challenges.cloudflare.com https://maps.googleapis.com https://*.googleapis.com https://*.gstatic.com",
               "frame-src 'self' https://em.realscout.com https://www.realscout.com https://calendly.com https://assets.calendly.com https://www.google.com https://maps.google.com https://*.google.com https://challenges.cloudflare.com",
