@@ -53,6 +53,13 @@ export interface ClaudeResponse {
   stopReason: string;
 }
 
+interface AnthropicUsageWithCache {
+  input_tokens: number;
+  output_tokens: number;
+  cache_creation_input_tokens?: number | null;
+  cache_read_input_tokens?: number | null;
+}
+
 export class ClaudeClient {
   private client: Anthropic;
   private config: ClaudeConfig;
@@ -92,15 +99,18 @@ export class ClaudeClient {
 
     this.costTracker = new CostTracker();
     this.rateLimiter = new RateLimiter({
-      requestsPerMinute: 400000,
-      tokensPerMinute: 200,
+      requestsPerMinute: 200,
+      tokensPerMinute: 400000,
     });
   }
 
   /**
    * Send a message to Claude with automatic optimization
    */
-  async sendMessage(request: ClaudeRequest): Promise<ClaudeResponse> {
+  async sendMessage(
+    request: ClaudeRequest,
+    attempt = 0,
+  ): Promise<ClaudeResponse> {
     const model = request.model || "claude-3-5-sonnet-20241022";
 
     // Check rate limits
@@ -136,24 +146,25 @@ export class ClaudeClient {
 
     try {
       const response = await this.client.messages.create(messageParams);
+      const usage = response.usage as AnthropicUsageWithCache;
 
       // Calculate costs
-      const cost = this.calculateCost(model, response.usage);
+      const cost = this.calculateCost(model, usage);
 
       // Track costs if enabled
       if (this.config.enableCostTracking) {
         this.costTracker.addRequest(cost);
       }
 
+      const firstBlock = response.content[0];
       return {
-        content:
-          response.content[0].type === "text" ? response.content[0].text : "",
+        content: firstBlock?.type === "text" ? firstBlock.text : "",
         usage: {
-          inputTokens: response.usage.input_tokens,
-          outputTokens: response.usage.output_tokens,
-          cacheCreationInputTokens: (response.usage as any)
-            .cache_creation_input_tokens,
-          cacheReadInputTokens: (response.usage as any).cache_read_input_tokens,
+          inputTokens: usage.input_tokens,
+          outputTokens: usage.output_tokens,
+          cacheCreationInputTokens:
+            usage.cache_creation_input_tokens ?? undefined,
+          cacheReadInputTokens: usage.cache_read_input_tokens ?? undefined,
         },
         cost,
         model: response.model,
@@ -161,11 +172,18 @@ export class ClaudeClient {
       };
     } catch (error) {
       if (error instanceof Anthropic.APIError) {
-        if (error.status === 429) {
-          // Rate limit exceeded - wait and retry
-          const retryAfter = parseInt(error.headers?.["retry-after"] || "60");
-          await this.sleep(retryAfter * 1000);
-          return this.sendMessage(request);
+        const maxRetries = this.config.maxRetries ?? 3;
+        if (error.status === 429 && attempt < maxRetries) {
+          const parsedRetryAfter = parseInt(
+            error.headers?.["retry-after"] || "60",
+            10,
+          );
+          const retryAfterSeconds =
+            Number.isFinite(parsedRetryAfter) && parsedRetryAfter > 0
+              ? parsedRetryAfter
+              : 60;
+          await this.sleep(retryAfterSeconds * 1000);
+          return this.sendMessage(request, attempt + 1);
         }
         throw new Error(`Claude API Error (${error.status}): ${error.message}`);
       }
@@ -225,12 +243,13 @@ export class ClaudeClient {
   /**
    * Calculate cost based on token usage
    */
-  private calculateCost(model: string, usage: any): ClaudeResponse["cost"] {
+  private calculateCost(
+    model: string,
+    usage: AnthropicUsageWithCache,
+  ): ClaudeResponse["cost"] {
     const pricing =
-      ClaudeClient.PRICING[model as keyof typeof ClaudeClient.PRICING];
-    if (!pricing) {
-      throw new Error(`Unknown model pricing: ${model}`);
-    }
+      ClaudeClient.PRICING[model as keyof typeof ClaudeClient.PRICING] ??
+      ClaudeClient.PRICING["claude-3-5-sonnet-20241022"];
 
     const inputCost = (usage.input_tokens / 1_000_000) * pricing.input;
     const outputCost = (usage.output_tokens / 1_000_000) * pricing.output;

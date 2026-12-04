@@ -1,12 +1,5 @@
 import RealScoutListings from "@/components/realscout/RealScoutListings";
-import Link from "next/link";
-import {
-  Waves,
-  Mountain,
-  Home as HomeIcon,
-  Dumbbell,
-  CheckCircle,
-} from "lucide-react";
+import { Waves, CheckCircle } from "lucide-react";
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/seo";
 import CtaActions from "@/components/sections/CtaActions";

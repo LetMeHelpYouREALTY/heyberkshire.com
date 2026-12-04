@@ -1,17 +1,11 @@
 import RealScoutListings from "@/components/realscout/RealScoutListings";
 import Link from "next/link";
 import {
-  Plane,
-  MapPin,
   Users,
   CheckCircle,
-  Sun,
-  DollarSign,
-  Building,
   Home,
   School,
   ArrowRight,
-  Car,
   Shield,
   Globe,
 } from "lucide-react";
@@ -291,7 +285,7 @@ export default function RelocationPage() {
               California paycheck, Nevada PITI — run the net at the office
             </h2>
             <p className="text-blue-100 text-center max-w-3xl mx-auto mb-8">
-              California to Nevada inbound files start at the office, the
+              California to Nevada inbound files start at the west-valley
               office. Housing prices 40–60% below many California coastal cities
               is a comparison, not a guarantee. No Nevada state income tax is a
               line item on the net sheet.

@@ -34,7 +34,7 @@ export const sellerFaqs: Record<string, SellerFaqCopy> = {
       },
       {
         q: "Are commission rates posted on this page?",
-        a: "No. Commission is negotiated in writing at the listing appointment. We walk every cost at",
+        a: "No. Commission is negotiated in writing at the listing appointment. We walk every cost at the office.",
       },
     ],
   },
@@ -89,7 +89,7 @@ export const sellerFaqs: Record<string, SellerFaqCopy> = {
       },
       {
         q: "Should the Las Vegas closing share a calendar with the next city?",
-        a: "Yes. Destination agents are briefed from this office so the sale and the next purchase share dates. Bring both contract drafts to",
+        a: "Yes. Destination agents are briefed from this office so the sale and the next purchase share dates. Bring both contract drafts to the desk.",
       },
       {
         q: "What did this page last publish about corporate buyouts vs open-market?",

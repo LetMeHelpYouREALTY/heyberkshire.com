@@ -119,8 +119,6 @@ export async function ReviewSchema({
     date?: string;
   }>;
 }) {
-  const domain = (await headers()).get("x-domain") || "";
-  const siteUrl = resolveSiteUrl(domain);
   const schema: Record<string, unknown> = {
     "@context": "https://schema.org",
     "@type": "RealEstateAgent",

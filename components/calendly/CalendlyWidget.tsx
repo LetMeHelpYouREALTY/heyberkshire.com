@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+import "./types";
 
 interface CalendlyWidgetProps {
   url?: string;
@@ -16,49 +17,58 @@ export default function CalendlyWidget({
   const widgetRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    // Ensure Calendly script is loaded and widget is initialized
+    let cancelled = false;
+    let checkCalendly: ReturnType<typeof setInterval> | undefined;
+    let timeoutId: ReturnType<typeof setTimeout> | undefined;
+
     const initWidget = () => {
       if (
-        typeof window !== "undefined" &&
-        (window as any).Calendly &&
-        widgetRef.current
+        cancelled ||
+        typeof window === "undefined" ||
+        !window.Calendly ||
+        !widgetRef.current
       ) {
-        // Clear any existing content
-        widgetRef.current.innerHTML = "";
-
-        // Create the widget div
-        const widgetDiv = document.createElement("div");
-        widgetDiv.className = "calendly-inline-widget";
-        widgetDiv.setAttribute("data-url", url);
-        widgetDiv.style.minWidth = minWidth;
-        widgetDiv.style.height = height;
-        widgetDiv.style.width = "100%";
-
-        widgetRef.current.appendChild(widgetDiv);
-
-        // Initialize the widget
-        (window as any).Calendly.initInlineWidget({
-          url: url,
-          parentElement: widgetDiv,
-        });
+        return;
       }
+
+      widgetRef.current.innerHTML = "";
+
+      const widgetDiv = document.createElement("div");
+      widgetDiv.className = "calendly-inline-widget";
+      widgetDiv.setAttribute("data-url", url);
+      widgetDiv.style.minWidth = minWidth;
+      widgetDiv.style.height = height;
+      widgetDiv.style.width = "100%";
+
+      widgetRef.current.appendChild(widgetDiv);
+
+      window.Calendly.initInlineWidget({
+        url,
+        parentElement: widgetDiv,
+      });
     };
 
-    // Try to initialize immediately if Calendly is already loaded
-    if ((window as any).Calendly) {
+    if (typeof window !== "undefined" && window.Calendly) {
       initWidget();
     } else {
-      // Wait for the script to load
-      const checkCalendly = setInterval(() => {
-        if ((window as any).Calendly) {
-          clearInterval(checkCalendly);
+      checkCalendly = setInterval(() => {
+        if (typeof window !== "undefined" && window.Calendly) {
+          if (checkCalendly) clearInterval(checkCalendly);
+          if (timeoutId) clearTimeout(timeoutId);
           initWidget();
         }
       }, 100);
 
-      // Clean up interval after 10 seconds
-      setTimeout(() => clearInterval(checkCalendly), 10000);
+      timeoutId = setTimeout(() => {
+        if (checkCalendly) clearInterval(checkCalendly);
+      }, 10000);
     }
+
+    return () => {
+      cancelled = true;
+      if (checkCalendly) clearInterval(checkCalendly);
+      if (timeoutId) clearTimeout(timeoutId);
+    };
   }, [url, minWidth, height]);
 
   return <div ref={widgetRef} style={{ minWidth, height, width: "100%" }} />;

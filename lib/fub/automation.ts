@@ -31,7 +31,7 @@ export class FUBAutomation {
       phone?: string;
       source: string;
       message?: string;
-      [key: string]: any;
+      [key: string]: unknown;
     }>,
   ): Promise<{
     created: number;
@@ -153,13 +153,13 @@ export class FUBAutomation {
     let processed = 0;
     let moved = 0;
 
-    // Get people updated before cutoff
-    const people = await this.client.listPeople({
-      updatedAfter: cutoffDate.toISOString(),
-      limit: 100,
-    });
+    // Filter people whose last update is older than the cutoff date
+    for await (const person of this.client.getAllPeople({ limit: 100 })) {
+      const lastUpdated = new Date(person.updated);
+      if (Number.isNaN(lastUpdated.getTime()) || lastUpdated >= cutoffDate) {
+        continue;
+      }
 
-    for (const person of people.people) {
       processed++;
 
       // Define stage progression rules
@@ -318,7 +318,7 @@ export class FUBAutomation {
       propertyValue?: number;
       homeOwner?: boolean;
       creditScore?: number;
-      demographics?: Record<string, any>;
+      demographics?: Record<string, unknown>;
     },
   ): Promise<void> {
     const person = await this.client.getPerson(personId);

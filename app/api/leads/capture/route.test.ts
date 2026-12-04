@@ -7,9 +7,10 @@ import { describe, it, expect, vi, beforeEach } from "vitest";
 import { POST } from "./route";
 
 // Mock FUB client
+const createLeadMock = vi.fn();
 vi.mock("@/lib/fub/client", () => ({
   fubClient: {
-    createLead: vi.fn(),
+    createLead: createLeadMock,
   },
 }));
 
@@ -22,7 +23,7 @@ describe("POST /api/leads/capture", () => {
     const { fubClient } = await import("@/lib/fub/client");
 
     // Mock successful lead creation
-    (fubClient.createLead as any).mockResolvedValueOnce({
+    createLeadMock.mockResolvedValueOnce({
       id: "lead-123",
       email: "john@example.com",
     });
@@ -94,12 +95,8 @@ describe("POST /api/leads/capture", () => {
   });
 
   it("handles FUB API errors gracefully", async () => {
-    const { fubClient } = await import("@/lib/fub/client");
-
     // Mock FUB API failure
-    (fubClient.createLead as any).mockRejectedValueOnce(
-      new Error("FUB API unavailable"),
-    );
+    createLeadMock.mockRejectedValueOnce(new Error("FUB API unavailable"));
 
     const request = new Request("http://localhost:3000/api/leads/capture", {
       method: "POST",
@@ -121,7 +118,7 @@ describe("POST /api/leads/capture", () => {
   it("enriches lead with source and tags", async () => {
     const { fubClient } = await import("@/lib/fub/client");
 
-    (fubClient.createLead as any).mockResolvedValueOnce({
+    createLeadMock.mockResolvedValueOnce({
       id: "lead-123",
     });
 
@@ -152,7 +149,7 @@ describe("POST /api/leads/capture", () => {
   it("handles property search criteria", async () => {
     const { fubClient } = await import("@/lib/fub/client");
 
-    (fubClient.createLead as any).mockResolvedValueOnce({
+    createLeadMock.mockResolvedValueOnce({
       id: "lead-123",
     });
 
@@ -189,9 +186,7 @@ describe("POST /api/leads/capture", () => {
   });
 
   it("sanitizes input data", async () => {
-    const { fubClient } = await import("@/lib/fub/client");
-
-    (fubClient.createLead as any).mockResolvedValueOnce({
+    createLeadMock.mockResolvedValueOnce({
       id: "lead-123",
     });
 
@@ -208,7 +203,7 @@ describe("POST /api/leads/capture", () => {
     await POST(request);
 
     // Verify XSS attempt was sanitized
-    const callArg = (fubClient.createLead as any).mock.calls[0][0];
+    const callArg = createLeadMock.mock.calls[0][0];
     expect(callArg.firstName).not.toContain("<script>");
   });
 });

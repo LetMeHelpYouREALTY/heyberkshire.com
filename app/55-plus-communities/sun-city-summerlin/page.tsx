@@ -1,16 +1,5 @@
 import RealScoutListings from "@/components/realscout/RealScoutListings";
-import Link from "next/link";
-import {
-  MapPin,
-  Home as HomeIcon,
-  DollarSign,
-  Users,
-  Dumbbell,
-  Trophy,
-  Heart,
-  Mountain,
-  CheckCircle,
-} from "lucide-react";
+import { Trophy } from "lucide-react";
 import type { Metadata } from "next";
 import CtaActions from "@/components/sections/CtaActions";
 import HeadingPhoto from "@/components/sections/HeadingPhoto";

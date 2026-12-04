@@ -8,20 +8,37 @@
  * - peopleStageUpdated
  * - peopleTagsCreated
  *
- * Integrates with:
- * - Claude AI for lead qualification
- * - RealScout for property matching
- * - Email notifications
+ * FUB posts a pointer, not the record: `resourceIds` lists the affected
+ * person ids and `data` is only present on some events. FUB does not sign
+ * deliveries, so the callback URL carries `?token=<FUB_WEBHOOK_SECRET>`.
  */
 
 import { NextRequest, NextResponse } from "next/server";
 import {
   FollowUpBossClient,
+  type FUBPerson,
   getFubApiKey,
   getFubSystemKey,
 } from "@/lib/fub/client";
+import { verifyWebhookToken } from "@/lib/fub/webhook-token";
 import { ClaudeClient } from "@/lib/claude/client";
 import { propertySearchTemplate } from "@/lib/claude/prompt-templates";
+
+interface FubWebhookData {
+  stage?: string;
+  tags?: string[];
+  changes?: {
+    emails?: unknown;
+    phones?: unknown;
+    stage?: string;
+  };
+}
+
+interface FubWebhookBody {
+  event?: string;
+  resourceIds?: unknown;
+  data?: unknown;
+}
 
 function createFubClient(): FollowUpBossClient {
   const apiKey = getFubApiKey();
@@ -34,11 +51,44 @@ function createFubClient(): FollowUpBossClient {
   });
 }
 
+function parsePersonIds(resourceIds: unknown): number[] {
+  if (!Array.isArray(resourceIds)) return [];
+  const ids = resourceIds.filter(
+    (id): id is number => Number.isInteger(id) && id > 0,
+  );
+  return Array.from(new Set(ids));
+}
+
+function parseWebhookData(value: unknown): FubWebhookData {
+  return value && typeof value === "object" ? (value as FubWebhookData) : {};
+}
+
 export async function POST(request: NextRequest) {
   try {
-    let body: { event?: string; data?: unknown };
+    const webhookSecret = process.env.FUB_WEBHOOK_SECRET?.trim();
+    if (!webhookSecret) {
+      if (process.env.NODE_ENV === "production") {
+        console.error("[FUB Webhook] FUB_WEBHOOK_SECRET is not configured");
+        return NextResponse.json(
+          { error: "Webhook verification not configured" },
+          { status: 503 },
+        );
+      }
+    } else {
+      const token = request.nextUrl.searchParams.get("token");
+      if (!verifyWebhookToken(token, webhookSecret)) {
+        return NextResponse.json(
+          { error: "Invalid webhook token" },
+          { status: 403 },
+        );
+      }
+    }
+
+    const rawBody = await request.text();
+
+    let body: FubWebhookBody;
     try {
-      body = await request.json();
+      body = JSON.parse(rawBody) as FubWebhookBody;
     } catch {
       return NextResponse.json(
         { error: "Invalid request body" },
@@ -54,40 +104,22 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    const { event, data } = body;
+    const event = body.event;
+    const personIds = parsePersonIds(body.resourceIds);
+    if (!event || personIds.length === 0) {
+      return NextResponse.json(
+        { error: "Missing event or resourceIds" },
+        { status: 400 },
+      );
+    }
 
-    console.log(`[FUB Webhook] Received event: ${event}`);
+    console.log(
+      `[FUB Webhook] Received event: ${event} for ${personIds.length} person(s)`,
+    );
 
-    // Verify webhook authenticity (optional but recommended)
-    // const signature = request.headers.get('X-FUB-Signature');
-    // if (!verifySignature(signature, body)) {
-    //   return NextResponse.json({ error: 'Invalid signature' }, { status: 403 });
-    // }
-
-    // Route to appropriate handler
-    switch (event) {
-      case "peopleCreated":
-        await handlePersonCreated(data);
-        break;
-
-      case "peopleUpdated":
-        await handlePersonUpdated(data);
-        break;
-
-      case "peopleStageUpdated":
-        await handleStageUpdated(data);
-        break;
-
-      case "peopleTagsCreated":
-        await handleTagsCreated(data);
-        break;
-
-      case "peopleDeleted":
-        await handlePersonDeleted(data);
-        break;
-
-      default:
-        console.log(`[FUB Webhook] Unhandled event: ${event}`);
+    const data = parseWebhookData(body.data);
+    for (const personId of personIds) {
+      await dispatchEvent(event, personId, data);
     }
 
     return NextResponse.json({ success: true });
@@ -100,27 +132,51 @@ export async function POST(request: NextRequest) {
   }
 }
 
-/**
- * Handle new person (lead) created
- */
-async function handlePersonCreated(data: any) {
-  console.log(`[FUB] New person created: ${data.name || data.id}`);
+async function dispatchEvent(
+  event: string,
+  personId: number,
+  data: FubWebhookData,
+) {
+  switch (event) {
+    case "peopleCreated":
+      await handlePersonCreated(personId);
+      break;
+
+    case "peopleUpdated":
+      await handlePersonUpdated(personId, data);
+      break;
+
+    case "peopleStageUpdated":
+      await handleStageUpdated(personId, data);
+      break;
+
+    case "peopleTagsCreated":
+      await handleTagsCreated(personId, data);
+      break;
+
+    case "peopleDeleted":
+      console.log(`[FUB] Person deleted: ${personId}`);
+      break;
+
+    default:
+      console.log(`[FUB Webhook] Unhandled event: ${event}`);
+  }
+}
+
+async function handlePersonCreated(personId: number) {
+  console.log(`[FUB] New person created: ${personId}`);
 
   const fub = createFubClient();
 
   try {
-    // Get full person details
-    const person = await fub.getPerson(data.id);
+    const person = await fub.getPerson(personId);
 
-    // Auto-qualify lead with Claude AI
     if (process.env.ANTHROPIC_API_KEY) {
       await qualifyLeadWithAI(person, fub);
     }
 
-    // Add welcome tag
     await fub.addTag(person.id, "website-lead");
 
-    // Create event in FUB
     await fub.createEvent({
       source: "website",
       type: "Note",
@@ -131,105 +187,83 @@ async function handlePersonCreated(data: any) {
         stage: person.stage || "new",
       },
     });
-
-    // Send notification (implement your notification service)
-    // await sendSlackNotification(`New lead: ${person.name}`);
-    // await sendEmailNotification(person);
   } catch (error) {
     console.error("[FUB] Error processing new person:", error);
   }
 }
 
-/**
- * Handle person updated
- */
-async function handlePersonUpdated(data: any) {
-  console.log(`[FUB] Person updated: ${data.name || data.id}`);
+async function handlePersonUpdated(personId: number, data: FubWebhookData) {
+  console.log(`[FUB] Person updated: ${personId}`);
 
-  // Track what changed
   const changes = data.changes || {};
 
-  // If email or phone changed, check for duplicates
   if (changes.emails || changes.phones) {
-    await checkForDuplicates(data.id);
+    await checkForDuplicates(personId);
   }
 
-  // If stage changed to "Active Buyer", trigger property search
   if (changes.stage === "Active Buyer") {
-    await triggerPropertySearch(data.id);
+    await triggerPropertySearch(personId);
   }
 }
 
-/**
- * Handle stage updated
- */
-async function handleStageUpdated(data: any) {
-  console.log(`[FUB] Stage updated for ${data.name || data.id}: ${data.stage}`);
-
+async function handleStageUpdated(personId: number, data: FubWebhookData) {
   const fub = createFubClient();
 
   try {
-    // Add stage-specific tags and actions
-    switch (data.stage) {
+    const stage = data.stage ?? (await fub.getPerson(personId)).stage;
+    console.log(`[FUB] Stage updated for ${personId}: ${stage}`);
+
+    switch (stage) {
       case "Active Buyer":
-        await fub.addTag(data.id, "active-buyer");
-        await triggerPropertySearch(data.id);
+        await fub.addTag(personId, "active-buyer");
+        await triggerPropertySearch(personId);
         break;
 
       case "Active Seller":
-        await fub.addTag(data.id, "active-seller");
-        // Trigger home valuation workflow
+        await fub.addTag(personId, "active-seller");
         break;
 
       case "Under Contract":
-        await fub.addTag(data.id, "under-contract");
-        // Trigger pre-closing checklist
+        await fub.addTag(personId, "under-contract");
         break;
 
       case "Closed":
-        await fub.addTag(data.id, "closed");
-        // Trigger post-closing follow-up
+        await fub.addTag(personId, "closed");
         break;
     }
 
-    // Log event
     await fub.createEvent({
       source: "automation",
       type: "Stage Change",
-      message: `Stage updated to: ${data.stage}`,
-      personId: data.id,
+      message: `Stage updated to: ${stage || "unknown"}`,
+      personId,
     });
   } catch (error) {
     console.error("[FUB] Error handling stage update:", error);
   }
 }
 
-/**
- * Handle tags created
- */
-async function handleTagsCreated(data: any) {
-  console.log(
-    `[FUB] Tags added to ${data.name || data.id}: ${data.tags?.join(", ")}`,
-  );
+async function handleTagsCreated(personId: number, data: FubWebhookData) {
+  const tags = data.tags ?? [];
+  console.log(`[FUB] Tags added to ${personId}: ${tags.join(", ")}`);
 
   const fub = createFubClient();
 
-  // Trigger actions based on specific tags
-  for (const tag of data.tags || []) {
+  for (const tag of tags) {
     switch (tag.toLowerCase()) {
       case "summerlin":
       case "henderson":
       case "green valley":
-        // Search for properties in that area
-        await triggerPropertySearch(data.id, tag);
+        await triggerPropertySearch(personId, tag);
         break;
 
       case "luxury":
         await fub.createEvent({
           source: "automation",
           type: "Note",
-          message: `Tagged as luxury buyer - recommend Ridges, Southern Highlands`,
-          personId: data.id,
+          message:
+            "Tagged as luxury buyer - recommend Ridges, Southern Highlands",
+          personId,
         });
         break;
 
@@ -237,35 +271,22 @@ async function handleTagsCreated(data: any) {
         await fub.createEvent({
           source: "automation",
           type: "Note",
-          message: `Tagged as 55+ - recommend Sun City Summerlin, Sun City Anthem`,
-          personId: data.id,
+          message:
+            "Tagged as 55+ - recommend Sun City Summerlin, Sun City Anthem",
+          personId,
         });
         break;
     }
   }
 }
 
-/**
- * Handle person deleted
- */
-async function handlePersonDeleted(data: any) {
-  console.log(`[FUB] Person deleted: ${data.id}`);
-
-  // Clean up any external integrations
-  // await removeFromRealScout(data.id);
-  // await removeFromMailingLists(data.id);
-}
-
-/**
- * Qualify lead with Claude AI
- */
-async function qualifyLeadWithAI(person: any, fub: FollowUpBossClient) {
+async function qualifyLeadWithAI(person: FUBPerson, fub: FollowUpBossClient) {
   try {
-    const claude = new ClaudeClient({
-      apiKey: process.env.ANTHROPIC_API_KEY!,
-    });
+    const apiKey = process.env.ANTHROPIC_API_KEY?.trim();
+    if (!apiKey) return;
 
-    // Build context about the lead
+    const claude = new ClaudeClient({ apiKey });
+
     const context = `
 New lead information:
 - Name: ${person.name || "Unknown"}
@@ -281,10 +302,9 @@ Based on this information, provide a brief lead qualification summary and recomm
       messages: [{ role: "user", content: context }],
       systemPrompt: propertySearchTemplate.system,
       maxTokens: 500,
-      enableCache: false, // Don't cache unique lead data
+      enableCache: false,
     });
 
-    // Add AI qualification as note in FUB
     await fub.createEvent({
       source: "ai-assistant",
       type: "Note",
@@ -302,16 +322,12 @@ Based on this information, provide a brief lead qualification summary and recomm
   }
 }
 
-/**
- * Check for duplicate leads
- */
 async function checkForDuplicates(personId: number) {
   const fub = createFubClient();
 
   try {
     const person = await fub.getPerson(personId);
 
-    // Search by email
     if (person.emails && person.emails.length > 0) {
       const duplicates = await fub.listPeople({
         email: person.emails[0].value,
@@ -322,13 +338,12 @@ async function checkForDuplicates(personId: number) {
         await fub.createEvent({
           source: "automation",
           type: "Note",
-          message: `⚠️ Potential duplicate found - ${duplicates.people.length} contacts with this email`,
+          message: `Potential duplicate found - ${duplicates.people.length} contacts with this email`,
           personId,
         });
       }
     }
 
-    // Search by phone
     if (person.phones && person.phones.length > 0) {
       const duplicates = await fub.listPeople({
         phone: person.phones[0].value,
@@ -339,7 +354,7 @@ async function checkForDuplicates(personId: number) {
         await fub.createEvent({
           source: "automation",
           type: "Note",
-          message: `⚠️ Potential duplicate found - ${duplicates.people.length} contacts with this phone`,
+          message: `Potential duplicate found - ${duplicates.people.length} contacts with this phone`,
           personId,
         });
       }
@@ -349,28 +364,21 @@ async function checkForDuplicates(personId: number) {
   }
 }
 
-/**
- * Trigger property search
- */
 async function triggerPropertySearch(personId: number, neighborhood?: string) {
   const fub = createFubClient();
 
   try {
     const person = await fub.getPerson(personId);
 
-    // Extract search criteria from custom fields
     const budget = person.customFields?.budget;
     const bedrooms = person.customFields?.bedrooms;
     const bathrooms = person.customFields?.bathrooms;
 
     let searchNote = `Property search criteria:\n`;
     if (neighborhood) searchNote += `- Area: ${neighborhood}\n`;
-    if (budget) searchNote += `- Budget: ${budget}\n`;
-    if (bedrooms) searchNote += `- Bedrooms: ${bedrooms}\n`;
-    if (bathrooms) searchNote += `- Bathrooms: ${bathrooms}\n`;
-
-    // TODO: Integrate with RealScout to create saved search
-    // await createRealScoutSearch(person, { neighborhood, budget, bedrooms, bathrooms });
+    if (budget) searchNote += `- Budget: ${String(budget)}\n`;
+    if (bedrooms) searchNote += `- Bedrooms: ${String(bedrooms)}\n`;
+    if (bathrooms) searchNote += `- Bathrooms: ${String(bathrooms)}\n`;
 
     await fub.createEvent({
       source: "automation",
@@ -389,13 +397,4 @@ async function triggerPropertySearch(personId: number, neighborhood?: string) {
   } catch (error) {
     console.error("[FUB] Error triggering property search:", error);
   }
-}
-
-/**
- * Verify webhook signature (implement if FUB provides signing)
- */
-function verifySignature(signature: string | null, body: any): boolean {
-  // Implement signature verification if FUB provides it
-  // For now, rely on HTTPS and IP allowlisting
-  return true;
 }

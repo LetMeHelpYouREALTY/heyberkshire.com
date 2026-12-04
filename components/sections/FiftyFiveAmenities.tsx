@@ -24,7 +24,6 @@ export default function FiftyFiveAmenities({ path }: FiftyFiveAmenitiesProps) {
         path={path}
         level="h2"
         photo={fiftyFiveAmenityPhotoForPath(path)}
-        priority
       />
       <p className="text-slate-700 mb-6 text-center max-w-3xl mx-auto">
         {copy.body}

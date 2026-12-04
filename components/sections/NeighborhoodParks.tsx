@@ -16,12 +16,7 @@ export default function NeighborhoodParks({ path }: NeighborhoodParksProps) {
       <h3 className="scroll-mt-32 text-2xl font-bold text-slate-900 mb-6">
         {copy.h3}
       </h3>
-      <HeadingPhoto
-        path={path}
-        level="h3"
-        photo={parkPhotoForPath(path)}
-        priority
-      />
+      <HeadingPhoto path={path} level="h3" photo={parkPhotoForPath(path)} />
       <p className="text-slate-700 mb-4">{copy.body}</p>
       <div className="bg-green-50 border border-green-200 rounded-sm p-6">
         <ul className="grid md:grid-cols-2 gap-4 text-slate-600 text-sm">

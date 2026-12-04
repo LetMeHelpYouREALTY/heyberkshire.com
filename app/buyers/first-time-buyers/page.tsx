@@ -1,15 +1,5 @@
 import RealScoutListings from "@/components/realscout/RealScoutListings";
-import Link from "next/link";
-import {
-  DollarSign,
-  Key,
-  CheckCircle,
-  FileText,
-  Users,
-  TrendingUp,
-  Building,
-  Shield,
-} from "lucide-react";
+import { Key } from "lucide-react";
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/seo";
 import CtaActions from "@/components/sections/CtaActions";

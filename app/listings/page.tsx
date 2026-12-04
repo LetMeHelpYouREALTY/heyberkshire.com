@@ -18,13 +18,14 @@ import ProcessSteps from "@/components/sections/ProcessSteps";
 import LeftoverBand from "@/components/sections/LeftoverBand";
 import RealScoutSearch from "@/components/realscout/RealScoutSearch";
 import MlsDisclaimer from "@/components/shared/MlsDisclaimer";
+import { entityIds } from "@/lib/entity";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
   title:
     "Las Vegas Homes for Sale | MLS Property Search | Dr. Jan Duffy, REALTOR®",
   description:
-    "Browse all Las Vegas and Henderson homes for sale with live MLS listings. Search by neighborhood, price, and features.  Dr. Jan Duffy.",
+    "Browse all Las Vegas and Henderson homes for sale with live MLS listings. Search by neighborhood, price, and features with Dr. Jan Duffy.",
   path: "/listings",
   keywords: [
     "Las Vegas homes for sale",
@@ -43,9 +44,7 @@ const listingsSchema = {
   description:
     "Live MLS property listings for Las Vegas, Henderson, and Summerlin homes for sale",
   provider: {
-    "@type": "RealEstateAgent",
-    name: "Dr. Jan Duffy - Berkshire Hathaway HomeServices Nevada Properties",
-    telephone: "+17025001955",
+    "@id": entityIds.organization,
   },
   areaServed: [
     { "@type": "City", name: "Las Vegas, NV" },
@@ -202,11 +201,11 @@ export default function ListingsPage() {
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
               Nevada has no state income tax. Confirm the week you tour: under
               $400K condos and townhomes, $400K–$600K at 1,800–2,400 sq ft
-              typical, $1M+ guard-gated product. Call the office from the
-              office.
+              typical, $1M+ guard-gated product. Call the office to confirm
+              current inventory before you tour.
             </p>
             <div className="space-y-4">
-              {priceRanges.map((price, index) => (
+              {priceRanges.map((price) => (
                 <div
                   key={price.range}
                   className="bg-white rounded-sm p-4 border border-slate-200 flex flex-col md:flex-row md:items-center justify-between"

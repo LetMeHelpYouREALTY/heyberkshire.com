@@ -4,12 +4,13 @@
  */
 
 import { describe, it, expect, vi, beforeEach } from "vitest";
-import { render, screen, fireEvent, waitFor } from "@testing-library/react";
+import { render, screen, waitFor } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { LeadCaptureForm } from "./LeadCaptureForm";
 
 // Mock fetch globally
-global.fetch = vi.fn();
+const fetchMock = vi.fn();
+global.fetch = fetchMock as unknown as typeof fetch;
 
 describe("LeadCaptureForm", () => {
   beforeEach(() => {
@@ -45,7 +46,7 @@ describe("LeadCaptureForm", () => {
     const onSuccess = vi.fn();
 
     // Mock successful API response
-    (global.fetch as any).mockResolvedValueOnce({
+    fetchMock.mockResolvedValueOnce({
       ok: true,
       json: async () => ({ success: true, leadId: "123" }),
     });
@@ -90,7 +91,7 @@ describe("LeadCaptureForm", () => {
     const onError = vi.fn();
 
     // Mock failed API response
-    (global.fetch as any).mockResolvedValueOnce({
+    fetchMock.mockResolvedValueOnce({
       ok: false,
       json: async () => ({ error: "Rate limit exceeded" }),
     });
@@ -120,7 +121,7 @@ describe("LeadCaptureForm", () => {
     const user = userEvent.setup();
 
     // Mock slow API response
-    (global.fetch as any).mockImplementationOnce(
+    fetchMock.mockImplementationOnce(
       () =>
         new Promise((resolve) =>
           setTimeout(
@@ -174,7 +175,7 @@ describe("LeadCaptureForm", () => {
   it("sends property search data when provided", async () => {
     const user = userEvent.setup();
 
-    (global.fetch as any).mockResolvedValueOnce({
+    fetchMock.mockResolvedValueOnce({
       ok: true,
       json: async () => ({ success: true }),
     });
@@ -200,7 +201,7 @@ describe("LeadCaptureForm", () => {
     // Verify property data was sent
     await waitFor(() => {
       expect(global.fetch).toHaveBeenCalled();
-      const callArg = (global.fetch as any).mock.calls[0][1].body;
+      const callArg = fetchMock.mock.calls[0][1].body;
       const sentData = JSON.parse(callArg);
 
       expect(sentData.priceMin).toBe(400000);
@@ -213,7 +214,7 @@ describe("LeadCaptureForm", () => {
   it("includes source tracking in submission", async () => {
     const user = userEvent.setup();
 
-    (global.fetch as any).mockResolvedValueOnce({
+    fetchMock.mockResolvedValueOnce({
       ok: true,
       json: async () => ({ success: true }),
     });
@@ -236,7 +237,7 @@ describe("LeadCaptureForm", () => {
 
     // Verify source tracking data
     await waitFor(() => {
-      const callArg = (global.fetch as any).mock.calls[0][1].body;
+      const callArg = fetchMock.mock.calls[0][1].body;
       const sentData = JSON.parse(callArg);
 
       expect(sentData.source).toBe("hero-section");
@@ -248,7 +249,7 @@ describe("LeadCaptureForm", () => {
   it("resets form after successful submission", async () => {
     const user = userEvent.setup();
 
-    (global.fetch as any).mockResolvedValueOnce({
+    fetchMock.mockResolvedValueOnce({
       ok: true,
       json: async () => ({ success: true }),
     });

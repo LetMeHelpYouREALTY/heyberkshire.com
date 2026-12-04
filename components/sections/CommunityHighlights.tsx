@@ -22,7 +22,6 @@ export default function CommunityHighlights({
         path={path}
         level="h3"
         photo={highlightPhotoForPath(path)}
-        priority
       />
       <p className="text-slate-700 mb-4">{copy.body}</p>
       <div className="grid md:grid-cols-2 gap-8">

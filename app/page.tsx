@@ -73,7 +73,7 @@ export default async function Home() {
         <div className="relative z-10 container mx-auto px-4">
           <div className="max-w-3xl">
             <p className="eyebrow mb-5 !text-gold-300">
-              {config.ctaBadge || bioFacts.brokerage.name}
+              {config.ctaBadge || "Las Vegas Real Estate"}
             </p>
             <h1 className="mb-6 text-5xl font-semibold leading-[1.05] md:text-6xl lg:text-7xl">
               {config.heroHeadline}

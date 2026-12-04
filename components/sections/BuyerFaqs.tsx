@@ -28,12 +28,7 @@ export default function BuyerFaqs({ path }: BuyerFaqsProps) {
       <h2 className="text-3xl font-bold text-slate-900 mb-6 text-center">
         {copy.h2}
       </h2>
-      <HeadingPhoto
-        path={path}
-        level="h2"
-        photo={buyerFaqPhotoForPath(path)}
-        priority
-      />
+      <HeadingPhoto path={path} level="h2" photo={buyerFaqPhotoForPath(path)} />
       <FaqAccordion items={[...copy.items]} />
       <CtaActions variant="onLight" />
     </section>

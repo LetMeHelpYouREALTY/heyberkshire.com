@@ -2,19 +2,12 @@ import RealScoutListings from "@/components/realscout/RealScoutListings";
 import Link from "next/link";
 import {
   Users,
-  Home as HomeIcon,
-  Dumbbell,
   Shield,
   DollarSign,
   MapPin,
   Heart,
   Sun,
-  Trophy,
-  Palmtree,
   CheckCircle,
-  Waves,
-  Mountain,
-  ArrowRight,
 } from "lucide-react";
 import type { Metadata } from "next";
 import CtaActions from "@/components/sections/CtaActions";

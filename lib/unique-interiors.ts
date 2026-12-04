@@ -47,7 +47,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     ],
     h3: "Clubhouse, fairways, and I-15 access",
     h3Body:
-      "Ask for current HOA dues, golf membership rules, and commute minutes to Harry Reid International Airport. Call the office to schedule the south-valley block from the office.",
+      "Ask for current HOA dues, golf membership rules, and commute minutes to Harry Reid International Airport. Call the office to schedule the south-valley block.",
   },
   "/neighborhoods/skye-canyon": {
     h2: "Skye Canyon model rows and resale streets in one northwest loop",
@@ -71,7 +71,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     ],
     h3: "Arbor View High School commute, not slogans",
     h3Body:
-      "Named campuses and drive times replace generic school talk. Call the office with the addresses you want timed from the office.",
+      "Named campuses and drive times replace generic school talk. Call the office with the addresses you want timed before we drive.",
   },
   "/neighborhoods/green-valley": {
     h2: "Green Valley trees, golf, and The District as a Henderson block",
@@ -158,7 +158,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
       "Bring the HOA packet questions to the office, then we tour fairway vs interior streets. Call the office to book the Henderson 55+ block.",
   },
   "/55-plus-communities/trilogy-summerlin": {
-    h2: "Trilogy clubhouse, spa, and Shea plans on the office side of the valley",
+    h2: "Trilogy clubhouse, spa, and Shea plans on the west side of the valley",
     body: "Trilogy at Summerlin is 12–18 minutes from the office. Clubhouse, spa, and Shea Homes plan rows sit on the same west-valley side as the Lake Mead Blvd office—no Henderson freeway tax.",
     facts: [
       "Shea 55+ campus with resort clubhouse and pool terrace",
@@ -214,7 +214,8 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
       "HOA and dock/golf rules reviewed at the office first",
     ],
     h3: "Shoreline and golf before floor plans",
-    h3Body: "See the lake and golf setting, then walk interiors. Start at",
+    h3Body:
+      "See the lake and golf setting, then walk interiors. Start at the office.",
   },
   "/": {
     h2: "Same-day Summerlin-then-Henderson routing from the Maps pin",
@@ -390,7 +391,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     facts: [
       "Photographer and copy are booked after the walkthrough",
       "Call the office for a listing appointment",
-      "",
+      "Written CMA backed by recent closed sales on your street",
     ],
     h3: "Staged living room is a tactic, not a slogan",
     h3Body: "We will tell you whether paint, furniture, or price is the lever.",
@@ -420,7 +421,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
   },
   "/sellers/relocation": {
     h2: "Las Vegas closing dates lined up with the next city",
-    body: "Destination agents are briefed from this office so your Las Vegas sale and the next purchase share a calendar. Outbound sale coordination is a the office plus destination-agent call.",
+    body: "Destination agents are briefed from this office so your Las Vegas sale and the next purchase share a calendar. Outbound sale coordination is an office desk plus destination-agent call.",
     facts: [
       "Corporate and individual relocations",
       "Named campuses and commute times for the destination if you stay local first",

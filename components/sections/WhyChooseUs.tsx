@@ -56,7 +56,7 @@ export default function WhyChooseUs() {
           >
             Private, personal representation across Summerlin and Henderson
           </h2>
-          <HeadingPhoto path="/" level="h2" photo={photos.agent} priority />
+          <HeadingPhoto path="/" level="h2" photo={photos.agent} />
           <p className="text-xl text-slate-600 max-w-3xl mx-auto">
             Every tour is sequenced by Dr. Jan herself, so you see the right
             homes in the right order — never a call center.

@@ -113,15 +113,14 @@ export default function TheRidgesPage() {
                 Six villages—Bear&apos;s Best, Falcon Ridge, Azure, Talon Ridge,
                 Silver Ridge, and Eagle Hills—share architectural guidelines.
                 Square footage, lot elevation, and golf-club access vary by
-                village. Compare those numbers at the office, the office instead
-                of a slogan. Photography and access are scheduled, not
-                improvised.
+                village. Compare those numbers at the office instead of a
+                slogan. Photography and access are scheduled, not improvised.
               </p>
               <p>
                 Dr. Jan Duffy understands that luxury transactions require gate
                 lists, photography scoped in writing, and addresses kept off
-                group texts. The office connects Ridges appointments from the
-                office — typically 15–20 minutes to the guardhouse.
+                group texts. Ridges appointments are coordinated from the office
+                — typically 15–20 minutes to the guardhouse.
               </p>
 
               <CommunityHighlights path="/neighborhoods/the-ridges" />

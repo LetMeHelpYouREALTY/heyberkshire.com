@@ -19,7 +19,6 @@ export default function NeighborhoodLifestyle({
         path={path}
         level="h2"
         photo={lifestylePhotoForPath(path)}
-        priority
       />
     </div>
   );

@@ -558,7 +558,7 @@ export const DOMAIN_CONFIGS: Record<string, DomainConfig> = {
     ctaBadge: "Sun City Summerlin Expert",
     ctaHeadline: "Find Your Sun City Home",
     ctaSubheadline:
-      "I've helped more Sun City Summerlin families than any other agent. Let me help you too.",
+      "Tour all three golf courses, four rec centers, and single-story floor plans in Sun City Summerlin with Dr. Jan Duffy.",
   },
   "sunstonelasvegashomes.com": {
     domain: "sunstonelasvegashomes.com",

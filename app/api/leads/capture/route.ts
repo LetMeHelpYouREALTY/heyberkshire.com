@@ -12,6 +12,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import {
   FollowUpBossClient,
+  type FUBPerson,
   getFubApiKey,
   getFubSystemKey,
 } from "@/lib/fub/client";
@@ -53,7 +54,7 @@ export interface LeadCaptureRequest {
   turnstileToken?: string;
 
   // Custom fields
-  customFields?: Record<string, any>;
+  customFields?: Record<string, unknown>;
 }
 
 // Verify Cloudflare Turnstile token
@@ -174,7 +175,7 @@ export async function POST(request: NextRequest) {
     }
 
     // Prepare person data
-    const personData: any = {
+    const personData: Partial<FUBPerson> = {
       name:
         data.name || `${data.firstName || ""} ${data.lastName || ""}`.trim(),
       emails: data.email ? [{ value: data.email }] : undefined,
@@ -297,7 +298,7 @@ function enrichSource(
       if (!refUrl.hostname.includes("heyberkshire.com")) {
         return `referral/${refUrl.hostname}`;
       }
-    } catch (e) {
+    } catch {
       // Invalid URL
     }
   }

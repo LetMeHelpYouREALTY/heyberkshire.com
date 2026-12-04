@@ -25,7 +25,6 @@ export default function ProcessSteps({ path, slot = 0 }: ProcessStepsProps) {
         path={path}
         level="h2"
         photo={processPhotoForPath(path, slot)}
-        priority
       />
       <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
         {copy.body}

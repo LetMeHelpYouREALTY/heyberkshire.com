@@ -32,7 +32,6 @@ export default function SupportFaqs({ path }: SupportFaqsProps) {
         path={path}
         level="h2"
         photo={supportFaqPhotoForPath(path)}
-        priority
       />
       <FaqAccordion items={[...copy.items]} />
       <CtaActions variant="onLight" />
