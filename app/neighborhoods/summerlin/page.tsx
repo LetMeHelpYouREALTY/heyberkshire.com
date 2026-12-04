@@ -14,6 +14,9 @@ import NeighborhoodFaqs from "@/components/sections/NeighborhoodFaqs";
 import ExpertQuote from "@/components/sections/ExpertQuote";
 import LeftoverBand from "@/components/sections/LeftoverBand";
 import RealScoutSearch from "@/components/realscout/RealScoutSearch";
+import NeighborhoodFlyover from "@/components/maps/NeighborhoodFlyover";
+import { photos } from "@/lib/media";
+import { summerlinFlyover } from "@/lib/neighborhood-flyovers";
 
 import SchemaScript from "@/components/SchemaScript";
 import {
@@ -89,6 +92,12 @@ export default function SummerlinPage() {
           <OfficeProximity path="/neighborhoods/summerlin" />
           <UniqueInterior path="/neighborhoods/summerlin" />
           <LeftoverBand path="/neighborhoods/summerlin" />
+
+          <NeighborhoodFlyover
+            tour={summerlinFlyover}
+            posterSrc={photos.summerlin.src}
+            posterAlt={photos.summerlin.alt}
+          />
 
           {/* Market Stats */}
           <section
