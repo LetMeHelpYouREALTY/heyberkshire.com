@@ -16,6 +16,10 @@ jobs:
   deploy-preview:
     name: Deploy to Vercel Preview
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
+      pull-requests: write
     outputs:
       preview-url: ${{ steps.deploy.outputs.url }}
     steps:
@@ -128,6 +132,10 @@ jobs:
   lighthouse:
     name: Lighthouse Performance Audit
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
+      pull-requests: write
     needs: deploy-preview
     if: needs.deploy-preview.outputs.preview-url != ''
     steps:
