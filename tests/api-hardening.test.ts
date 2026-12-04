@@ -1,4 +1,3 @@
-import { createHmac } from "node:crypto";
 import { afterEach, describe, expect, it } from "vitest";
 import { NextRequest } from "next/server";
 import { POST as chatPost } from "@/app/api/chat/route";
@@ -8,7 +7,7 @@ import {
 } from "@/app/api/claude/chat/route";
 import { POST as generateDescriptionPost } from "@/app/api/generate-property-description/route";
 import { POST as fubWebhookPost } from "@/app/api/webhooks/fub/route";
-import { verifyWebhookSignature } from "@/lib/fub/webhook-signature";
+import { verifyWebhookToken } from "@/lib/fub/webhook-token";
 import { ClaudeCache } from "@/lib/claude/cache";
 
 const originalEnv = { ...process.env };
@@ -89,49 +88,60 @@ describe("API route hardening", () => {
     expect((await claudeStatsGet(authReq)).status).toBe(200);
   });
 
-  it("verifies HMAC-SHA256 FUB webhook signatures and rejects invalid ones", async () => {
+  it("verifies FUB webhook tokens and processes resourceIds", async () => {
     const secret = "test-webhook-secret";
-    const payload = JSON.stringify({
-      event: "peopleDeleted",
-      data: { id: 42 },
-    });
-    const validSig = createHmac("sha256", secret).update(payload).digest("hex");
-
-    expect(verifyWebhookSignature(validSig, payload, secret)).toBe(true);
-    expect(verifyWebhookSignature(`sha256=${validSig}`, payload, secret)).toBe(
-      true,
-    );
-    expect(verifyWebhookSignature("bad-sig", payload, secret)).toBe(false);
-    expect(verifyWebhookSignature(null, payload, secret)).toBe(false);
+    expect(verifyWebhookToken(secret, secret)).toBe(true);
+    expect(verifyWebhookToken("wrong-secret", secret)).toBe(false);
+    expect(verifyWebhookToken(null, secret)).toBe(false);
 
     process.env.FUB_WEBHOOK_SECRET = secret;
     process.env.FUB_API_KEY = "test-key";
+    const payload = JSON.stringify({
+      event: "peopleDeleted",
+      eventId: "test-event",
+      resourceIds: [42],
+      uri: null,
+    });
 
     const invalidReq = new NextRequest(
-      "https://www.heyberkshire.com/api/webhooks/fub",
+      "https://www.heyberkshire.com/api/webhooks/fub?token=wrong",
       {
         method: "POST",
-        headers: {
-          "content-type": "application/json",
-          "x-fub-signature": "invalid",
-        },
+        headers: { "content-type": "application/json" },
         body: payload,
       },
     );
     expect((await fubWebhookPost(invalidReq)).status).toBe(403);
 
-    const validReq = new NextRequest(
+    const missingTokenReq = new NextRequest(
       "https://www.heyberkshire.com/api/webhooks/fub",
       {
         method: "POST",
-        headers: {
-          "content-type": "application/json",
-          "x-fub-signature": `sha256=${validSig}`,
-        },
+        headers: { "content-type": "application/json" },
+        body: payload,
+      },
+    );
+    expect((await fubWebhookPost(missingTokenReq)).status).toBe(403);
+
+    const validReq = new NextRequest(
+      `https://www.heyberkshire.com/api/webhooks/fub?token=${secret}`,
+      {
+        method: "POST",
+        headers: { "content-type": "application/json" },
         body: payload,
       },
     );
     expect((await fubWebhookPost(validReq)).status).toBe(200);
+
+    const noIdsReq = new NextRequest(
+      `https://www.heyberkshire.com/api/webhooks/fub?token=${secret}`,
+      {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify({ event: "peopleCreated", resourceIds: [] }),
+      },
+    );
+    expect((await fubWebhookPost(noIdsReq)).status).toBe(400);
   });
 
   it("returns null timestamps from empty ClaudeCache.getStats()", () => {

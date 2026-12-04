@@ -7,6 +7,10 @@
  * - peopleDeleted
  * - peopleStageUpdated
  * - peopleTagsCreated
+ *
+ * FUB posts a pointer, not the record: `resourceIds` lists the affected
+ * person ids and `data` is only present on some events. FUB does not sign
+ * deliveries, so the callback URL carries `?token=<FUB_WEBHOOK_SECRET>`.
  */
 
 import { NextRequest, NextResponse } from "next/server";
@@ -16,13 +20,11 @@ import {
   getFubApiKey,
   getFubSystemKey,
 } from "@/lib/fub/client";
-import { verifyWebhookSignature } from "@/lib/fub/webhook-signature";
+import { verifyWebhookToken } from "@/lib/fub/webhook-token";
 import { ClaudeClient } from "@/lib/claude/client";
 import { propertySearchTemplate } from "@/lib/claude/prompt-templates";
 
-interface FubWebhookEventData {
-  id: number;
-  name?: string;
+interface FubWebhookData {
   stage?: string;
   tags?: string[];
   changes?: {
@@ -30,6 +32,12 @@ interface FubWebhookEventData {
     phones?: unknown;
     stage?: string;
   };
+}
+
+interface FubWebhookBody {
+  event?: string;
+  resourceIds?: unknown;
+  data?: unknown;
 }
 
 function createFubClient(): FollowUpBossClient {
@@ -43,18 +51,20 @@ function createFubClient(): FollowUpBossClient {
   });
 }
 
-function isWebhookEventData(value: unknown): value is FubWebhookEventData {
-  return (
-    Boolean(value) &&
-    typeof value === "object" &&
-    typeof (value as { id?: unknown }).id === "number"
+function parsePersonIds(resourceIds: unknown): number[] {
+  if (!Array.isArray(resourceIds)) return [];
+  const ids = resourceIds.filter(
+    (id): id is number => Number.isInteger(id) && id > 0,
   );
+  return Array.from(new Set(ids));
+}
+
+function parseWebhookData(value: unknown): FubWebhookData {
+  return value && typeof value === "object" ? (value as FubWebhookData) : {};
 }
 
 export async function POST(request: NextRequest) {
   try {
-    const rawBody = await request.text();
-
     const webhookSecret = process.env.FUB_WEBHOOK_SECRET?.trim();
     if (!webhookSecret) {
       if (process.env.NODE_ENV === "production") {
@@ -65,20 +75,20 @@ export async function POST(request: NextRequest) {
         );
       }
     } else {
-      const signature =
-        request.headers.get("x-fub-signature") ||
-        request.headers.get("fub-signature");
-      if (!verifyWebhookSignature(signature, rawBody, webhookSecret)) {
+      const token = request.nextUrl.searchParams.get("token");
+      if (!verifyWebhookToken(token, webhookSecret)) {
         return NextResponse.json(
-          { error: "Invalid webhook signature" },
+          { error: "Invalid webhook token" },
           { status: 403 },
         );
       }
     }
 
-    let body: { event?: string; data?: unknown };
+    const rawBody = await request.text();
+
+    let body: FubWebhookBody;
     try {
-      body = JSON.parse(rawBody) as { event?: string; data?: unknown };
+      body = JSON.parse(rawBody) as FubWebhookBody;
     } catch {
       return NextResponse.json(
         { error: "Invalid request body" },
@@ -94,39 +104,22 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    const { event, data } = body;
-    if (!event || !isWebhookEventData(data)) {
+    const event = body.event;
+    const personIds = parsePersonIds(body.resourceIds);
+    if (!event || personIds.length === 0) {
       return NextResponse.json(
-        { error: "Missing event or valid person data" },
+        { error: "Missing event or resourceIds" },
         { status: 400 },
       );
     }
 
-    console.log(`[FUB Webhook] Received event: ${event}`);
+    console.log(
+      `[FUB Webhook] Received event: ${event} for ${personIds.length} person(s)`,
+    );
 
-    switch (event) {
-      case "peopleCreated":
-        await handlePersonCreated(data);
-        break;
-
-      case "peopleUpdated":
-        await handlePersonUpdated(data);
-        break;
-
-      case "peopleStageUpdated":
-        await handleStageUpdated(data);
-        break;
-
-      case "peopleTagsCreated":
-        await handleTagsCreated(data);
-        break;
-
-      case "peopleDeleted":
-        await handlePersonDeleted(data);
-        break;
-
-      default:
-        console.log(`[FUB Webhook] Unhandled event: ${event}`);
+    const data = parseWebhookData(body.data);
+    for (const personId of personIds) {
+      await dispatchEvent(event, personId, data);
     }
 
     return NextResponse.json({ success: true });
@@ -139,13 +132,44 @@ export async function POST(request: NextRequest) {
   }
 }
 
-async function handlePersonCreated(data: FubWebhookEventData) {
-  console.log(`[FUB] New person created: ${data.name || data.id}`);
+async function dispatchEvent(
+  event: string,
+  personId: number,
+  data: FubWebhookData,
+) {
+  switch (event) {
+    case "peopleCreated":
+      await handlePersonCreated(personId);
+      break;
+
+    case "peopleUpdated":
+      await handlePersonUpdated(personId, data);
+      break;
+
+    case "peopleStageUpdated":
+      await handleStageUpdated(personId, data);
+      break;
+
+    case "peopleTagsCreated":
+      await handleTagsCreated(personId, data);
+      break;
+
+    case "peopleDeleted":
+      console.log(`[FUB] Person deleted: ${personId}`);
+      break;
+
+    default:
+      console.log(`[FUB Webhook] Unhandled event: ${event}`);
+  }
+}
+
+async function handlePersonCreated(personId: number) {
+  console.log(`[FUB] New person created: ${personId}`);
 
   const fub = createFubClient();
 
   try {
-    const person = await fub.getPerson(data.id);
+    const person = await fub.getPerson(personId);
 
     if (process.env.ANTHROPIC_API_KEY) {
       await qualifyLeadWithAI(person, fub);
@@ -168,69 +192,69 @@ async function handlePersonCreated(data: FubWebhookEventData) {
   }
 }
 
-async function handlePersonUpdated(data: FubWebhookEventData) {
-  console.log(`[FUB] Person updated: ${data.name || data.id}`);
+async function handlePersonUpdated(personId: number, data: FubWebhookData) {
+  console.log(`[FUB] Person updated: ${personId}`);
 
   const changes = data.changes || {};
 
   if (changes.emails || changes.phones) {
-    await checkForDuplicates(data.id);
+    await checkForDuplicates(personId);
   }
 
   if (changes.stage === "Active Buyer") {
-    await triggerPropertySearch(data.id);
+    await triggerPropertySearch(personId);
   }
 }
 
-async function handleStageUpdated(data: FubWebhookEventData) {
-  console.log(`[FUB] Stage updated for ${data.name || data.id}: ${data.stage}`);
-
+async function handleStageUpdated(personId: number, data: FubWebhookData) {
   const fub = createFubClient();
 
   try {
-    switch (data.stage) {
+    const stage = data.stage ?? (await fub.getPerson(personId)).stage;
+    console.log(`[FUB] Stage updated for ${personId}: ${stage}`);
+
+    switch (stage) {
       case "Active Buyer":
-        await fub.addTag(data.id, "active-buyer");
-        await triggerPropertySearch(data.id);
+        await fub.addTag(personId, "active-buyer");
+        await triggerPropertySearch(personId);
         break;
 
       case "Active Seller":
-        await fub.addTag(data.id, "active-seller");
+        await fub.addTag(personId, "active-seller");
         break;
 
       case "Under Contract":
-        await fub.addTag(data.id, "under-contract");
+        await fub.addTag(personId, "under-contract");
         break;
 
       case "Closed":
-        await fub.addTag(data.id, "closed");
+        await fub.addTag(personId, "closed");
         break;
     }
 
     await fub.createEvent({
       source: "automation",
       type: "Stage Change",
-      message: `Stage updated to: ${data.stage || "unknown"}`,
-      personId: data.id,
+      message: `Stage updated to: ${stage || "unknown"}`,
+      personId,
     });
   } catch (error) {
     console.error("[FUB] Error handling stage update:", error);
   }
 }
 
-async function handleTagsCreated(data: FubWebhookEventData) {
-  console.log(
-    `[FUB] Tags added to ${data.name || data.id}: ${data.tags?.join(", ")}`,
-  );
+async function handleTagsCreated(personId: number, data: FubWebhookData) {
+  const tags = data.tags ?? [];
+  console.log(`[FUB] Tags added to ${personId}: ${tags.join(", ")}`);
 
   const fub = createFubClient();
 
-  for (const tag of data.tags || []) {
+  for (const tag of tags) {
     switch (tag.toLowerCase()) {
       case "summerlin":
       case "henderson":
       case "green valley":
-        await triggerPropertySearch(data.id, tag);
+        await triggerPropertySearch(personId, tag);
         break;
 
       case "luxury":
@@ -239,7 +263,7 @@ async function handleTagsCreated(data: FubWebhookEventData) {
           type: "Note",
           message:
             "Tagged as luxury buyer - recommend Ridges, Southern Highlands",
-          personId: data.id,
+          personId,
         });
         break;
 
@@ -249,15 +273,11 @@ async function handleTagsCreated(data: FubWebhookEventData) {
           type: "Note",
           message:
             "Tagged as 55+ - recommend Sun City Summerlin, Sun City Anthem",
-          personId: data.id,
+          personId,
         });
         break;
     }
   }
-}
-
-async function handlePersonDeleted(data: FubWebhookEventData) {
-  console.log(`[FUB] Person deleted: ${data.id}`);
 }
 
 async function qualifyLeadWithAI(person: FUBPerson, fub: FollowUpBossClient) {
