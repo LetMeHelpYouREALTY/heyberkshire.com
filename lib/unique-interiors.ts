@@ -244,7 +244,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     h2: "Walk-in desk and Calendly showings from the same pin",
     body: "Walk-ins during posted hours are welcome at the office. Calendly showings can start here and continue to the property. Email homes@heyberkshire.com for documents; do not send listing keys by unsecured email.",
     facts: [
-      "Office on West Lake Mead Blvd, Las Vegas 89134",
+      "Walk-ins at the Las Vegas office during posted hours",
       "Call or text Dr. Jan",
       "Map embed, Directions, and View Google Reviews are on this page and the footer",
     ],
@@ -256,7 +256,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     h2: "This page exists so Maps, GBP, and the website say the same thing",
     body: "Call or text for a same-day reply. Hours, map pin, reviews, and photos on this URL are kept aligned with the Business Profile.",
     facts: [
-      "9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134",
+      "Hours, map pin, and reviews stay aligned with Google Business",
       "Mon–Fri 9am–6pm, Sat 10am–4pm, Sunday by appointment",
       "Reviews, posts, and photos should match what you see on Google",
     ],
@@ -294,7 +294,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     facts: [
       "Email homes@heyberkshire.com for written policy questions",
       "Call the office matches GBP",
-      "Office on West Lake Mead Blvd, Las Vegas 89134",
+      "Walk-ins at the Las Vegas office during posted hours",
     ],
     h3: "What we will not do",
     h3Body:

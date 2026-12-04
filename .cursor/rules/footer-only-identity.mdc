@@ -1,0 +1,16 @@
+---
+description: License number, office address, and Berkshire Hathaway HomeServices Nevada appear only in the footer.
+alwaysApply: true
+---
+
+# Footer-only identity
+
+On every page, visible text shows these three items only in `components/layouts/Footer.tsx`:
+
+- License number: `S.0197614.LLC`
+- Office street address: `9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134` (including the street number, suite, and that ZIP when they identify the office)
+- Legal brokerage name: `Berkshire Hathaway HomeServices Nevada` and `Berkshire Hathaway HomeServices Nevada Properties`
+
+The project setting is `identityVisibility` in `lib/site-config.ts`. Each value is `"footer"`.
+
+Keep the canonical strings in `lib/contact.ts`, `lib/bio-facts.ts`, and JSON-LD. Do not render them in headings, paragraphs, navigation, image alt text, or iframe titles. Say "the office" in body copy. Phone, hours, and Dr. Jan Duffy's name may appear outside the footer.

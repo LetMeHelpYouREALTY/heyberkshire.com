@@ -124,7 +124,7 @@ export const expertQuotes: Record<string, ExpertQuoteCopy> = {
   "/google-business": {
     h2: "Maps, GBP, and this page must say the same NAP",
     quote:
-      "9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134. If a directory disagrees, we fix the directory — not this page.",
+      "If a directory disagrees with the office listing in the footer, we fix the directory — not this page.",
   },
   "/faq": {
     h2: "Bring a ZIP and a pre-approval to the live Q&A",

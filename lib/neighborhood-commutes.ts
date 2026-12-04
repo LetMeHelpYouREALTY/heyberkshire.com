@@ -25,7 +25,7 @@ export const neighborhoodCommutes: Record<string, NeighborhoodCommuteCopy> = {
     body: "Comparison tours leave the Lake Mead Blvd office. Summerlin villages are typically 10–15 minutes. Green Valley is a 25–35 minute I-215 east run. We do not send you across the valley twice in one day unless the listings require it.",
     pins: [
       {
-        pin: "Office, Suite 100",
+        pin: "The office",
         typical: "Tour start",
         why: "GBP pin and builder-registration desk before any model row",
       },
@@ -51,7 +51,7 @@ export const neighborhoodCommutes: Record<string, NeighborhoodCommuteCopy> = {
     body: "Most Summerlin streets are 10–15 minutes from the office. We time Palo Verde High School on Pavilion Center Drive before we leave, then add Red Rock Canyon Scenic Drive on the west end of the same loop. Harry Reid International is a Charleston / 215 run from central Summerlin, previously published at about 15 miles and 20 minutes off-peak.",
     pins: [
       {
-        pin: "9406 W Lake Mead Blvd, Suite 100",
+        pin: "The office",
         typical: "Tour start",
         why: "GBP office pin; The Trails or Pueblo is the usual first stop",
       },

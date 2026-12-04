@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Phone, Mail, MapPin, Clock, Star, Award } from "lucide-react";
+import { Phone, Mail, Clock, Star, Award } from "lucide-react";
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/seo";
 import CtaActions from "@/components/sections/CtaActions";
@@ -19,8 +19,6 @@ import {
   hoursSummary,
   businessHours,
 } from "@/lib/contact";
-
-import { businessInfo } from "@/lib/gbp-schema";
 
 export const metadata: Metadata = pageMetadata({
   path: "/google-business",
@@ -67,24 +65,11 @@ export default function GoogleBusinessPage() {
                   </h1>
                   <HeadingPhoto path="/google-business" />
 
-                  <p className="text-xl text-blue-200 mb-2">
+                  <p className="text-xl text-blue-200 mb-6">
                     Las Vegas REALTOR®
                   </p>
-                  <p className="text-slate-300 mb-6">Nevada Properties</p>
 
                   <div className="space-y-3">
-                    <div className="flex items-start gap-3">
-                      <MapPin
-                        className="h-5 w-5 text-blue-400 mt-1 flex-shrink-0"
-                        aria-hidden="true"
-                      />
-                      <div>
-                        <p className="font-medium">{nap.street}</p>
-                        <p>
-                          {nap.city}, {nap.state} {nap.zip}
-                        </p>
-                      </div>
-                    </div>
                     <div className="flex items-start gap-3">
                       <Phone
                         className="h-5 w-5 text-blue-400 flex-shrink-0 mt-1"
@@ -177,8 +162,7 @@ export default function GoogleBusinessPage() {
             />
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-6">
               Hours on this URL must match Google Business. Walk-ins welcome
-              during posted hours. 9406 W Lake Mead Blvd, Suite 100, Las Vegas,
-              NV 89134.
+              during posted hours.
             </p>
             <div className="bg-ivory rounded-sm p-6">
               <div className="flex items-center gap-2 mb-4">
@@ -202,8 +186,7 @@ export default function GoogleBusinessPage() {
             data-leftover-band="/google-business#3"
           >
             <h2 className="text-3xl font-bold text-slate-900 mb-6 text-center">
-              Maps pin at 9406 W Lake Mead Blvd — Directions and Google Reviews
-              on this URL
+              Directions and Google Reviews on this URL
             </h2>
             <HeadingPhoto
               path="/google-business"
@@ -217,7 +200,7 @@ export default function GoogleBusinessPage() {
             </p>
             <div className="rounded-sm overflow-hidden border border-slate-200 mb-6">
               <iframe
-                title="Map to the office at 9406 W Lake Mead Blvd"
+                title="Map to the Dr. Jan Duffy office in Las Vegas"
                 src={maps.embedSrc}
                 className="w-full h-72"
                 loading="lazy"
@@ -248,9 +231,6 @@ export default function GoogleBusinessPage() {
                 Call {ctaPhone.display}
               </a>
             </div>
-            <p className="text-center text-sm text-slate-500 mt-4">
-              {nap.fullAddress}
-            </p>
           </section>
 
           <LeftoverBand path="/google-business" slot={1} />
@@ -288,7 +268,7 @@ export default function GoogleBusinessPage() {
           <section className="max-w-4xl mx-auto">
             <div className="bg-blue-900 text-white rounded-sm p-8 md:p-12 text-center">
               <h2 className="text-3xl font-bold mb-4">
-                The Maps pin is 9406 W Lake Mead Blvd, Suite 100 — start there
+                Start at the office, then tour from the Maps pin
               </h2>
               <p className="text-xl text-slate-300 mb-8">
                 Contact Dr. Jan Duffy for a free consultation about buying or

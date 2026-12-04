@@ -8,7 +8,7 @@ import MlsDisclaimer from "@/components/shared/MlsDisclaimer";
 import CtaActions from "@/components/sections/CtaActions";
 import OfficeProximity from "@/components/sections/OfficeProximity";
 import UniqueInterior from "@/components/sections/UniqueInterior";
-import { ctaPhone, nap } from "@/lib/contact";
+import { ctaPhone } from "@/lib/contact";
 import { pageMetadata } from "@/lib/seo";
 import { mediaUrl, photos } from "@/lib/media";
 
@@ -44,9 +44,9 @@ export default async function PropertyPage(props: PropertyPageProps) {
             <p className="text-slate-700 mb-6">
               Live MLS details for listing reference{" "}
               <span className="font-semibold">{params.id}</span> are shown
-              through RealScout. Tours start from {nap.fullAddress} unless we
-              meet at the property. Dr. Jan Duffy can pull the listing packet,
-              comps, and a private showing time.
+              through RealScout. Tours start at the office unless we meet at the
+              property. Dr. Jan Duffy can pull the listing packet, comps, and a
+              private showing time.
             </p>
             <div className="relative h-64 md:h-80 rounded-sm overflow-hidden mb-6">
               <Image
@@ -100,8 +100,7 @@ export default async function PropertyPage(props: PropertyPageProps) {
               <h2 className="text-xl font-bold text-slate-900 mb-2">
                 Dr. Jan Duffy
               </h2>
-              <p className="text-sm text-slate-600 mb-4">Las Vegas REALTOR®</p>
-              <p className="text-sm text-slate-600 mb-6">{nap.fullAddress}</p>
+              <p className="text-sm text-slate-600 mb-6">Las Vegas REALTOR®</p>
               <div className="space-y-3">
                 <Button
                   asChild

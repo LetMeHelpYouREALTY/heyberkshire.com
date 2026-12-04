@@ -88,7 +88,7 @@ export const photos = {
   },
   office: {
     src: "/images/hero/office-lake-mead-blvd.jpg",
-    alt: "Real estate office area near 9406 W Lake Mead Blvd, Las Vegas",
+    alt: "Real estate office area in west Las Vegas",
     width: 1920,
     height: 1080,
   },

@@ -29,7 +29,7 @@ const articleSchema = {
   "@type": "NewsArticle",
   headline: "Las Vegas Real Estate Market Update - Week of January 20, 2026",
   description:
-    "Weekly market analysis from Berkshire Hathaway HomeServices Nevada Properties covering Las Vegas Valley real estate trends, statistics, and expert insights.",
+    "Weekly Las Vegas Valley market analysis from Dr. Jan Duffy: trends, statistics, and what changed this week.",
   datePublished: "2026-01-20",
   dateModified: "2026-01-24",
   author: {

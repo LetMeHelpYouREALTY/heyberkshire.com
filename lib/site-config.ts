@@ -30,6 +30,17 @@ export const agentInfo = {
   brokerage: "Berkshire Hathaway HomeServices Nevada Properties",
 };
 
+/**
+ * Where the license number, office street address, and legal brokerage name
+ * may appear on a page. Visible copy is footer-only. JSON-LD still reads the
+ * canonical values from lib/contact.ts and lib/bio-facts.ts.
+ */
+export const identityVisibility = {
+  licenseNumber: "footer",
+  officeAddress: "footer",
+  brokerageLegalName: "footer",
+} as const;
+
 export const officeInfo = {
   name: "Berkshire Hathaway HomeServices Nevada Properties",
   address: {
@@ -296,10 +307,9 @@ export const commonFAQs = {
         "Berkshire Hathaway HomeServices is the only real estate brand backed by Warren Buffett's Berkshire Hathaway Inc. This means unmatched financial stability, ethical standards, and a global referral network of 50,000+ agents. When you're making the biggest purchase of your life, that trust matters.",
     },
     {
-      question:
-        "What areas does Berkshire Hathaway HomeServices Nevada Properties cover?",
+      question: "What areas does Dr. Jan Duffy cover?",
       answer:
-        "BHHS Nevada Properties serves all of Las Vegas, Henderson, North Las Vegas, and surrounding areas, with specialized expertise in Summerlin, The Ridges, Skye Canyon, Southern Highlands, Green Valley, and Henderson's master-planned communities.",
+        "Dr. Jan Duffy serves Las Vegas, Henderson, North Las Vegas, and surrounding areas, with day-to-day work in Summerlin, The Ridges, Skye Canyon, Southern Highlands, Green Valley, and Henderson's master-planned communities.",
     },
     {
       question: "How do Berkshire Hathaway HomeServices agents get paid?",

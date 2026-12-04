@@ -1100,7 +1100,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
       ],
     },
     {
-      h2: "Inbound to 89134: named ZIP, then a dated CMA at the office",
+      h2: "Inbound files: named ZIP, then a dated CMA at the office",
       body: "If the file is inbound, start at the office. One ZIP per afternoon. Named campuses at ccsd.net/zoning by address.",
       pins: [
         {
@@ -1614,8 +1614,8 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
           note: "Documents only. Do not send listing keys by unsecured email.",
         },
         {
-          name: "9406 W Lake Mead Blvd, Suite 100",
-          note: "Las Vegas, NV 89134. Visitor parking faces W Lake Mead Blvd.",
+          name: "Las Vegas office",
+          note: "Visitor parking faces W Lake Mead Blvd. The street address is in the footer.",
         },
         {
           name: "Hours on the GBP listing",

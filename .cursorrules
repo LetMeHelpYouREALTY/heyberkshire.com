@@ -110,6 +110,16 @@ systemPrompt: `You are ${agent}...`, // Changes = no cache
 - Define interfaces for all API responses
 - No `any` types (use `unknown` if needed)
 
+### 5. Footer-only identity
+
+On every page, these three appear in visible text only inside `components/layouts/Footer.tsx`:
+
+- License number (`S.0197614.LLC`)
+- Office street address (`9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134`)
+- Legal brokerage name (`Berkshire Hathaway HomeServices Nevada` / `Berkshire Hathaway HomeServices Nevada Properties`)
+
+The setting is `identityVisibility` in `lib/site-config.ts` (`"footer"` for each). JSON-LD may still emit the canonical values from `lib/contact.ts`. Do not print them in headings, body copy, nav, alt text, or iframe titles.
+
 ## Common Pitfalls to Avoid
 
 1. **Over-abstracting** - Don't wrap APIs that work fine

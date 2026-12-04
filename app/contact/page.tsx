@@ -138,15 +138,11 @@ export default function ContactPage() {
                   <MapPin className="h-6 w-6 text-blue-600 mr-4 flex-shrink-0 mt-1" />
                   <div>
                     <h3 className="font-semibold text-slate-900 mb-1">
-                      Office Address
+                      Office
                     </h3>
-                    <address className="not-italic text-slate-700">
-                      Dr. Jan Duffy, REALTOR®
-                      <br />
-                      9406 W Lake Mead Blvd, Suite 100
-                      <br />
-                      Las Vegas, NV 89134
-                    </address>
+                    <p className="text-slate-700">
+                      Walk-ins during posted hours. Directions are below.
+                    </p>
                   </div>
                 </div>
 
@@ -207,8 +203,6 @@ export default function ContactPage() {
                   <strong>{nap.shortName}, REALTOR®</strong>
                   <br />
                   Las Vegas REALTOR®
-                  <br />
-                  {nap.fullAddress}
                 </p>
               </div>
             </div>
@@ -239,7 +233,7 @@ export default function ContactPage() {
           {/* Service Areas Section */}
           <section className="max-w-5xl mx-auto mt-16">
             <h2 className="text-3xl font-bold text-slate-900 mb-6 text-center">
-              ZIPs we time from 9406 W Lake Mead Blvd
+              ZIPs we time from the office
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
               Summerlin is 10–15 minutes. Henderson and Green Valley are 25–35.

@@ -8,7 +8,6 @@ import {
   Users,
   Home,
   TrendingUp,
-  MapPin,
   Shield,
   Clock,
   ArrowRight,
@@ -48,7 +47,7 @@ const personSchema = {
   image: absoluteUrl("/images/dr-jan-duffy.jpg"),
   jobTitle: "REALTOR®",
   description:
-    "Licensed real estate agent with Berkshire Hathaway HomeServices Nevada Properties, serving Las Vegas, Henderson, and Summerlin since 2008.",
+    "Las Vegas REALTOR® serving Las Vegas, Henderson, and Summerlin since 2008.",
   telephone: "+17025001955",
   email: "homes@heyberkshire.com",
   url: absoluteUrl("/about"),
@@ -186,14 +185,6 @@ export default function AboutPage() {
                       <Mail className="h-5 w-5 mr-3 text-blue-600" />
                       Homes@HeyBerkshire.com
                     </a>
-                    <div className="flex items-start text-slate-700">
-                      <MapPin className="h-5 w-5 mr-3 text-blue-600 mt-0.5" />
-                      <address className="not-italic">
-                        9406 W Lake Mead Blvd, Suite 100
-                        <br />
-                        Las Vegas, NV 89134
-                      </address>
-                    </div>
                     <div className="flex items-center text-slate-700">
                       <Clock className="h-5 w-5 mr-3 text-blue-600" />
                       Mon-Fri 9am-6pm, Sat 10am-4pm, Sun by appointment
@@ -201,7 +192,7 @@ export default function AboutPage() {
                   </div>
                   <div className="rounded-sm overflow-hidden mt-6 border border-slate-200">
                     <iframe
-                      title="Map to the office at 9406 W Lake Mead Blvd"
+                      title="Map to the Dr. Jan Duffy office in Las Vegas"
                       src={maps.embedSrc}
                       className="w-full h-56"
                       loading="lazy"
@@ -321,7 +312,7 @@ export default function AboutPage() {
           {/* Why Dr. Jan Duffy Section */}
           <section className="mb-16 bg-blue-900 text-white rounded-sm p-8 md:p-12 max-w-6xl mx-auto">
             <h2 className="scroll-mt-32 text-3xl md:text-4xl font-bold mb-4 text-center">
-              Appointments at 9406 W Lake Mead Blvd
+              Appointments at the office
             </h2>
             <p className="text-slate-300 text-center max-w-3xl mx-auto mb-8">
               Appointments start at the office. Call or text Dr. Jan, the same
@@ -336,8 +327,8 @@ export default function AboutPage() {
                   One agent on your file
                 </h3>
                 <p className="text-slate-300 text-sm">
-                  Dr. Jan Duffy handles your file herself, not a slogan. Suite
-                  100 is the Maps pin.
+                  Dr. Jan Duffy handles your file herself, not a slogan. The
+                  Maps pin is the office.
                 </p>
               </div>
               <div className="text-center">
@@ -348,8 +339,8 @@ export default function AboutPage() {
                   West Coast sale timed against a Las Vegas purchase
                 </h3>
                 <p className="text-slate-300 text-sm">
-                  Referral agents for a California listing paired with a Suite
-                  100 buyer file.
+                  Referral agents for a California listing paired with a Las
+                  Vegas buyer file.
                 </p>
               </div>
               <div className="text-center">
@@ -374,10 +365,9 @@ export default function AboutPage() {
               office
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              Files start at 9406 W Lake Mead Blvd, Suite 100. Summerlin is
-              10–15 minutes. The Ridges gate is 15–20. Henderson is 25–35 via
-              I-215 east. North Las Vegas new construction is a separate
-              afternoon.
+              Files start at the office. Summerlin is 10–15 minutes. The Ridges
+              gate is 15–20. Henderson is 25–35 via I-215 east. North Las Vegas
+              new construction is a separate afternoon.
             </p>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
               {areasServed.map((area) => (
