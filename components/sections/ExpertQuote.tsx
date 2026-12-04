@@ -20,11 +20,7 @@ export default function ExpertQuote({ path }: ExpertQuoteProps) {
       <h2 className="text-3xl font-bold text-slate-900 mb-6 text-center scroll-mt-32">
         {copy.h2}
       </h2>
-      <HeadingPhoto
-        path={path}
-        level="h2"
-        photo={quotePhotoForPath(path)}
-      />
+      <HeadingPhoto path={path} level="h2" photo={quotePhotoForPath(path)} />
       <blockquote className="bg-blue-50 border-l-4 border-gold-400 rounded-r-xl p-8 mb-6">
         <p className="text-lg text-slate-700 mb-4">“{copy.quote}”</p>
         <cite className="text-slate-900 font-semibold not-italic">

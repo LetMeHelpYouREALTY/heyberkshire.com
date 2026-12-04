@@ -53,6 +53,8 @@ describe("middleware", () => {
     const response = middleware(request);
 
     expect(response.status).toBe(301);
-    expect(response.headers.get("location")).toBe("https://www.drjanduffy.com/");
+    expect(response.headers.get("location")).toBe(
+      "https://www.drjanduffy.com/",
+    );
   });
 });

@@ -16,11 +16,7 @@ export default function NeighborhoodCommute({
   return (
     <div className="not-prose mt-12 mb-6" data-neighborhood-commute={path}>
       <h3 className="text-2xl font-bold text-slate-900 mb-6">{copy.h3}</h3>
-      <HeadingPhoto
-        path={path}
-        level="h3"
-        photo={commutePhotoForPath(path)}
-      />
+      <HeadingPhoto path={path} level="h3" photo={commutePhotoForPath(path)} />
       <div className="bg-white border border-slate-200 rounded-sm p-6">
         <p className="text-slate-700 mb-4">{copy.body}</p>
         <div className="overflow-x-auto mb-4">

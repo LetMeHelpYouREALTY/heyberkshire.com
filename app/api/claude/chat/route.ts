@@ -93,8 +93,7 @@ export async function POST(request: NextRequest) {
     if (!messages) {
       return NextResponse.json(
         {
-          error:
-            "Messages array with valid user/assistant entries is required",
+          error: "Messages array with valid user/assistant entries is required",
         },
         { status: 400 },
       );

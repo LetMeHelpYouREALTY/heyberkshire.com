@@ -96,9 +96,7 @@ describe("POST /api/leads/capture", () => {
 
   it("handles FUB API errors gracefully", async () => {
     // Mock FUB API failure
-    createLeadMock.mockRejectedValueOnce(
-      new Error("FUB API unavailable"),
-    );
+    createLeadMock.mockRejectedValueOnce(new Error("FUB API unavailable"));
 
     const request = new Request("http://localhost:3000/api/leads/capture", {
       method: "POST",
