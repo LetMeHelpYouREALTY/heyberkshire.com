@@ -33,9 +33,16 @@ export default function AIChatWidget() {
   }, [messages]);
 
   useEffect(() => {
-    if (isOpen && inputRef.current) {
-      inputRef.current.focus();
-    }
+    if (!isOpen) return;
+    inputRef.current?.focus();
+
+    const handleEscape = (event: KeyboardEvent) => {
+      if (event.key === "Escape") {
+        setIsOpen(false);
+      }
+    };
+    window.addEventListener("keydown", handleEscape);
+    return () => window.removeEventListener("keydown", handleEscape);
   }, [isOpen]);
 
   const handleSend = async () => {
@@ -88,7 +95,7 @@ export default function AIChatWidget() {
     }
   };
 
-  const handleKeyPress = (e: React.KeyboardEvent<HTMLInputElement>) => {
+  const handleKeyDown = (e: React.KeyboardEvent<HTMLInputElement>) => {
     if (e.key === "Enter" && !e.shiftKey) {
       e.preventDefault();
       handleSend();
@@ -100,6 +107,7 @@ export default function AIChatWidget() {
       {/* Chat Button */}
       {!isOpen && (
         <button
+          type="button"
           onClick={() => setIsOpen(true)}
           className="fixed bottom-20 right-4 md:bottom-6 md:right-6 bg-blue-600 hover:bg-blue-700 text-white rounded-full p-4 shadow-lg z-50 transition-transform hover:scale-110"
           aria-label="Open chat"
@@ -122,6 +130,7 @@ export default function AIChatWidget() {
               <p className="text-xs text-blue-100">Ask me anything!</p>
             </div>
             <button
+              type="button"
               onClick={() => setIsOpen(false)}
               className="hover:bg-blue-700 rounded p-1 transition-colors"
               aria-label="Close chat"
@@ -172,12 +181,13 @@ export default function AIChatWidget() {
                 ref={inputRef}
                 value={input}
                 onChange={(e) => setInput(e.target.value)}
-                onKeyPress={handleKeyPress}
+                onKeyDown={handleKeyDown}
                 placeholder="Type your message…"
                 disabled={isLoading}
                 className="flex-1"
               />
               <Button
+                type="button"
                 onClick={handleSend}
                 disabled={isLoading || !input.trim()}
                 className="bg-blue-600 hover:bg-blue-700"

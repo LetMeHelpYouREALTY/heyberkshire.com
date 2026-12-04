@@ -266,12 +266,12 @@ export default function Footer() {
               </Link>
             </div>
           </div>
-          <p className="text-slate-500 text-xs mt-4 text-center">
+          <p className="text-slate-300 text-xs mt-4 text-center">
             Berkshire Hathaway HomeServices Nevada Properties since September
             2008 · License S.0197614.LLC
           </p>
-          <MlsDisclaimer className="mt-4 text-center max-w-4xl mx-auto text-slate-600" />
-          <p className="text-slate-600 text-xs mt-3 text-center">
+          <MlsDisclaimer className="mt-4 text-center max-w-4xl mx-auto text-slate-300" />
+          <p className="text-slate-300 text-xs mt-3 text-center">
             {SITE_URL.replace("https://", "")} · Equal Housing Opportunity
           </p>
         </div>
