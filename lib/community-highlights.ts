@@ -23,7 +23,7 @@ export const communityHighlights: Record<string, CommunityHighlightCopy> = {
     pins: [
       {
         name: "150+ parks and 150+ trail miles",
-        note: "Howard Hughes villages share the trail spine. We walk one park and one trailhead the same afternoon as The Trails or Pueblo — typically 10–15 minutes from",
+        note: "Howard Hughes villages share the trail spine. We walk one park and one trailhead the same afternoon as The Trails or Pueblo — typically 10–15 minutes from the office.",
       },
       {
         name: "Nine golf campuses including Red Rock Country Club",
@@ -65,7 +65,7 @@ export const communityHighlights: Record<string, CommunityHighlightCopy> = {
     pins: [
       {
         name: "Active builder model rows",
-        note: "Register Dr. Jan as buyer agent before the first model visit. Plans and lot premiums change by phase; we pull the current sheet at",
+        note: "Register Dr. Jan as buyer agent before the first model visit. Plans and lot premiums change by phase; we pull the current sheet at the office.",
       },
       {
         name: "Resales next to Floyd Lamb Park",

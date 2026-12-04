@@ -139,7 +139,7 @@ export const expertQuotes: Record<string, ExpertQuoteCopy> = {
   "/security-policy": {
     h2: "Showing access stays at the office, not unsecured email",
     quote:
-      "We do not collect listing keys by open email. Data and lockbox questions are handled at",
+      "We do not collect listing keys by open email. Data and lockbox questions are handled at the office.",
   },
   "/listings": {
     h2: "Save the RealScout results, then we sequence the tour",
@@ -169,7 +169,7 @@ export const expertQuotes: Record<string, ExpertQuoteCopy> = {
   "/buyers/california-relocator": {
     h2: "California sale proceeds vs Las Vegas ZIP targets",
     quote:
-      "We compare your net to Summerlin vs Henderson vs North Las Vegas before a tour week. Nevada has no state income tax — that is a tax fact, not a slogan. Call the office for a video intake from the office.",
+      "We compare your net to Summerlin vs Henderson vs North Las Vegas before a tour week. Nevada has no state income tax — that is a tax fact, not a slogan. Call the office to schedule a video intake.",
   },
   "/buyers/luxury-homes-las-vegas": {
     h2: "Gate codes stay off group texts",
@@ -204,7 +204,7 @@ export const expertQuotes: Record<string, ExpertQuoteCopy> = {
   "/relocation": {
     h2: "I will not crisscross I-15 four times on a tour week",
     quote:
-      "Day one west-valley, day two east-valley, day three 55+ or builder rows if needed. I will not crisscross I-15 four times. Start at",
+      "Day one west-valley, day two east-valley, day three 55+ or builder rows if needed. I will not crisscross I-15 four times. Start at the office.",
   },
   "/investment-properties": {
     h2: "Check HOA rental caps at the desk before any investment loop",
@@ -218,7 +218,7 @@ export const expertQuotes: Record<string, ExpertQuoteCopy> = {
   },
   "/why-berkshire-hathaway": {
     h2: "See marketing samples at the office before you sign",
-    quote: "I show marketing samples and referral paths at",
+    quote: "I show marketing samples and referral paths at the office.",
   },
   "/market-insights": {
     h2: "Apply January 2026 numbers to your ZIP, then we drive",
@@ -228,7 +228,7 @@ export const expertQuotes: Record<string, ExpertQuoteCopy> = {
   "/market-update": {
     h2: "A metro headline is not a CMA for your address",
     quote:
-      "Weekly stats are a snapshot. I will not price your house from a metro headline. Bring the APN to",
+      "Weekly stats are a snapshot. I will not price your house from a metro headline. Bring the APN to the office.",
   },
   "/market-report": {
     h2: "Full CMA with the property address in the room",

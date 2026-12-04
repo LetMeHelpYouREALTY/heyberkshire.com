@@ -38,13 +38,13 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "License on the card",
-          note: "",
+          note: "Nevada real estate license and brokerage details are listed in the footer on every page.",
         },
       ],
     },
     {
-      h2: "Call the office from this homepage — Summerlin 10–15 or Henderson 25–35 from the office",
-      body: "The Maps pin is this desk. Live MLS is RealScout. We sequence the first loop from",
+      h2: "Call the office from this homepage — Summerlin 10–15 or Henderson 25–35 minutes away",
+      body: "The Maps pin is this desk. Live MLS is RealScout. We sequence the first loop from the west-valley office.",
       pins: [
         {
           name: "Buyer file",
@@ -264,7 +264,8 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "Phone",
-          note: "",
+          note: "Direct line to Dr. Jan Duffy for showing access and wire-verification checks.",
+          href: "/contact",
         },
         {
           name: "48-hour desk reply",
@@ -326,7 +327,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
       pins: [
         {
           name: "Correct domain",
-          note: "heyberkshire.com with the padlock. Maps pin is",
+          note: "heyberkshire.com with the padlock. Verify the office Maps pin in the footer before sending documents.",
         },
         {
           name: "Out of scope",
@@ -523,7 +524,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "South Henderson rows",
-          note: "Inspirada and Cadence on an east clock. 25–35 minutes from",
+          note: "Inspirada and Cadence on an east clock. 25–35 minutes from the office.",
         },
         {
           name: "Southwest rows",
@@ -938,7 +939,8 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "Phone",
-          note: "",
+          note: "Call Dr. Jan Duffy directly to coordinate your sale and purchase calendar.",
+          href: "/contact",
         },
       ],
     },
@@ -1006,7 +1008,8 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "Phone",
-          note: "",
+          note: "Call Dr. Jan Duffy to coordinate both your Las Vegas sale and destination purchase.",
+          href: "/contact",
         },
       ],
     },
@@ -1073,7 +1076,8 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "Phone",
-          note: "",
+          note: "Direct line to Dr. Jan Duffy for relocation timing and lockbox coordination.",
+          href: "/contact",
         },
       ],
     },
@@ -1186,7 +1190,8 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "Phone",
-          note: "",
+          note: "Call directly to schedule a private appointment outside the main lobby.",
+          href: "/contact",
         },
       ],
     },
@@ -1214,7 +1219,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
     },
     {
       h2: "50,000-agent letterhead, then this file stays confidential at the office",
-      body: "Documentation standards are followed on every file. The file still sits at",
+      body: "Documentation standards are followed on every file. The file stays confidential at the office.",
       pins: [
         {
           name: "Paper trail",
@@ -1230,7 +1235,8 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "Phone",
-          note: "",
+          note: "Direct line for attorneys, executors, and private file appointments.",
+          href: "/contact",
         },
       ],
     },
@@ -1276,7 +1282,8 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "Phone",
-          note: "",
+          note: "Call Dr. Jan Duffy to schedule your inbound Las Vegas relocation itinerary.",
+          href: "/contact",
         },
       ],
     },
@@ -1442,7 +1449,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
     },
     {
       h2: "DOM, rent comps, and HOA rental rules — dated the day we pull them",
-      body: "Metrics without an APN are a snapshot. Bring target cap rate and cash-to-close to",
+      body: "Metrics without an APN are a snapshot. Bring target cap rate and cash-to-close to the office.",
       pins: [
         {
           name: "Cap rate",
@@ -1637,11 +1644,11 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "Calendly column",
-          note: "Phone consult, showing, or the office meeting. Bring photo ID and target ZIPs.",
+          note: "Phone consult, showing, or office meeting. Bring photo ID and target ZIPs.",
         },
         {
           name: "Maps pin",
-          note: "",
+          note: "West-valley office pin, directions, and Google Reviews link sit in the footer.",
         },
       ],
     },
@@ -1800,13 +1807,13 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "26 DOM / 98.2% list-to-sale",
-          note: "Urgency and close-to-ask are dated. Bring the APN to",
+          note: "Urgency and close-to-ask are dated. Bring the APN to the office for current comps.",
         },
       ],
     },
     {
       h2: "Ridges 8,400 sq ft custom closed at $4.2M in 12 days — one Summerlin gate file",
-      body: "6 bed, 7 bath, 8,400 sq ft. Cited at 97% of ask vs a luxury-segment 67-day average on this page. Gate lists stay off group texts. Call the office from the office.",
+      body: "6 bed, 7 bath, 8,400 sq ft. Cited at 97% of ask vs a luxury-segment 67-day average on this page. Gate lists stay off group texts. Call the office to schedule a private showing.",
       pins: [
         {
           name: "The Ridges",
@@ -2206,7 +2213,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
     },
     {
       h2: "Google reviews on this URL — Maps ranking uses the office pin",
-      body: "Review schema and the Google Reviews link stay aligned with",
+      body: "Review schema and the Google Reviews link stay aligned with the verified office profile.",
       pins: [
         {
           name: "View Google Reviews",
@@ -2222,7 +2229,8 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "Call",
-          note: "",
+          note: "Direct line to Dr. Jan Duffy — listed in the header and footer.",
+          href: "/contact",
         },
       ],
     },
@@ -2260,7 +2268,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "$700K / 3,000 sq ft Summerlin",
-          note: "4BR/3BA example plus cash left. 10–15 minutes from",
+          note: "4BR/3BA example plus cash left. 10–15 minutes from the office.",
         },
         {
           name: "$550K Henderson 4BR",
@@ -2313,7 +2321,8 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "Phone",
-          note: "",
+          note: "Call Dr. Jan Duffy to schedule a California-to-Las Vegas video intake.",
+          href: "/contact",
         },
       ],
     },
@@ -2337,14 +2346,14 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "+4.2% year over year",
-          note: "Cited on this page. Your ZIP can differ. Two-ZIP tour from",
+          note: "Cited on this page. Your ZIP can differ. Two-ZIP tour from the office.",
         },
       ],
     },
   ],
   "/faq": [
     {
-      h2: "Accordion closed? Call the office or book Calendly at the office",
+      h2: "Accordion closed? Call the office or book Calendly online",
       body: "FAQ copy is the desk version of the same questions. Bring a ZIP and a pre-approval. The Lake Mead Blvd office is about 10 minutes from most Summerlin villages.",
       pins: [
         {
@@ -2353,7 +2362,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "Calendly",
-          note: "Phone, showing, or the office meeting. Photo ID and target ZIPs.",
+          note: "Phone, showing, or office meeting. Photo ID and target ZIPs.",
         },
         {
           name: "Email",
@@ -2361,7 +2370,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "Maps pin",
-          note: "",
+          note: "Full street address, directions, and hours sit in the footer.",
         },
       ],
     },
@@ -2393,7 +2402,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/55-plus-communities/trilogy-summerlin": [
     {
       h2: "Shea clubhouse, spa, and plan rows — 12–18 minutes from the office",
-      body: "Trilogy sits on the office side of the valley. Downtown Summerlin retail is a short hop after the clubhouse. HOA cited on this page: $250–$350. Register before walking models.",
+      body: "Trilogy sits on the west side of the valley. Downtown Summerlin retail is a short hop after the clubhouse. HOA cited on this page: $250–$350. Register before walking models.",
       pins: [
         {
           name: "Clubhouse restaurant",

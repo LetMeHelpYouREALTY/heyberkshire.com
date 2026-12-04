@@ -28,7 +28,7 @@ export const villageDetails: Record<string, VillageDetailCopy[]> = {
         },
         {
           name: "Falcon Ridge",
-          note: "Elevated custom lots. Published band $2.5M–$10M. Gate list from",
+          note: "Elevated custom lots. Published band $2.5M–$10M. Gate list confirmed at the office.",
         },
         {
           name: "Azure",

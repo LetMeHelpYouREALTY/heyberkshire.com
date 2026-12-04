@@ -32,7 +32,7 @@ export const fiftyFiveFaqs: Record<string, FiftyFiveFaqCopy> = {
       },
       {
         q: "What HOPA occupancy rule do you review before a clubhouse tour?",
-        a: "HOPA requires at least 80% of occupied units to have one resident 55 or older. Most campuses allow a younger spouse. Solera at Anthem requires all residents 55+ — confirm that packet in writing. The office is at",
+        a: "HOPA requires at least 80% of occupied units to have one resident 55 or older. Most campuses allow a younger spouse. Solera at Anthem requires all residents 55+ — confirm that packet in writing at the office.",
       },
       {
         q: "What January 2026 price band did this hub last publish?",
@@ -103,7 +103,7 @@ export const fiftyFiveFaqs: Record<string, FiftyFiveFaqCopy> = {
       },
       {
         q: "Do we register at the office before walking Shea plan rows?",
-        a: "Yes. Register for a private tour at the office so the amenity you pay HOA for is the first stop, then walk plans. Paperwork is handled at",
+        a: "Yes. Register for a private tour at the office so the amenity you pay HOA for is the first stop, then walk plans. Paperwork is handled at the desk.",
       },
     ],
   },
@@ -183,7 +183,7 @@ export const fiftyFiveFaqs: Record<string, FiftyFiveFaqCopy> = {
       },
       {
         q: "What do we time before floor plans — shoreline or golf?",
-        a: "Shoreline and golf setting first, then interiors. The longer drive is the trade for water and golf context. Start at",
+        a: "Shoreline and golf setting first, then interiors. The longer drive is the trade for water and golf context. Start at the office.",
       },
       {
         q: "Do we mix Summerlin 55+ into a Lake Las Vegas morning?",

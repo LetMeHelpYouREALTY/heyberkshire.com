@@ -53,6 +53,7 @@ export interface SeniorCommunityData {
   numberOfHomes: number;
   yearBuilt?: string;
   amenities: CommunityAmenity[];
+  city?: string;
   latitude?: number;
   longitude?: number;
   hoaFees?: string;
@@ -233,7 +234,7 @@ export function generateSeniorCommunitySchema(community: SeniorCommunityData) {
     description: community.description,
     address: {
       "@type": "PostalAddress",
-      addressLocality: "Henderson",
+      addressLocality: community.city ?? "Henderson",
       addressRegion: "NV",
       addressCountry: "US",
     },

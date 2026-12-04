@@ -60,7 +60,7 @@ export const processSteps: Record<string, ProcessCopy[]> = {
         },
         {
           title: "Save a shortlist of addresses, not a camera roll",
-          body: "RealScout saves the search. We sequence Summerlin, Henderson, or 55+ from",
+          body: "RealScout saves the search. We sequence Summerlin, Henderson, or 55+ tours from the office.",
         },
         {
           title: "Book the showing clock, not a random open-house hopscotch",
@@ -122,7 +122,7 @@ export const processSteps: Record<string, ProcessCopy[]> = {
       steps: [
         {
           title: "Your listing agreement",
-          body: "The brokerage on the contract is Samples are reviewed at",
+          body: "Written listing terms and marketing samples are reviewed at the office before you sign.",
         },
         {
           title: "Listing syndication beyond the local MLS",
@@ -154,7 +154,7 @@ export const processSteps: Record<string, ProcessCopy[]> = {
       steps: [
         {
           title: "A named agent, not a round-robin call center",
-          body: "Dr. Jan Duffy, Las Vegas REALTOR®. The Maps pin is",
+          body: "Dr. Jan Duffy, Las Vegas REALTOR®. Full office address and Google Maps pin are in the footer.",
         },
         {
           title: "Same-day reply on the number you left",

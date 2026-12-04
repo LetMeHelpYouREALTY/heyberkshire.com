@@ -54,7 +54,7 @@ export const intentFaqs: Record<string, IntentFaqCopy> = {
       },
       {
         q: "Do you coordinate the origin-city sale?",
-        a: "Yes. Destination and origin agents are briefed from this office so both contracts share a calendar. The office is at",
+        a: "Yes. Destination and origin agents are briefed from this office so both contracts share a calendar.",
       },
     ],
   },
@@ -84,7 +84,7 @@ export const intentFaqs: Record<string, IntentFaqCopy> = {
     items: [
       {
         q: "Do I register Dr. Jan at the office before the first model visit?",
-        a: "Yes. Most Las Vegas and Henderson builders require your agent on the first visit. Sign the guest registry alone and you can forfeit buyer representation. Start at",
+        a: "Yes. Most Las Vegas and Henderson builders require your agent on the first visit. Sign the guest registry alone and you can forfeit buyer representation. Start at the office.",
       },
       {
         q: "What January 2026 builder incentive range did this page last publish?",
