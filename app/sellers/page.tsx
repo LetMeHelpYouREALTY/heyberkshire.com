@@ -1,18 +1,6 @@
 import RealScoutListings from "@/components/realscout/RealScoutListings";
 import Link from "next/link";
-import {
-  Camera,
-  Globe,
-  TrendingUp,
-  CheckCircle,
-  BarChart,
-  Users,
-  Home,
-  Clock,
-  Shield,
-  ArrowRight,
-  Award,
-} from "lucide-react";
+import { CheckCircle } from "lucide-react";
 import type { Metadata } from "next";
 import CtaActions from "@/components/sections/CtaActions";
 import OfficeProximity from "@/components/sections/OfficeProximity";

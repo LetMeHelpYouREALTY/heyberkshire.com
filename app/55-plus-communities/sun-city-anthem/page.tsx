@@ -1,14 +1,5 @@
 import RealScoutListings from "@/components/realscout/RealScoutListings";
-import Link from "next/link";
-import {
-  MapPin,
-  Mountain,
-  Trophy,
-  Shield,
-  Dumbbell,
-  Users,
-  CheckCircle,
-} from "lucide-react";
+import { Mountain } from "lucide-react";
 import type { Metadata } from "next";
 import CtaActions from "@/components/sections/CtaActions";
 import HeadingPhoto from "@/components/sections/HeadingPhoto";

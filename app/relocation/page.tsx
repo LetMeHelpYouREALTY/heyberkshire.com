@@ -1,17 +1,11 @@
 import RealScoutListings from "@/components/realscout/RealScoutListings";
 import Link from "next/link";
 import {
-  Plane,
-  MapPin,
   Users,
   CheckCircle,
-  Sun,
-  DollarSign,
-  Building,
   Home,
   School,
   ArrowRight,
-  Car,
   Shield,
   Globe,
 } from "lucide-react";

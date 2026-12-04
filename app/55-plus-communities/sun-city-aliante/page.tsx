@@ -1,15 +1,5 @@
 import RealScoutListings from "@/components/realscout/RealScoutListings";
-import Link from "next/link";
-import {
-  MapPin,
-  DollarSign,
-  Trophy,
-  Dumbbell,
-  Users,
-  CheckCircle,
-  Car,
-  TrendingUp,
-} from "lucide-react";
+import { MapPin, DollarSign, Car, TrendingUp } from "lucide-react";
 import type { Metadata } from "next";
 import CtaActions from "@/components/sections/CtaActions";
 import HeadingPhoto from "@/components/sections/HeadingPhoto";

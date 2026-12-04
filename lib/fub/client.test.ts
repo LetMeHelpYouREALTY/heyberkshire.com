@@ -7,7 +7,8 @@ import { describe, it, expect, vi, beforeEach } from "vitest";
 import { fubClient } from "./client";
 
 // Mock fetch
-global.fetch = vi.fn();
+const fetchMock = vi.fn();
+global.fetch = fetchMock as unknown as typeof fetch;
 
 describe("FUB Client", () => {
   beforeEach(() => {
@@ -15,7 +16,7 @@ describe("FUB Client", () => {
   });
 
   it("creates lead successfully", async () => {
-    (global.fetch as any).mockResolvedValueOnce({
+    fetchMock.mockResolvedValueOnce({
       ok: true,
       json: async () => ({
         id: "fub-lead-123",
@@ -45,7 +46,7 @@ describe("FUB Client", () => {
   it("handles rate limiting with retry", async () => {
     // First call: 429 rate limit
     // Second call: success
-    (global.fetch as any)
+    fetchMock
       .mockResolvedValueOnce({
         ok: false,
         status: 429,
@@ -68,7 +69,7 @@ describe("FUB Client", () => {
   });
 
   it("caches GET requests", async () => {
-    (global.fetch as any).mockResolvedValue({
+    fetchMock.mockResolvedValue({
       ok: true,
       json: async () => ({
         people: [{ id: "1", email: "cached@example.com" }],
@@ -86,7 +87,7 @@ describe("FUB Client", () => {
   });
 
   it("handles API errors gracefully", async () => {
-    (global.fetch as any).mockResolvedValueOnce({
+    fetchMock.mockResolvedValueOnce({
       ok: false,
       status: 500,
       json: async () => ({ error: "Internal server error" }),
@@ -102,7 +103,7 @@ describe("FUB Client", () => {
   });
 
   it("includes custom fields in lead creation", async () => {
-    (global.fetch as any).mockResolvedValueOnce({
+    fetchMock.mockResolvedValueOnce({
       ok: true,
       json: async () => ({ id: "fub-lead-123" }),
     });
@@ -119,7 +120,7 @@ describe("FUB Client", () => {
       },
     });
 
-    const callArg = (global.fetch as any).mock.calls[0][1];
+    const callArg = fetchMock.mock.calls[0][1];
     const bodyData = JSON.parse(callArg.body);
 
     expect(bodyData.customFields).toBeDefined();
@@ -128,7 +129,7 @@ describe("FUB Client", () => {
   });
 
   it("adds tags to lead", async () => {
-    (global.fetch as any).mockResolvedValueOnce({
+    fetchMock.mockResolvedValueOnce({
       ok: true,
       json: async () => ({ id: "fub-lead-123" }),
     });
@@ -140,7 +141,7 @@ describe("FUB Client", () => {
       tags: ["website", "hot-lead", "q1-2026"],
     });
 
-    const callArg = (global.fetch as any).mock.calls[0][1];
+    const callArg = fetchMock.mock.calls[0][1];
     const bodyData = JSON.parse(callArg.body);
 
     expect(bodyData.tags).toEqual(["website", "hot-lead", "q1-2026"]);
@@ -161,7 +162,7 @@ describe("FUB Client", () => {
     const requests = [];
 
     for (let i = 0; i < 10; i++) {
-      (global.fetch as any).mockResolvedValueOnce({
+      fetchMock.mockResolvedValueOnce({
         ok: true,
         json: async () => ({ id: `lead-${i}` }),
       });
@@ -183,7 +184,7 @@ describe("FUB Client", () => {
   it("retries on network errors", async () => {
     // First call: network error
     // Second call: success
-    (global.fetch as any)
+    fetchMock
       .mockRejectedValueOnce(new Error("Network error"))
       .mockResolvedValueOnce({
         ok: true,
@@ -202,7 +203,7 @@ describe("FUB Client", () => {
 
   it("updates existing lead by email", async () => {
     // Mock search finding existing lead
-    (global.fetch as any).mockResolvedValueOnce({
+    fetchMock.mockResolvedValueOnce({
       ok: true,
       json: async () => ({
         people: [{ id: "existing-123", email: "john@example.com" }],
@@ -210,7 +211,7 @@ describe("FUB Client", () => {
     });
 
     // Mock update call
-    (global.fetch as any).mockResolvedValueOnce({
+    fetchMock.mockResolvedValueOnce({
       ok: true,
       json: async () => ({
         id: "existing-123",

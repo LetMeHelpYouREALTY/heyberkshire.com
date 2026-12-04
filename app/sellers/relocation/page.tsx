@@ -2,7 +2,6 @@ import RealScoutListings from "@/components/realscout/RealScoutListings";
 import Link from "next/link";
 import {
   Plane,
-  Globe,
   Clock,
   CheckCircle,
   Home as HomeIcon,

@@ -1,10 +1,8 @@
 import RealScoutListings from "@/components/realscout/RealScoutListings";
-import Link from "next/link";
 import {
   Shield,
   Scale,
   Heart,
-  Clock,
   FileText,
   CheckCircle,
   Lock,

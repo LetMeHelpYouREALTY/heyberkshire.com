@@ -1,5 +1,4 @@
 import RealScoutListings from "@/components/realscout/RealScoutListings";
-import Link from "next/link";
 import {
   TrendingUp,
   Home as HomeIcon,

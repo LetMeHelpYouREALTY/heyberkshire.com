@@ -1,9 +1,7 @@
 import RealScoutListings from "@/components/realscout/RealScoutListings";
-import Link from "next/link";
 import {
   TrendingUp,
   DollarSign,
-  Building,
   BarChart,
   CheckCircle,
   Calculator,

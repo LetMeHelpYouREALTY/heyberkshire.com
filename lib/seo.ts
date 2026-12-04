@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { nap, resolveSiteUrl } from "./contact";
+import { resolveSiteUrl } from "./contact";
 import { photoForPath } from "./media";
 
 export function absoluteUrl(path = "/", hostname?: string | null): string {

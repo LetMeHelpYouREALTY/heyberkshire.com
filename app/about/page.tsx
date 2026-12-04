@@ -7,7 +7,6 @@ import {
   Award,
   Users,
   Home,
-  TrendingUp,
   Shield,
   Clock,
   ArrowRight,

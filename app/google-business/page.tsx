@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { Phone, Mail, Clock, Star, Award } from "lucide-react";
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/seo";
@@ -16,7 +15,6 @@ import {
   nap,
   maps,
   googleReviewsUrl,
-  hoursSummary,
   businessHours,
 } from "@/lib/contact";
 

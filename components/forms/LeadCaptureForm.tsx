@@ -55,7 +55,9 @@ export function LeadCaptureForm({
   });
 
   const handleChange = (
-    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>,
+    e: React.ChangeEvent<
+      HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement
+    >,
   ) => {
     const { name, value, type } = e.target;
 
@@ -322,7 +324,7 @@ export function LeadCaptureForm({
               id="timeline"
               name="timeline"
               value={formData.timeline}
-              onChange={(e) => handleChange(e as any)}
+              onChange={handleChange}
               disabled={loading}
               className="w-full rounded-md border border-gray-300 px-3 py-2"
             >

@@ -6,7 +6,6 @@ import {
   DollarSign,
   CheckCircle,
   Users,
-  ArrowDownRight,
   Shield,
   Sun,
 } from "lucide-react";
