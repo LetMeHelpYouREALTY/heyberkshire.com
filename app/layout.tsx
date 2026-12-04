@@ -58,6 +58,10 @@ export async function generateMetadata(): Promise<Metadata> {
       card: "summary_large_image",
       images: [absoluteUrl(photos.homeHero.src)],
     },
+    icons: {
+      icon: [{ url: "/favicon.png", type: "image/png", sizes: "192x192" }],
+      apple: [{ url: "/favicon.png", sizes: "192x192" }],
+    },
   };
 }
 
