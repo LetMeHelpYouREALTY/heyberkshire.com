@@ -48,7 +48,7 @@ export interface FUBPerson {
     name: string;
     email: string;
   };
-  customFields?: Record<string, any>;
+  customFields?: Record<string, unknown>;
   created: string;
   updated: string;
 }
@@ -58,7 +58,7 @@ export interface FUBEvent {
   type: string;
   message: string;
   personId?: number;
-  data?: Record<string, any>;
+  data?: Record<string, unknown>;
 }
 
 export interface FUBListOptions {
@@ -79,7 +79,7 @@ export class FollowUpBossClient {
   private config: FUBConfig;
   private baseUrl = "https://api.followupboss.com/v1";
   private rateLimiter: FUBRateLimiter;
-  private cache: Map<string, { data: any; timestamp: number }>;
+  private cache: Map<string, { data: unknown; timestamp: number }>;
   private cacheTTL = 60000; // 1 minute
 
   constructor(config: FUBConfig) {
@@ -102,10 +102,10 @@ export class FollowUpBossClient {
    */
   async getPerson(id: number): Promise<FUBPerson> {
     const cacheKey = `person:${id}`;
-    const cached = this.getFromCache(cacheKey);
+    const cached = this.getFromCache<FUBPerson>(cacheKey);
     if (cached) return cached;
 
-    const response = await this.request(`/people/${id}`);
+    const response = await this.request<FUBPerson>(`/people/${id}`);
     this.setCache(cacheKey, response);
     return response;
   }
@@ -137,10 +137,18 @@ export class FollowUpBossClient {
     if (options.ids) params.append("ids", options.ids.join(","));
 
     const cacheKey = `people:${params.toString()}`;
-    const cached = this.getFromCache(cacheKey);
+    const cached = this.getFromCache<{
+      people: FUBPerson[];
+      next?: string;
+      total?: number;
+    }>(cacheKey);
     if (cached) return cached;
 
-    const response = await this.request(`/people?${params.toString()}`);
+    const response = await this.request<{
+      people: FUBPerson[];
+      next?: string;
+      total?: number;
+    }>(`/people?${params.toString()}`);
     this.setCache(cacheKey, response);
     return response;
   }
@@ -166,7 +174,7 @@ export class FollowUpBossClient {
     };
 
     // Use PUT for upsert
-    const response = await this.request("/people", {
+    const response = await this.request<FUBPerson>("/people", {
       method: "PUT",
       body: JSON.stringify(normalizedData),
     });
@@ -209,7 +217,7 @@ export class FollowUpBossClient {
    */
   async createEvent(event: FUBEvent): Promise<{ id: string }> {
     // Events endpoint has unlimited rate limit
-    return await this.request(
+    return await this.request<{ id: string }>(
       "/events",
       {
         method: "POST",
@@ -275,11 +283,11 @@ export class FollowUpBossClient {
   /**
    * Make authenticated request to FUB API
    */
-  private async request(
+  private async request<T = unknown>(
     path: string,
     options: RequestInit = {},
     context: "global" | "events" | "people" = "global",
-  ): Promise<any> {
+  ): Promise<T> {
     // Check rate limit
     if (this.config.enableRateLimiting) {
       await this.rateLimiter.checkLimit(context);
@@ -313,7 +321,7 @@ export class FollowUpBossClient {
         // Handle rate limiting
         if (response.status === 429) {
           const retryAfter = response.headers.get("Retry-After");
-          const waitTime = retryAfter ? parseInt(retryAfter) * 1000 : delay;
+          const waitTime = retryAfter ? parseInt(retryAfter, 10) * 1000 : delay;
 
           await this.sleep(waitTime);
           delay *= 2; // Exponential backoff
@@ -322,13 +330,15 @@ export class FollowUpBossClient {
 
         // Handle other errors
         if (!response.ok) {
-          const error = await response.json().catch(() => ({}));
+          const error = (await response.json().catch(() => ({}))) as {
+            message?: string;
+          };
           throw new Error(
             `FUB API Error (${response.status}): ${error.message || response.statusText}`,
           );
         }
 
-        return await response.json();
+        return (await response.json()) as T;
       } catch (error) {
         lastError = error as Error;
 
@@ -345,18 +355,18 @@ export class FollowUpBossClient {
   /**
    * Cache helpers
    */
-  private getFromCache(key: string): any | null {
+  private getFromCache<T>(key: string): T | null {
     if (!this.config.enableCaching) return null;
 
     const cached = this.cache.get(key);
     if (cached && Date.now() - cached.timestamp < this.cacheTTL) {
-      return cached.data;
+      return cached.data as T;
     }
 
     return null;
   }
 
-  private setCache(key: string, data: any): void {
+  private setCache(key: string, data: unknown): void {
     if (!this.config.enableCaching) return;
     this.cache.set(key, { data, timestamp: Date.now() });
   }

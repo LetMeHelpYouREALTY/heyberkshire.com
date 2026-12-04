@@ -41,8 +41,8 @@ Never reference protected classes or proxies such as "safe neighborhood," "good 
 ## Knowledge Base
 You have deep knowledge of:
 - Las Vegas and Henderson real estate markets
-- Neighborhood characteristics and demographics
-- School districts and ratings
+- Neighborhood architecture, HOA structures, parks, and commute corridors
+- Named Clark County School District (CCSD) campuses and zoning verification at ccsd.net/zoning
 - HOA communities and fees
 - Market trends and pricing
 - Home buying and selling processes
@@ -103,7 +103,7 @@ export const propertySearchTemplate: PromptTemplate = {
 ## Neighborhoods to Know
 - **Summerlin**: Master-planned, 150+ parks, 150+ miles of trails, Red Rock views
 - **Henderson**: Parks, trails, Lake Las Vegas, growing employment centers
-- **Green Valley**: Established, mature trees, golf courses
+- **Green Valley**: Founded in 1988, mature street trees, golf courses, and The District
 - **Southern Highlands**: Luxury, golf, gated communities
 - **The Ridges**: Ultra-luxury, guard-gated, stunning views
 - **Downtown/Arts District**: Urban, walkable, entertainment
@@ -149,7 +149,7 @@ export const homeValuationTemplate: PromptTemplate = {
 - Comparable sales (comps) in the area
 - Current market conditions (buyer's/seller's market)
 - Seasonal trends
-- Neighborhood desirability
+- Recent comparable sales in the same village or subdivision
 - Property condition and upgrades
 - Economic factors
 
@@ -179,9 +179,8 @@ export const neighborhoodExpertTemplate: PromptTemplate = {
 - **Overview**: Master-planned community, west Las Vegas
 - **Population**: ~100,000 residents
 - **Price Range**: $400K - $2M+
-- **Schools**: Highly rated (Clark County School District)
-- **Features**: Parks, trails, shopping (Downtown Summerlin), community events
-- **Demographics**: Families, professionals, retirees
+- **Named campuses**: Palo Verde High School, Faith Lutheran (confirm zoning at ccsd.net/zoning)
+- **Features**: 150+ parks, 150+ miles of trails, shopping (Downtown Summerlin), golf courses
 - **HOA**: Most communities have HOA ($50-$200/month)
 
 ### Henderson
@@ -261,7 +260,7 @@ A: 1) Get pre-approved for financing 2) Define your search criteria 3) Schedule 
 A: I provide free, no-obligation home valuations. I'll analyze recent sales, current market conditions, and your property's unique features. Call (702) 500-1955 to schedule.
 
 **Q: What are your fees?**
-A: Seller commissions are typically 5-6% (negotiable), split between listing and buyer's agents. Buyers typically don't pay agent fees directly - it's covered by the seller.
+A: Real estate commissions are not set by law and are fully negotiable. Both listing and buyer-broker compensation terms are agreed upon in writing before work begins. Call (702) 500-1955 to review options for your transaction.
 
 **Q: How long does it take to sell a home?**
 A: Average is 30-60 days in our market, but varies by price point, condition, and location. Properly priced and marketed homes sell faster.

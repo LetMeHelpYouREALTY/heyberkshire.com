@@ -154,11 +154,11 @@ export class ClaudeCache {
   /**
    * Get from Redis (if configured)
    */
-  private async getFromRedis(key: string): Promise<CacheEntry | null> {
+  private async getFromRedis(_key: string): Promise<CacheEntry | null> {
     try {
       // Placeholder - implement with your Redis client
       // const redis = await getRedisClient();
-      // const data = await redis.get(key);
+      // const data = await redis.get(_key);
       // return data ? JSON.parse(data) : null;
       return null;
     } catch (error) {
@@ -170,11 +170,11 @@ export class ClaudeCache {
   /**
    * Set in Redis (if configured)
    */
-  private async setInRedis(key: string, entry: CacheEntry): Promise<void> {
+  private async setInRedis(_key: string, _entry: CacheEntry): Promise<void> {
     try {
       // Placeholder - implement with your Redis client
       // const redis = await getRedisClient();
-      // await redis.set(key, JSON.stringify(entry), 'EX', this.config.ttl);
+      // await redis.set(_key, JSON.stringify(_entry), 'EX', this.config.ttl);
     } catch (error) {
       console.error("Redis set error:", error);
     }
@@ -183,10 +183,10 @@ export class ClaudeCache {
   /**
    * Get from Cloudflare KV (if configured)
    */
-  private async getFromCloudflareKV(key: string): Promise<CacheEntry | null> {
+  private async getFromCloudflareKV(_key: string): Promise<CacheEntry | null> {
     try {
       // Placeholder - implement with Cloudflare KV binding
-      // const data = await env.CLAUDE_CACHE.get(key, 'json');
+      // const data = await env.CLAUDE_CACHE.get(_key, 'json');
       // return data as CacheEntry | null;
       return null;
     } catch (error) {
@@ -199,12 +199,12 @@ export class ClaudeCache {
    * Set in Cloudflare KV (if configured)
    */
   private async setInCloudflareKV(
-    key: string,
-    entry: CacheEntry,
+    _key: string,
+    _entry: CacheEntry,
   ): Promise<void> {
     try {
       // Placeholder - implement with Cloudflare KV binding
-      // await env.CLAUDE_CACHE.put(key, JSON.stringify(entry), {
+      // await env.CLAUDE_CACHE.put(_key, JSON.stringify(_entry), {
       //   expirationTtl: this.config.ttl,
       // });
     } catch (error) {
@@ -216,14 +216,13 @@ export class ClaudeCache {
    * Get cache statistics
    */
   getStats() {
+    const timestamps = Array.from(this.memoryCache.values()).map(
+      (e) => e.timestamp,
+    );
     return {
       entriesInMemory: this.memoryCache.size,
-      oldestEntry: Math.min(
-        ...Array.from(this.memoryCache.values()).map((e) => e.timestamp),
-      ),
-      newestEntry: Math.max(
-        ...Array.from(this.memoryCache.values()).map((e) => e.timestamp),
-      ),
+      oldestEntry: timestamps.length > 0 ? Math.min(...timestamps) : null,
+      newestEntry: timestamps.length > 0 ? Math.max(...timestamps) : null,
     };
   }
 

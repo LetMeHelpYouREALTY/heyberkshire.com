@@ -11,70 +11,130 @@
  */
 
 import { NextRequest, NextResponse } from "next/server";
-import { ClaudeClient } from "@/lib/claude/client";
+import { ClaudeClient, type ClaudeMessage } from "@/lib/claude/client";
 import { defaultCache } from "@/lib/claude/cache";
 import {
   realEstateAgentTemplate,
   propertySearchTemplate,
   homeValuationTemplate,
   customerSupportTemplate,
-  createCachedPrompt,
 } from "@/lib/claude/prompt-templates";
+import {
+  checkRateLimit,
+  claudeAiLimiter,
+  getClientId,
+  getRateLimitHeaders,
+} from "@/lib/rate-limit";
 
-// Initialize Claude client
-const claude = new ClaudeClient({
-  apiKey: process.env.ANTHROPIC_API_KEY || "",
-  enableCaching: true,
-  enableCostTracking: true,
-});
+const MAX_MESSAGES = 20;
+const MAX_MESSAGE_LENGTH = 4000;
+
+let cachedClient: ClaudeClient | null = null;
+let cachedApiKey = "";
+
+function getClaudeClient(apiKey: string): ClaudeClient {
+  if (!cachedClient || cachedApiKey !== apiKey) {
+    cachedClient = new ClaudeClient({
+      apiKey,
+      enableCaching: true,
+      enableCostTracking: true,
+    });
+    cachedApiKey = apiKey;
+  }
+  return cachedClient;
+}
+
+function parseMessages(raw: unknown): ClaudeMessage[] | null {
+  if (!Array.isArray(raw) || raw.length === 0) return null;
+  const parsed: ClaudeMessage[] = [];
+  for (const item of raw.slice(-MAX_MESSAGES)) {
+    if (!item || typeof item !== "object") return null;
+    const { role, content } = item as { role?: unknown; content?: unknown };
+    if (
+      (role !== "user" && role !== "assistant") ||
+      typeof content !== "string" ||
+      content.trim().length === 0
+    ) {
+      return null;
+    }
+    parsed.push({ role, content: content.slice(0, MAX_MESSAGE_LENGTH) });
+  }
+  return parsed;
+}
 
 export async function POST(request: NextRequest) {
   try {
-    const body = await request.json();
-    const { messages, templateType, stream = false } = body;
-
-    // Validate request
-    if (!messages || !Array.isArray(messages)) {
+    const rateLimitResult = await checkRateLimit(
+      claudeAiLimiter,
+      getClientId(request),
+    );
+    if (!rateLimitResult.success) {
       return NextResponse.json(
-        { error: "Messages array is required" },
+        { error: "Too many requests. Please wait a moment and try again." },
+        { status: 429, headers: getRateLimitHeaders(rateLimitResult) },
+      );
+    }
+
+    let body: {
+      messages?: unknown;
+      templateType?: unknown;
+      stream?: unknown;
+    };
+    try {
+      body = await request.json();
+    } catch {
+      return NextResponse.json(
+        { error: "Invalid request body" },
         { status: 400 },
       );
     }
 
-    if (!process.env.ANTHROPIC_API_KEY) {
+    const messages = parseMessages(body.messages);
+    if (!messages) {
+      return NextResponse.json(
+        {
+          error:
+            "Messages array with valid user/assistant entries is required",
+        },
+        { status: 400 },
+      );
+    }
+
+    const apiKey = process.env.ANTHROPIC_API_KEY?.trim();
+    if (!apiKey) {
       return NextResponse.json(
         { error: "Claude API key not configured" },
         { status: 500 },
       );
     }
 
-    // Select prompt template
+    const claude = getClaudeClient(apiKey);
+    const templateType =
+      typeof body.templateType === "string" ? body.templateType : undefined;
+    const stream = body.stream === true;
     const template = getTemplate(templateType);
-    const lastMessage = messages[messages.length - 1];
 
-    // Check response cache first
     const cachedResponse = await defaultCache.get(messages, template.system);
     if (cachedResponse) {
-      return NextResponse.json({
-        response: cachedResponse.response,
-        usage: cachedResponse.usage,
-        cost: cachedResponse.cost,
-        cached: true,
-        cacheAge: Math.floor((Date.now() - cachedResponse.timestamp) / 1000),
-      });
+      return NextResponse.json(
+        {
+          response: cachedResponse.response,
+          usage: cachedResponse.usage,
+          cost: cachedResponse.cost,
+          cached: true,
+          cacheAge: Math.floor((Date.now() - cachedResponse.timestamp) / 1000),
+        },
+        { headers: getRateLimitHeaders(rateLimitResult) },
+      );
     }
 
-    // Stream response
     if (stream) {
       const encoder = new TextEncoder();
-      const stream = new ReadableStream({
+      const responseStream = new ReadableStream({
         async start(controller) {
           try {
             for await (const chunk of claude.streamMessage({
-              messages: messages.map((m: any) => ({
-                role: m.role,
-                content: m.content,
-              })),
+              messages,
               systemPrompt: template.system,
               maxTokens: 4096,
               enableCache: true,
@@ -93,27 +153,23 @@ export async function POST(request: NextRequest) {
         },
       });
 
-      return new Response(stream, {
+      return new Response(responseStream, {
         headers: {
           "Content-Type": "text/event-stream",
           "Cache-Control": "no-cache",
           Connection: "keep-alive",
+          ...getRateLimitHeaders(rateLimitResult),
         },
       });
     }
 
-    // Non-streaming response
     const response = await claude.sendMessage({
-      messages: messages.map((m: any) => ({
-        role: m.role,
-        content: m.content,
-      })),
+      messages,
       systemPrompt: template.system,
       maxTokens: 4096,
       enableCache: true,
     });
 
-    // Cache the response
     await defaultCache.set(
       messages,
       {
@@ -129,34 +185,39 @@ export async function POST(request: NextRequest) {
       template.system,
     );
 
-    // Return response with metrics
-    return NextResponse.json({
-      response: response.content,
-      usage: response.usage,
-      cost: response.cost,
-      model: response.model,
-      cached: false,
-    });
+    return NextResponse.json(
+      {
+        response: response.content,
+        usage: response.usage,
+        cost: response.cost,
+        model: response.model,
+        cached: false,
+      },
+      { headers: getRateLimitHeaders(rateLimitResult) },
+    );
   } catch (error) {
     console.error("Claude API error:", error);
-
-    if (error instanceof Error) {
-      return NextResponse.json({ error: error.message }, { status: 500 });
-    }
-
     return NextResponse.json(
-      { error: "Internal server error" },
+      { error: "Failed to generate response" },
       { status: 500 },
     );
   }
 }
 
 /**
- * GET endpoint for cost statistics
+ * GET endpoint for cost statistics (requires ADMIN_STATS_TOKEN bearer auth)
  */
 export async function GET(request: NextRequest) {
+  const adminToken = process.env.ADMIN_STATS_TOKEN?.trim();
+  const authHeader = request.headers.get("authorization");
+
+  if (!adminToken || authHeader !== `Bearer ${adminToken}`) {
+    return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
+  }
+
   try {
-    const stats = claude.getCostStats();
+    const apiKey = process.env.ANTHROPIC_API_KEY?.trim();
+    const stats = apiKey ? getClaudeClient(apiKey).getCostStats() : null;
     const cacheStats = defaultCache.getStats();
 
     return NextResponse.json({
@@ -178,9 +239,6 @@ export async function GET(request: NextRequest) {
   }
 }
 
-/**
- * Get template by type
- */
 function getTemplate(type?: string) {
   switch (type) {
     case "property-search":
