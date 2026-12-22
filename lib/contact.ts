@@ -70,18 +70,13 @@ export const nap = {
 } as const;
 
 /**
- * Registered BHHS Nevada Properties office listed on bhhs.com, bhhsnv.com,
- * Realtor.com and the "Sunset" Google Business Profile. Distinct from the
- * agent's consultation office in `nap`. Which one is "primary" is decided in
- * lib/entity.ts (`PRIMARY_OFFICE`), nowhere else.
+ * Brokerage locality for schema. No street address: that office address
+ * belongs to another site's Google Business Profile.
  */
 export const brokerageOffice = {
-  name: "Berkshire Hathaway HomeServices Nevada Properties, Southwest Office",
-  street: "8850 W Sunset Rd, Suite 200",
+  name: "Berkshire Hathaway HomeServices Nevada Properties",
   city: "Las Vegas",
   state: "NV",
-  zip: "89148",
-  fullAddress: "8850 W Sunset Rd, Suite 200, Las Vegas, NV 89148",
 } as const;
 
 export const businessHours = [
