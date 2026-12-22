@@ -166,7 +166,7 @@ export default function TheRidgesPage() {
             </h2>
             <p className="text-xl text-blue-100 mb-8">
               Book a confidential Ridges gate tour. Estate showings are
-              sequenced from the Lake Mead Blvd office so you are not sitting in
+              sequenced from the office so you are not sitting in
               valley traffic between villages.
             </p>
             <CtaActions variant="onDark" />

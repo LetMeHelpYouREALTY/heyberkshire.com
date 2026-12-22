@@ -493,7 +493,7 @@ export default function FiftyFiveCommunitiesPage() {
             </p>
             <CtaActions variant="onDark" />
             <p className="mt-4 text-blue-300 text-sm">
-              the Lake Mead Blvd office
+              the office
             </p>
           </section>
         </div>

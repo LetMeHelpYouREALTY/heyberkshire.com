@@ -164,7 +164,7 @@ export default function GreenValleyPage() {
             </h2>
             <p className="text-xl text-blue-100 mb-8">
               Meet at The District, then tour Green Valley's mature-tree
-              streets. Henderson is 25–35 minutes east of the Lake Mead Blvd
+              streets. Henderson is 25–35 minutes east of the
               office via I-215.
             </p>
             <CtaActions variant="onDark" />

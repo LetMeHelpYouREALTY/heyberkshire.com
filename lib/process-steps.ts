@@ -149,7 +149,7 @@ export const processSteps: Record<string, ProcessCopy[]> = {
   ],
   "/contact": [
     {
-      h2: "What happens after you call the Lake Mead Blvd desk",
+      h2: "What happens after you call the desk",
       body: "Walk-ins during posted hours are welcome at the office. Calendly showings can start here and continue to the property. Email homes@heyberkshire.com for documents — not listing keys.",
       steps: [
         {

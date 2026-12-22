@@ -23,7 +23,7 @@ export const supportFaqs: Record<string, SupportFaqCopy> = {
     items: [
       {
         q: "Where does a same-day Summerlin-then-Henderson tour actually start?",
-        a: "At the Lake Mead Blvd office. Summerlin first (10–15 minutes), Henderson second (25–35 minutes via I-215 east).",
+        a: "At the office. Summerlin first (10–15 minutes), Henderson second (25–35 minutes via I-215 east).",
       },
       {
         q: "Is the live MLS search on this homepage or on /listings?",
@@ -31,7 +31,7 @@ export const supportFaqs: Record<string, SupportFaqCopy> = {
       },
       {
         q: "What hours is the office open for a walk-in?",
-        a: "Monday–Friday 9am–6pm, Saturday 10am–4pm, Sunday by appointment. Directions and Google Reviews are in the footer on every page.",
+        a: "Monday–Friday 9am–6pm, Saturday 10am–4pm, Sunday by appointment. Book a call and Google Reviews are in the footer on every page.",
       },
       {
         q: "Are buyer-broker fees posted as a number on the homepage?",
@@ -44,7 +44,7 @@ export const supportFaqs: Record<string, SupportFaqCopy> = {
     items: [
       {
         q: "Can I walk into the office without a Calendly hold?",
-        a: "Yes during posted hours: Monday–Friday 9am–6pm, Saturday 10am–4pm, Sunday by appointment. Address is the Lake Mead Blvd office. Call or text Dr. Jan if you are already in the parking lot.",
+        a: "Yes during posted hours: Monday–Friday 9am–6pm, Saturday 10am–4pm, Sunday by appointment. Call or text Dr. Jan if you are already in the parking lot.",
       },
       {
         q: "What do I bring to a first desk meeting?",
@@ -65,7 +65,7 @@ export const supportFaqs: Record<string, SupportFaqCopy> = {
     items: [
       {
         q: "Where do I see listing samples before I sign?",
-        a: "At the Lake Mead Blvd office. Brand questions are answered on-site: referral network, photography samples, and who actually answers the phone.",
+        a: "At the office. Brand questions are answered on-site: referral network, photography samples, and who actually answers the phone.",
       },
       {
         q: "How long has Dr. Jan Duffy been in real estate?",
@@ -82,7 +82,7 @@ export const supportFaqs: Record<string, SupportFaqCopy> = {
     ],
   },
   "/listings": {
-    h2: "Save the MLS list here, then sequence the drive from Lake Mead Blvd",
+    h2: "Save the MLS list here, then sequence the drive from the office",
     items: [
       {
         q: "Is this page the live MLS search or a buyer-process explainer?",
@@ -107,7 +107,7 @@ export const supportFaqs: Record<string, SupportFaqCopy> = {
     items: [
       {
         q: "Which phone number do I call?",
-        a: "Office and client line: (702) 500-1955. Address is the Lake Mead Blvd office. Hours: Monday–Friday 9am–6pm, Saturday 10am–4pm, Sunday by appointment.",
+        a: "Office and client line: (702) 500-1955. Hours: Monday–Friday 9am–6pm, Saturday 10am–4pm, Sunday by appointment.",
       },
       {
         q: "How do I leave a Google review that actually helps the Maps listing?",
@@ -118,8 +118,8 @@ export const supportFaqs: Record<string, SupportFaqCopy> = {
         a: "They should. This URL exists so Maps, GBP, and the website say the same name, address, hours, and office line. If a post or photo is off, tell the desk.",
       },
       {
-        q: "Can I get directions and a same-day desk visit from this page?",
-        a: "Yes. Directions, Call, and Reviews buttons are on this URL and in the footer. Walk-ins during posted hours start at the office. Call or text Dr. Jan if you are already in the parking lot.",
+        q: "Can I book a call and a same-day desk visit from this page?",
+        a: "Yes. Book a call, Call, and Reviews buttons are on this URL and in the footer. Walk-ins during posted hours start at the office. Call or text Dr. Jan if you are already in the parking lot.",
       },
     ],
   },

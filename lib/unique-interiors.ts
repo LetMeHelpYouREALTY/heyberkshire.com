@@ -14,8 +14,8 @@ export type UniqueInteriorCopy = {
 
 export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
   "/neighborhoods/summerlin": {
-    h2: "What a Summerlin tour from Lake Mead Blvd actually covers",
-    body: "From the Lake Mead Blvd office we typically start in The Trails or Pueblo, then loop Red Rock Country Club if the budget includes golf-course streets. Palo Verde High School commute minutes are mapped to each listing before we leave the office.",
+    h2: "What a Summerlin tour from the office actually covers",
+    body: "From the office we typically start in The Trails or Pueblo, then loop Red Rock Country Club if the budget includes golf-course streets. Palo Verde High School commute minutes are mapped to each listing before we leave the office.",
     facts: [
       "150+ parks and 150+ miles of trails inside the Howard Hughes villages",
       "10–15 minute drive from the GBP office pin to most Summerlin streets",
@@ -83,7 +83,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     ],
     h3: "The District as the tour midpoint",
     h3Body:
-      "We often park at The District, then fan out to golf-course HOAs and interior streets. Call the office to start that Henderson block from Lake Mead Blvd.",
+      "We often park at The District, then fan out to golf-course HOAs and interior streets. Call the office to start that Henderson block from the office.",
   },
   "/neighborhoods/inspirada": {
     h2: "Inspirada amenity center and builder rows as a south Henderson block",
@@ -147,7 +147,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
   },
   "/55-plus-communities/sun-city-anthem": {
     h2: "Anthem Center and upper-elevation streets as a Henderson 55+ block",
-    body: "Sun City Anthem is 30–35 minutes from the Lake Mead Blvd pin. Anthem Center, golf, and upper-elevation streets are one Henderson 55+ block—not mixed with Summerlin 55+ the same morning.",
+    body: "Sun City Anthem is 30–35 minutes from the office. Anthem Center, golf, and upper-elevation streets are one Henderson 55+ block—not mixed with Summerlin 55+ the same morning.",
     facts: [
       "Del Webb 55+ campus in Henderson with golf and rec",
       "McCullough Range views on many upper streets",
@@ -159,7 +159,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
   },
   "/55-plus-communities/trilogy-summerlin": {
     h2: "Trilogy clubhouse, spa, and Shea plans on the office side of the valley",
-    body: "Trilogy at Summerlin is 12–18 minutes from the office. Clubhouse, spa, and Shea Homes plan rows sit on the same west-valley side as the Lake Mead Blvd office—no Henderson freeway tax.",
+    body: "Trilogy at Summerlin is 12–18 minutes from the office. Clubhouse, spa, and Shea Homes plan rows sit on the same west-valley side as the office—no Henderson freeway tax.",
     facts: [
       "Shea 55+ campus with resort clubhouse and pool terrace",
       "Downtown Summerlin retail is a short hop after the clubhouse",
@@ -170,7 +170,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
       "See the amenity you will pay HOA for, then walk plans. Paperwork is handled at the office.",
   },
   "/55-plus-communities/heritage-stonebridge": {
-    h2: "24/7 gate and Downtown Summerlin retail from Lake Mead Blvd",
+    h2: "24/7 gate and Downtown Summerlin retail from the office",
     body: "Heritage at Stonebridge is 12–18 minutes from the GBP office. The staffed gate and Downtown Summerlin retail are a short west-valley hop—useful if you want 55+ with a Summerlin ZIP and a gate, not a 7,700-home campus.",
     facts: [
       "Smaller 55+ campus with a staffed gate",
@@ -226,7 +226,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     ],
     h3: "Office hours and how to start",
     h3Body:
-      "Mon–Fri 9am–6pm, Sat 10am–4pm, Sunday by appointment. Book a consult, then we drive. Directions and Google Reviews links are in the footer on every page.",
+      "Mon–Fri 9am–6pm, Sat 10am–4pm, Sunday by appointment. Book a consult, then we drive. Book a call and Google Reviews links are in the footer on every page.",
   },
   "/about": {
     h2: "Meet Dr. Jan Duffy at the office, not a call center",
@@ -238,7 +238,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     ],
     h3: "Parking, hours, and the consult desk",
     h3Body:
-      "Visitor parking faces W Lake Mead Blvd. Bring pre-approval or an APN. Call the office if you need a Sunday appointment.",
+      "Bring pre-approval or an APN. Call the office if you need a Sunday appointment.",
   },
   "/contact": {
     h2: "Walk-in desk and Calendly showings from the same pin",
@@ -246,7 +246,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     facts: [
       "Walk-ins at the Las Vegas office during posted hours",
       "Call or text Dr. Jan",
-      "Map embed, Directions, and View Google Reviews are on this page and the footer",
+      "Book a call and View Google Reviews are on this page and the footer",
     ],
     h3: "What to bring to the contact desk",
     h3Body:
@@ -260,9 +260,9 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
       "Mon–Fri 9am–6pm, Sat 10am–4pm, Sunday by appointment",
       "Reviews, posts, and photos should match what you see on Google",
     ],
-    h3: "Call, Directions, and Reviews from this URL",
+    h3: "Call, Book a call, and Reviews from this URL",
     h3Body:
-      "Use the buttons on this page to call, get directions, or open Google Reviews. Inconsistent NAP is a Maps ranking leak—this page is the on-site source of truth.",
+      "Use the buttons on this page to call, book a call, or open Google Reviews. Inconsistent NAP is a Maps ranking leak—this page is the on-site source of truth.",
   },
   "/faq": {
     h2: "Live Q&A is 10 minutes from most Summerlin villages",
@@ -301,7 +301,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
       "No unsecured key photos, no off-platform wire instructions. Call the office if a message claiming to be Dr. Jan asks you to change wiring details.",
   },
   "/listings": {
-    h2: "Live MLS search, then a sequenced tour from Lake Mead Blvd",
+    h2: "Live MLS search, then a sequenced tour from the office",
     body: "Save RealScout results on this page, then we sequence Summerlin, Henderson, or 55+ stops from the office pin. This hub is the search chassis—not a copy of the buyer-process page.",
     facts: [
       "Agent ID QWdlbnQtMjI1MDUw on RealScout widgets",
@@ -397,7 +397,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
   },
   "/sellers/move-up": {
     h2: "Sale and purchase timed from one west-valley start",
-    body: "We map your current home and your next ZIP so both tours share the Lake Mead Blvd office as the start. Contingent vs non-contingent is a numbers conversation, not a pep talk.",
+    body: "We map your current home and your next ZIP so both tours share the office as the start. Contingent vs non-contingent is a numbers conversation, not a pep talk.",
     facts: [
       "Two stops from this pin on tour days",
       "Palo Verde vs Coronado commute if campuses matter to the next house",
@@ -408,7 +408,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
       "See the next street before you price the current one, or at least the same week.",
   },
   "/sellers/downsizing": {
-    h2: "List the larger home or tour 55+ the same day from Lake Mead Blvd",
+    h2: "List the larger home or tour 55+ the same day from the office",
     body: "Sun City Summerlin is 10–15 minutes from the office. We can list the larger home and preview 55+ campuses the same afternoon so you are not guessing at square footage you have not walked.",
     facts: [
       "HOA-maintained 55+ vs a smaller resale with a yard",

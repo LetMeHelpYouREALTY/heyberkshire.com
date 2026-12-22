@@ -70,7 +70,7 @@ export const fiftyFiveFaqs: Record<string, FiftyFiveFaqCopy> = {
     items: [
       {
         q: "Is Sun City Anthem a same-morning add-on after Summerlin 55+?",
-        a: "No. Sun City Anthem is 30–35 minutes from the Lake Mead Blvd pin. Anthem Center, golf, and upper-elevation streets are one Henderson 55+ block — not mixed with Summerlin 55+ the same morning.",
+        a: "No. Sun City Anthem is 30–35 minutes from the office. Anthem Center, golf, and upper-elevation streets are one Henderson 55+ block — not mixed with Summerlin 55+ the same morning.",
       },
       {
         q: "What January 2026 price and HOA range was published for Sun City Anthem?",

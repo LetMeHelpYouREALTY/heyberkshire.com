@@ -22,15 +22,15 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/": [
     {
       h2: "Google Reviews on this homepage — open them from the Maps pin, then book the office",
-      body: "Reviews on this URL support Maps ranking for the Lake Mead Blvd office. Named campuses and commute minutes beat a slogan row.",
+      body: "Reviews on this URL support Maps ranking for the office. Named campuses and commute minutes beat a slogan row.",
       pins: [
         {
           name: "Reviews on the pin",
           note: "Write the review on the Google listing that matches this NAP.",
         },
         {
-          name: "Directions",
-          note: "Visitor parking faces W Lake Mead Blvd. Mon–Fri 9am–6pm, Sat 10am–4pm, Sunday by appointment.",
+          name: "Book a call",
+          note: "Pick a time on Dr. Jan's calendar. Mon–Fri 9am–6pm, Sat 10am–4pm, Sunday by appointment.",
         },
         {
           name: "Two-ZIP clock",
@@ -590,8 +590,8 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
           note: "Use the Call button on this page.",
         },
         {
-          name: "Directions",
-          note: "The map pin is the office address. Visitor parking faces W Lake Mead Blvd.",
+          name: "Book a call",
+          note: "Pick a time on Dr. Jan's calendar.",
         },
         {
           name: "View Google Reviews",
@@ -631,7 +631,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
       pins: [
         {
           name: "Monday–Friday",
-          note: "9am–6pm. Visitor parking faces W Lake Mead Blvd.",
+          note: "9am–6pm.",
         },
         {
           name: "Saturday",
@@ -648,12 +648,12 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
       ],
     },
     {
-      h2: "Maps pin at the office — Directions and Google Reviews on this URL",
-      body: "The embed, Get Directions, and View Google Reviews buttons are the GBP actions.",
+      h2: "Book a call and Google Reviews on this URL",
+      body: "Book a call, View Google Reviews, and Call are the actions on this page.",
       pins: [
         {
-          name: "Get Directions",
-          note: "Opens the office pin. Do not use a different street for GBP.",
+          name: "Book a call",
+          note: "Pick a time on Dr. Jan's calendar.",
         },
         {
           name: "View Google Reviews",
@@ -890,7 +890,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "Two stops from this pin",
-          note: "Current house and next ZIP share the Lake Mead Blvd office as the start.",
+          note: "Current house and next ZIP share the office as the start.",
         },
         {
           name: "Contingent vs non-contingent",
@@ -1603,7 +1603,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/contact": [
     {
       h2: "Walk-in hours and (702) 500-1955 at the office — the Maps pin is this desk",
-      body: "Dr. Duffy Group career sales: $127M+. Map, Directions, and Google Reviews stay on this URL.",
+      body: "Dr. Duffy Group career sales: $127M+. Book a call and Google Reviews stay on this URL.",
       pins: [
         {
           name: "Call or text Dr. Jan",
@@ -1615,7 +1615,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "Las Vegas office",
-          note: "Visitor parking faces W Lake Mead Blvd. The street address is in the footer.",
+          note: "Brokerage and license are in the footer.",
         },
         {
           name: "Hours on the GBP listing",
@@ -1679,7 +1679,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "25–35 minute drive",
-          note: "From the Lake Mead Blvd office to Henderson listings. Confirm traffic the morning you tour.",
+          note: "From the office to Henderson listings. Confirm traffic the morning you tour.",
         },
         {
           name: "Fiber and power",
@@ -2086,7 +2086,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/neighborhoods/henderson": [
     {
       h2: "$485K median, 24 DOM, 1,280 listings — two Henderson villages per afternoon from the office",
-      body: "Green Valley, Anthem, Inspirada, Water Street, and Lake Las Vegas are not interchangeable. From the Lake Mead Blvd office we pick two contrasting villages on a 25–35 minute east run.",
+      body: "Green Valley, Anthem, Inspirada, Water Street, and Lake Las Vegas are not interchangeable. From the office we pick two contrasting villages on a 25–35 minute east run.",
       pins: [
         {
           name: "Green Valley",
@@ -2345,7 +2345,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/faq": [
     {
       h2: "Accordion closed? Call the office or book Calendly at the office",
-      body: "FAQ copy is the desk version of the same questions. Bring a ZIP and a pre-approval. The Lake Mead Blvd office is about 10 minutes from most Summerlin villages.",
+      body: "FAQ copy is the desk version of the same questions. Bring a ZIP and a pre-approval. The office is about 10 minutes from most Summerlin villages.",
       pins: [
         {
           name: "Live Q&A",

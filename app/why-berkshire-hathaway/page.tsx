@@ -86,7 +86,7 @@ export default function WhyBerkshireHathawayPage() {
               sign
             </h2>
             <p className="text-xl text-slate-300 mb-8">
-              the office on W Lake Mead Blvd.
+              the office.
             </p>
             <CtaActions variant="onDark" />
           </section>

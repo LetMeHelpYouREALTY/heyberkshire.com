@@ -200,7 +200,7 @@ export default function SummerlinPage() {
           {/* CTA */}
           <section className="text-center bg-blue-600 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              Book a Red Rock and Trails loop from Lake Mead Blvd
+              Book a Red Rock and Trails loop from the office
             </h2>
             <p className="text-xl text-blue-100 mb-8">
               Tour Red Rock trailheads and Summerlin villages with Dr. Jan

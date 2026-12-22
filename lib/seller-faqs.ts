@@ -22,7 +22,7 @@ export const sellerFaqs: Record<string, SellerFaqCopy> = {
     items: [
       {
         q: "Where does listing prep start before the photographer is booked?",
-        a: "At the Lake Mead Blvd office. Comps are pulled here, then we walk the house. Overpriced homes sit. We price to recent closes, then book professional photography.",
+        a: "At the office. Comps are pulled here, then we walk the house. Overpriced homes sit. We price to recent closes, then book professional photography.",
       },
       {
         q: "What January 2026 days-on-market figure did this page last publish?",
@@ -43,7 +43,7 @@ export const sellerFaqs: Record<string, SellerFaqCopy> = {
     items: [
       {
         q: "How do we time the sale and the next ZIP from the office?",
-        a: "We map the current home and the next street so both tours share the Lake Mead Blvd office as the start. Contingent vs non-contingent is a numbers conversation, not a pep talk.",
+        a: "We map the current home and the next street so both tours share the office as the start. Contingent vs non-contingent is a numbers conversation, not a pep talk.",
       },
       {
         q: "What equity range did this page last publish for 2015–2021 purchases?",

@@ -114,7 +114,7 @@ export const expertQuotes: Record<string, ExpertQuoteCopy> = {
   "/about": {
     h2: "Appointments are at the office",
     quote:
-      "I do not route you through a call center. Walk in during posted hours or book Calendly. Bring pre-approval or an APN. Visitor parking faces W Lake Mead Blvd. Call the office for a Sunday window.",
+      "I do not route you through a call center. Walk in during posted hours or book Calendly. Bring pre-approval or an APN. Call the office for a Sunday window.",
   },
   "/contact": {
     h2: "Walk-ins and Calendly showings use the same pin",
@@ -144,7 +144,7 @@ export const expertQuotes: Record<string, ExpertQuoteCopy> = {
   "/listings": {
     h2: "Save the RealScout results, then we sequence the tour",
     quote:
-      "Live MLS search sits on RealScout. I sequence Summerlin, Henderson, or 55+ stops from Lake Mead Blvd so you are not hopscotching I-15. Call the office with the saved-search link.",
+      "Live MLS search sits on RealScout. I sequence Summerlin, Henderson, or 55+ stops from the office so you are not hopscotching I-15. Call the office with the saved-search link.",
   },
   "/home-valuation": {
     h2: "Bring the APN — we do not price from a Zestimate screenshot",

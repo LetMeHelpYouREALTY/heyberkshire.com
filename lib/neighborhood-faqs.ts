@@ -152,7 +152,7 @@ export const neighborhoodFaqs: Record<string, NeighborhoodFaqCopy> = {
     h2: "The District midpoint — Green Valley questions that are not a Summerlin FAQ",
     items: [
       {
-        q: "Do Green Valley tours meet at The District or at Lake Mead Blvd?",
+        q: "Do Green Valley tours meet at The District or at the office?",
         a: "Either. The office run is 25–35 minutes via I-215 east from the office. The District at Green Valley Ranch is the practical midpoint for listing tours. Call the office and we will pick the start that saves a freeway hop.",
       },
       {
@@ -174,7 +174,7 @@ export const neighborhoodFaqs: Record<string, NeighborhoodFaqCopy> = {
     items: [
       {
         q: "Can we compare two Henderson villages in one afternoon from the office?",
-        a: "Yes. From the Lake Mead Blvd office we pick two contrasting villages as a 25–35 minute east run so you compare 35-year-old trees vs new rec campuses in one day.",
+        a: "Yes. From the office we pick two contrasting villages as a 25–35 minute east run so you compare 35-year-old trees vs new rec campuses in one day.",
       },
       {
         q: "What January 2026 median was published for Henderson as a city?",

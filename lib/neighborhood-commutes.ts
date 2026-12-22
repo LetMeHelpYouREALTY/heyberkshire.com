@@ -22,7 +22,7 @@ export type NeighborhoodCommuteCopy = {
 export const neighborhoodCommutes: Record<string, NeighborhoodCommuteCopy> = {
   "/neighborhoods": {
     h3: "One west-valley start, two contrasting afternoon loops",
-    body: "Comparison tours leave the Lake Mead Blvd office. Summerlin villages are typically 10–15 minutes. Green Valley is a 25–35 minute I-215 east run. We do not send you across the valley twice in one day unless the listings require it.",
+    body: "Comparison tours leave the office. Summerlin villages are typically 10–15 minutes. Green Valley is a 25–35 minute I-215 east run. We do not send you across the valley twice in one day unless the listings require it.",
     pins: [
       {
         pin: "The office",
@@ -47,7 +47,7 @@ export const neighborhoodCommutes: Record<string, NeighborhoodCommuteCopy> = {
     ],
   },
   "/neighborhoods/summerlin": {
-    h3: "Lake Mead Blvd to Pavilion Center, then Scenic Drive — not a Strip table",
+    h3: "Office to Pavilion Center, then Scenic Drive — not a Strip table",
     body: "Most Summerlin streets are 10–15 minutes from the office. We time Palo Verde High School on Pavilion Center Drive before we leave, then add Red Rock Canyon Scenic Drive on the west end of the same loop. Harry Reid International is a Charleston / 215 run from central Summerlin, previously published at about 15 miles and 20 minutes off-peak.",
     pins: [
       {
@@ -104,7 +104,7 @@ export const neighborhoodCommutes: Record<string, NeighborhoodCommuteCopy> = {
     body: "Southern Highlands is 25–35 minutes via I-15 south from the office. Once you are on I-15, the prior table put the Strip at about 8 miles / 12 minutes off-peak. Harry Reid International was 10 miles / about 15 minutes. We keep golf-course lots and ridge streets in one south-valley block.",
     pins: [
       {
-        pin: "Lake Mead Blvd office via I-15 south",
+        pin: "Office via I-15 south",
         typical: "25–35 min",
         why: "South-valley block so you are not crossing the valley twice",
       },

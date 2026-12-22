@@ -186,7 +186,7 @@ export default function GoogleBusinessPage() {
             data-leftover-band="/google-business#3"
           >
             <h2 className="text-3xl font-bold text-slate-900 mb-6 text-center">
-              Directions and Google Reviews on this URL
+              Book a call and Google Reviews on this URL
             </h2>
             <HeadingPhoto
               path="/google-business"

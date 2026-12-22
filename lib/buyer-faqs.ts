@@ -22,7 +22,7 @@ export const buyerFaqs: Record<string, BuyerFaqCopy> = {
     items: [
       {
         q: "Where does buyer-agent onboarding start before the first tour?",
-        a: "At the Lake Mead Blvd office. RealScout does matching; we sequence the drives and the offer. Call the office when pre-approval is in hand.",
+        a: "At the office. RealScout does matching; we sequence the drives and the offer. Call the office when pre-approval is in hand.",
       },
       {
         q: "What down-payment types did this page last publish for Las Vegas?",

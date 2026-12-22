@@ -94,7 +94,7 @@ export const photos = {
   },
   officeExterior: {
     src: "/images/hero/west-las-vegas-office-exterior.jpg",
-    alt: "West Las Vegas office building near W Lake Mead Blvd with visitor parking and mountain backdrop",
+    alt: "West Las Vegas office building with visitor parking and mountain backdrop",
     width: 1920,
     height: 1080,
   },

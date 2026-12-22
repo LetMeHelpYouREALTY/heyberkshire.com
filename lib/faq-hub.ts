@@ -26,14 +26,14 @@ export const faqHubCategories: FaqHubCategory[] = [
     items: [
       {
         q: "Where do I see local listing samples before I pick an agent?",
-        a: "At the Lake Mead Blvd office. Photography, remarks, and who answers the phone are shown here.",
+        a: "At the office. Photography, remarks, and who answers the phone are shown here.",
       },
       {
         q: "How long has Dr. Jan Duffy been in real estate?",
         a: "Dr. Jan Duffy has been licensed since 2008 · 35 years in Las Vegas.",
       },
       {
-        q: "Which cities does this office actually tour from Lake Mead Blvd?",
+        q: "Which cities does this office actually tour?",
         a: "Las Vegas, Henderson, North Las Vegas, and Clark County streets we can time from the office. Specialized pages exist for Summerlin, The Ridges, Skye Canyon, Southern Highlands, Green Valley, and Inspirada.",
       },
       {
