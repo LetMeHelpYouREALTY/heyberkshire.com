@@ -16,7 +16,7 @@ import {
   ctaPhone,
   officePhone,
   nap,
-  maps,
+  bookCall,
   googleReviewsUrl,
   hoursSummary,
 } from "@/lib/contact";
@@ -45,10 +45,8 @@ const contactSchema = {
     email: "homes@heyberkshire.com",
     address: {
       "@type": "PostalAddress",
-      streetAddress: "9406 W Lake Mead Blvd, Suite 100",
       addressLocality: "Las Vegas",
       addressRegion: "NV",
-      postalCode: "89134",
       addressCountry: "US",
     },
   },
@@ -141,7 +139,7 @@ export default function ContactPage() {
                       Office
                     </h3>
                     <p className="text-slate-700">
-                      Walk-ins during posted hours. Directions are below.
+                      Walk-ins during posted hours. Book a call below.
                     </p>
                   </div>
                 </div>
@@ -160,31 +158,16 @@ export default function ContactPage() {
                 </div>
               </div>
 
-              {/* Google Map Embed */}
-              <div className="rounded-sm overflow-hidden shadow-md mb-4">
-                <iframe
-                  src={maps.embedSrc}
-                  width="100%"
-                  height="300"
-                  style={{ border: 0 }}
-                  allowFullScreen
-                  loading="lazy"
-                  referrerPolicy="no-referrer-when-downgrade"
-                  title="Office Location"
-                  className="w-full"
-                />
-              </div>
-
-              {/* Map Action Buttons */}
+              {/* Action Buttons */}
               <div className="flex flex-col sm:flex-row gap-3 mb-8">
                 <a
-                  href={maps.directionsUrl}
+                  href={bookCall.url}
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="noopener"
                   className="flex-1 inline-flex items-center justify-center bg-blue-600 hover:bg-blue-700 text-white px-4 py-3 rounded-sm font-medium transition-colors min-h-[44px]"
                 >
-                  <MapPin className="h-4 w-4 mr-2" aria-hidden="true" />
-                  Get Directions
+                  <Calendar className="h-4 w-4 mr-2" aria-hidden="true" />
+                  Book a call
                 </a>
                 <a
                   href={googleReviewsUrl}

@@ -1,5 +1,5 @@
-import { Navigation, Star } from "lucide-react";
-import { maps, googleReviewsUrl } from "@/lib/contact";
+import { Calendar, Star } from "lucide-react";
+import { bookCall, googleReviewsUrl } from "@/lib/contact";
 import CtaActions from "@/components/sections/CtaActions";
 
 type PageCTAProps = {
@@ -23,13 +23,13 @@ export default function PageCTA({
         <CtaActions variant="onDark" />
         <div className="mt-4 flex flex-wrap justify-center gap-4 text-sm">
           <a
-            href={maps.directionsUrl}
+            href={bookCall.url}
             target="_blank"
-            rel="noopener noreferrer"
+            rel="noopener"
             className="inline-flex items-center text-blue-100 hover:text-white underline-offset-2 hover:underline"
           >
-            <Navigation className="h-4 w-4 mr-1" aria-hidden="true" />
-            Directions
+            <Calendar className="h-4 w-4 mr-1" aria-hidden="true" />
+            Book a call
           </a>
           <a
             href={googleReviewsUrl}

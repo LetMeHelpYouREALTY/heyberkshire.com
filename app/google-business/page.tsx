@@ -14,7 +14,7 @@ import {
   ctaPhone,
   officePhone,
   nap,
-  maps,
+  bookCall,
   googleReviewsUrl,
   hoursSummary,
   businessHours,
@@ -195,26 +195,16 @@ export default function GoogleBusinessPage() {
               priority
             />
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-6">
-              The embed, Get Directions, and View Google Reviews buttons are the
-              GBP actions.
+              Book a call or view Google Reviews below.
             </p>
-            <div className="rounded-sm overflow-hidden border border-slate-200 mb-6">
-              <iframe
-                title="Map to the Dr. Jan Duffy office in Las Vegas"
-                src={maps.embedSrc}
-                className="w-full h-72"
-                loading="lazy"
-                referrerPolicy="no-referrer-when-downgrade"
-              />
-            </div>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a
-                href={maps.directionsUrl}
+                href={bookCall.url}
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="noopener"
                 className="inline-flex items-center justify-center min-h-[44px] px-6 py-3 rounded-md bg-blue-600 text-white font-semibold hover:bg-blue-700"
               >
-                Get Directions
+                Book a call
               </a>
               <a
                 href={googleReviewsUrl}

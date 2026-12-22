@@ -1,4 +1,4 @@
-import { ctaPhone, googleReviewsUrl, maps } from "@/lib/contact";
+import { bookCall, ctaPhone, googleReviewsUrl } from "@/lib/contact";
 
 type PlaceDrive = {
   place: string;
@@ -262,12 +262,12 @@ export default function OfficeProximity({ path }: OfficeProximityProps) {
           Call Dr. Jan
         </a>
         <a
-          href={maps.directionsUrl}
+          href={bookCall.url}
           target="_blank"
-          rel="noopener noreferrer"
+          rel="noopener"
           className={linkClass}
         >
-          Directions to the office
+          Book a call
         </a>
         <a
           href={googleReviewsUrl}

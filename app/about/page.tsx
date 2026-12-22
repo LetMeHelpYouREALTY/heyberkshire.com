@@ -21,7 +21,7 @@ import ExpertQuote from "@/components/sections/ExpertQuote";
 import HeadingPhoto from "@/components/sections/HeadingPhoto";
 import LeftoverBand from "@/components/sections/LeftoverBand";
 
-import { maps, googleReviewsUrl } from "@/lib/contact";
+import { bookCall, googleReviewsUrl } from "@/lib/contact";
 import { mediaUrl, photos } from "@/lib/media";
 
 export const metadata: Metadata = pageMetadata({
@@ -56,10 +56,8 @@ const personSchema = {
     name: "Berkshire Hathaway HomeServices Nevada Properties",
     address: {
       "@type": "PostalAddress",
-      streetAddress: "9406 W Lake Mead Blvd, Suite 100",
       addressLocality: "Las Vegas",
       addressRegion: "NV",
-      postalCode: "89134",
     },
   },
   hasCredential: {
@@ -190,23 +188,14 @@ export default function AboutPage() {
                       Mon-Fri 9am-6pm, Sat 10am-4pm, Sun by appointment
                     </div>
                   </div>
-                  <div className="rounded-sm overflow-hidden mt-6 border border-slate-200">
-                    <iframe
-                      title="Map to the Dr. Jan Duffy office in Las Vegas"
-                      src={maps.embedSrc}
-                      className="w-full h-56"
-                      loading="lazy"
-                      referrerPolicy="no-referrer-when-downgrade"
-                    />
-                  </div>
                   <div className="flex flex-col sm:flex-row gap-3 mt-4">
                     <a
-                      href={maps.directionsUrl}
+                      href={bookCall.url}
                       target="_blank"
-                      rel="noopener noreferrer"
+                      rel="noopener"
                       className="inline-flex items-center justify-center min-h-[44px] px-4 py-2 rounded-md bg-blue-600 text-white font-semibold hover:bg-blue-700"
                     >
-                      Get Directions
+                      Book a call
                     </a>
                     <a
                       href={googleReviewsUrl}

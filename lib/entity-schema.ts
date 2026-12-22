@@ -11,7 +11,6 @@ import {
   brokerageOffice,
   businessHours,
   ctaPhone,
-  geo,
   nap,
   resolveSiteUrl,
 } from "./contact";
@@ -41,17 +40,17 @@ const dayOrder = [
 ] as const;
 
 function postalAddress(parts: {
-  street: string;
+  street?: string;
   city: string;
   state: string;
-  zip: string;
+  zip?: string;
 }): JsonLdNode {
   return {
     "@type": "PostalAddress",
-    streetAddress: parts.street,
+    ...(parts.street ? { streetAddress: parts.street } : {}),
     addressLocality: parts.city,
     addressRegion: parts.state,
-    postalCode: parts.zip,
+    ...(parts.zip ? { postalCode: parts.zip } : {}),
     addressCountry: "US",
   };
 }
@@ -122,16 +121,9 @@ export function buildAgentNode(): JsonLdNode {
     email: nap.email,
     priceRange: businessInfo.priceRange,
     address: postalAddress({
-      street: nap.street,
       city: nap.city,
       state: nap.state,
-      zip: nap.zip,
     }),
-    geo: {
-      "@type": "GeoCoordinates",
-      latitude: geo.latitude,
-      longitude: geo.longitude,
-    },
     openingHoursSpecification: openingHours(),
     areaServed: businessInfo.serviceAreas.map((name) => ({
       "@type": "City",

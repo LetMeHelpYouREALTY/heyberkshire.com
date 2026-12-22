@@ -1,9 +1,9 @@
-import { Phone, Navigation, Star, Clock } from "lucide-react";
+import { Phone, Calendar, Star, Clock } from "lucide-react";
 import {
   ctaPhone,
   nap,
   hoursSummary,
-  maps,
+  bookCall,
   googleReviewsUrl,
 } from "@/lib/contact";
 
@@ -31,13 +31,13 @@ export default function LocalTrustBar() {
             {ctaPhone.display}
           </a>
           <a
-            href={maps.directionsUrl}
+            href={bookCall.url}
             target="_blank"
-            rel="noopener noreferrer"
+            rel="noopener"
             className="inline-flex items-center hover:text-gold-300"
           >
-            <Navigation className="h-3.5 w-3.5 mr-1" aria-hidden="true" />
-            Directions
+            <Calendar className="h-3.5 w-3.5 mr-1" aria-hidden="true" />
+            Book a call
           </a>
           <a
             href={googleReviewsUrl}

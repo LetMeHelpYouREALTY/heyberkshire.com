@@ -8,14 +8,14 @@ import {
   Instagram,
   Linkedin,
   Youtube,
-  Navigation,
+  Calendar,
   Star,
 } from "lucide-react";
 import {
   ctaPhone,
   nap,
   businessHours,
-  maps,
+  bookCall,
   googleReviewsUrl,
   socialProfiles,
   SITE_URL,
@@ -142,16 +142,11 @@ export default function Footer() {
                   className="h-5 w-5 mr-3 text-blue-400 flex-shrink-0 mt-0.5"
                   aria-hidden="true"
                 />
-                <a
-                  href={maps.placeUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-slate-300 hover:text-white transition-colors text-sm"
-                >
-                  {nap.street}
+                <span className="text-slate-300 text-sm">
+                  Berkshire Hathaway HomeServices Nevada Properties
                   <br />
-                  {nap.city}, {nap.state} {nap.zip}
-                </a>
+                  License S.0197614.LLC
+                </span>
               </li>
               <li className="flex items-center">
                 <Phone
@@ -203,13 +198,13 @@ export default function Footer() {
                 Call Dr. Jan
               </a>
               <a
-                href={maps.directionsUrl}
+                href={bookCall.url}
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="noopener"
                 className="inline-flex items-center justify-center border border-slate-600 hover:border-white text-slate-200 px-4 py-2 rounded-md text-sm font-semibold"
               >
-                <Navigation className="h-4 w-4 mr-2" aria-hidden="true" />
-                Directions
+                <Calendar className="h-4 w-4 mr-2" aria-hidden="true" />
+                Book a call
               </a>
               <a
                 href={googleReviewsUrl}
@@ -224,15 +219,6 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="mt-10 rounded-sm overflow-hidden border border-blue-800">
-          <iframe
-            title="Map to the Dr. Jan Duffy office in Las Vegas"
-            src={maps.embedSrc}
-            className="w-full h-56"
-            loading="lazy"
-            referrerPolicy="no-referrer-when-downgrade"
-          />
-        </div>
 
         <div className="border-t border-blue-800 mt-8 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
