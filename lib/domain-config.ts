@@ -682,7 +682,7 @@ export const DOMAIN_CONFIGS: Record<string, DomainConfig> = {
     realscoutAgentId: REALSCOUT_AGENT_ID,
     ctaBadge: "Las Vegas REALTOR®",
     ctaHeadline: "Book the office, then the first two ZIP loops",
-    ctaSubheadline: "Call or text Dr. Jan. The Maps pin is this desk.",
+    ctaSubheadline: "Call or text Dr. Jan to set a time to meet.",
   },
   "opportunityzonespecialists.com": {
     domain: "opportunityzonespecialists.com",
@@ -782,7 +782,7 @@ export const DEFAULT_CONFIG: DomainConfig = {
   realscoutAgentId: REALSCOUT_AGENT_ID,
   ctaBadge: "Las Vegas REALTOR®",
   ctaHeadline: "Book the office, then the first two ZIP loops",
-  ctaSubheadline: "Call or text Dr. Jan. The Maps pin is this desk.",
+  ctaSubheadline: "Call or text Dr. Jan to set a time to meet.",
 };
 
 export function isKnownHost(hostname: string): boolean {

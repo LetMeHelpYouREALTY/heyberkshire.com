@@ -93,7 +93,7 @@ export const buyerFaqs: Record<string, BuyerFaqCopy> = {
       },
       {
         q: "Which luxury campuses do we sequence from the office vs a Henderson block?",
-        a: "West-valley: The Ridges from this office pin. Henderson luxury (MacDonald Highlands, Ascaya) is a separate east block. Strip corridor high-rises are a third loop. Silverado High School commute is a Henderson luxury check when the listing street pulls that way.",
+        a: "West-valley: The Ridges. Henderson luxury (MacDonald Highlands, Ascaya) is a separate east block. Strip corridor high-rises are a third loop. Silverado High School commute is a Henderson luxury check when the listing street pulls that way.",
       },
       {
         q: "How is this search page different from the /luxury-homes hub?",

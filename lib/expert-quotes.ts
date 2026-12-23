@@ -107,7 +107,7 @@ export const expertQuotes: Record<string, ExpertQuoteCopy> = {
       "MonteLago, the shoreline walk, and the Del Webb clubhouse are the pins. I do not add Sun City Summerlin on the same day. Measure the lake path from the listing, not the marketing aerial.",
   },
   "/": {
-    h2: "Same-day routing starts at the Maps pin, not a call center",
+    h2: "Same-day routing with Dr. Jan, not a call center",
     quote:
       "Buyer and seller appointments start at the office. Summerlin first, Henderson second, so you are not crisscrossing I-15.",
   },
@@ -117,9 +117,9 @@ export const expertQuotes: Record<string, ExpertQuoteCopy> = {
       "I do not route you through a call center. Walk in during posted hours or book Calendly. Bring pre-approval or an APN. Call the office for a Sunday window.",
   },
   "/contact": {
-    h2: "Walk-ins and Calendly showings use the same pin",
+    h2: "Calendly showings and documents",
     quote:
-      "Documents go to homes@heyberkshire.com. Do not send listing keys by unsecured email. Office NAP matches Google Business:",
+      "Documents go to homes@heyberkshire.com. Do not send listing keys by unsecured email.",
   },
   "/google-business": {
     h2: "Maps, GBP, and this page must say the same NAP",

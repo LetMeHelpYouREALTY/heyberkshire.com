@@ -26,6 +26,8 @@ const nextConfig = {
   // Redirect non-www to www
   async redirects() {
     return [
+      // This site has no Google Business Profile of its own
+      { source: "/google-business", destination: "/contact", permanent: true },
       {
         source: "/:path*",
         has: [

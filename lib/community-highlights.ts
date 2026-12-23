@@ -37,7 +37,7 @@ export const communityHighlights: Record<string, CommunityHighlightCopy> = {
     pins: [
       {
         name: "About 900 custom home sites",
-        note: "Typical list prices exceed $2 million. Photography and access are scheduled from the office — usually 15–20 minutes to the guardhouse.",
+        note: "Typical list prices exceed $2 million. Photography and access are scheduled from the office.",
       },
       {
         name: "Bear's Best Golf Club inside the plat",
@@ -145,7 +145,7 @@ export const communityHighlights: Record<string, CommunityHighlightCopy> = {
   },
   "/neighborhoods/mountains-edge": {
     h3: "Blue Diamond access and Rhodes Ranch golf — Mountains Edge pins that are not the summit trail",
-    body: "Southwest loop, 20–30 minutes via the Beltway from the GBP pin. Exploration Peak acreage is covered in the parks section. Here we pin freeway access and nearby golf so the plat is not one park caption.",
+    body: "Southwest loop. Exploration Peak acreage is covered in the parks section. Here we pin freeway access and nearby golf so the plat is not one park caption.",
     pins: [
       {
         name: "I-15 / Blue Diamond commute pin",

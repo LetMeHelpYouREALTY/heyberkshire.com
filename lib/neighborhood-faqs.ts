@@ -26,7 +26,7 @@ export const neighborhoodFaqs: Record<string, NeighborhoodFaqCopy> = {
     h2: "Which two villages should we time from the office first?",
     items: [
       {
-        q: "Which Las Vegas neighborhoods should I compare first from the office pin?",
+        q: "Which Las Vegas neighborhoods should I compare first?",
         a: "Start with commute from the office, then HOA dues and home size. Summerlin villages are typically 10–15 minutes. Green Valley is a 25–35 minute I-215 east run. January 2026 medians already published on those pages: Summerlin about $625,000, Henderson about $485,000, North Las Vegas about $385,000.",
       },
       {
@@ -60,7 +60,7 @@ export const neighborhoodFaqs: Record<string, NeighborhoodFaqCopy> = {
       },
       {
         q: "What makes a Summerlin loop different from a Henderson day?",
-        a: "Summerlin is a west-valley loop from the GBP office pin: 150+ parks, 150+ miles of trails, Palo Verde High School, and Red Rock trailheads. Henderson is a 25–35 minute I-215 east run with Green Valley High School or Coronado High School timed by street. Call the office to book one afternoon, not two slogans.",
+        a: "Summerlin is a west-valley loop: 150+ parks, 150+ miles of trails, Palo Verde High School, and Red Rock trailheads. Henderson is a 25–35 minute I-215 east run with Green Valley High School or Coronado High School timed by street. Call the office to book one afternoon, not two slogans.",
       },
     ],
   },

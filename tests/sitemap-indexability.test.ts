@@ -35,7 +35,10 @@ describe("sitemap", () => {
       const rel = file.slice("app".length, -"/page.tsx".length);
       return rel === "" ? "/" : rel;
     });
-    const indexable = fromDisk.filter((path) => !path.includes("["));
+    // /google-business 301s to /contact (next.config.js), so it is not indexable.
+    const indexable = fromDisk.filter(
+      (path) => !path.includes("[") && path !== "/google-business",
+    );
     expect(Object.keys(sitemapLastModified).sort()).toEqual(indexable.sort());
     for (const path of indexable) {
       const file = path === "/" ? "app/page.tsx" : `app${path}/page.tsx`;

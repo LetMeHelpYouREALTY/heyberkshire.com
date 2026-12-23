@@ -51,7 +51,7 @@ export const sellerFaqs: Record<string, SellerFaqCopy> = {
       },
       {
         q: "Do we list blind and then shop, or see the next street first?",
-        a: "See the next street before you price the current one, or at least the same week. Two stops from this pin on tour days.",
+        a: "See the next street before you price the current one, or at least the same week. Two stops on tour days.",
       },
       {
         q: "Which named campuses do we map if the next house is Summerlin vs Henderson?",

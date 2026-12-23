@@ -23,7 +23,7 @@ export const namedCampuses: Record<string, NamedCampusCopy> = {
     campuses: [
       {
         name: "Palo Verde High School",
-        note: "Pavilion Center Drive; west-valley tours from the GBP office pin",
+        note: "Pavilion Center Drive; west-valley tours",
       },
       {
         name: "Coronado High School",

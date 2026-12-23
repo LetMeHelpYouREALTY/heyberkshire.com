@@ -30,7 +30,7 @@ const byPath: Record<string, PlaceDrive> = {
   "/neighborhoods/centennial-hills": {
     place: "Centennial Hills",
     driveMinutes: "15–20 minutes via US-95",
-    note: "Mountain-view streets near Floyd Lamb Park are a short hop from the office pin.",
+    note: "Mountain-view streets near Floyd Lamb Park fit the same northwest loop.",
   },
   "/neighborhoods/green-valley": {
     place: "Green Valley",
@@ -99,7 +99,7 @@ const byPath: Record<string, PlaceDrive> = {
   },
   "/about": {
     place: "an in-person consult with Dr. Jan Duffy",
-    driveMinutes: "you are already at the pin",
+    driveMinutes: "in person or by phone",
     note: "Appointments are held at the office unless we meet at a listing.",
   },
   "/contact": {
@@ -108,9 +108,9 @@ const byPath: Record<string, PlaceDrive> = {
     note: "Walk-ins during posted hours are welcome; Calendly showings can start here and continue to the property.",
   },
   "/google-business": {
-    place: "the Google Business Profile address",
-    driveMinutes: "this is the Maps pin",
-    note: "Our name, address, and phone match the Google listing; call or text for a same-day reply.",
+    place: "contacting Dr. Jan Duffy",
+    driveMinutes: "by phone",
+    note: "Call or text for a same-day reply.",
   },
   "/faq": {
     place: "a live Q&A",
@@ -248,12 +248,9 @@ export default function OfficeProximity({ path }: OfficeProximityProps) {
   return (
     <aside className="max-w-4xl mx-auto mb-16 rounded-2xl border border-blue-200 bg-blue-50/60 p-6 md:p-8">
       <h2 className="text-2xl font-bold text-slate-900 mb-3">
-        Plan your drive to {row.place}
+        Plan your visit: {row.place}
       </h2>
-      <p className="text-slate-700 mb-6">
-        Typical drive from our west-valley office: {row.driveMinutes}.{" "}
-        {row.note}
-      </p>
+      <p className="text-slate-700 mb-6">{row.note}</p>
       <div className="flex flex-col sm:flex-row gap-3">
         <a
           href={ctaPhone.href}

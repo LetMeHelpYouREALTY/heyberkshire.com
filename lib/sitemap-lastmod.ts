@@ -20,7 +20,6 @@ export const sitemapLastModified: Record<string, string> = {
   "/buyers/luxury-homes-las-vegas": "2026-12-03T19:46:28+00:00",
   "/contact": "2026-12-04T14:40:23+00:00",
   "/faq": "2026-12-03T19:39:19+00:00",
-  "/google-business": "2026-12-04T14:40:23+00:00",
   "/home-valuation": "2026-12-03T19:46:28+00:00",
   "/investment-properties": "2026-12-03T19:46:28+00:00",
   "/listings": "2026-12-03T19:46:28+00:00",

@@ -112,7 +112,7 @@ export const fiftyFiveFaqs: Record<string, FiftyFiveFaqCopy> = {
     items: [
       {
         q: "Do Heritage showings start with a gate list from the office?",
-        a: "Yes. Heritage at Stonebridge is 12–18 minutes from the GBP office. We put you on the guest list from the office so arrival is not improvised.",
+        a: "Yes. We put you on the guest list from the office so arrival is not improvised.",
       },
       {
         q: "What January 2026 price and HOA range was published for Heritage at Stonebridge?",
@@ -175,7 +175,7 @@ export const fiftyFiveFaqs: Record<string, FiftyFiveFaqCopy> = {
     items: [
       {
         q: "Why is Del Webb at Lake Las Vegas an east-Henderson half day?",
-        a: "It is 35–45 minutes from the office pin. Lake-adjacent plans and Reflection Bay golf are blocked as an east-Henderson half day so you are not mixing Summerlin 55+ into the same morning.",
+        a: "Lake-adjacent plans and Reflection Bay golf are blocked as an east-Henderson half day so you are not mixing Summerlin 55+ into the same morning.",
       },
       {
         q: "What January 2026 price and HOA range was published for Del Webb at Lake Las Vegas?",

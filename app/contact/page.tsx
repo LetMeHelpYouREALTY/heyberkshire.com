@@ -105,7 +105,7 @@ export default function ContactPage() {
                       Client line — Dr. Jan answers this number
                     </p>
                     <p className="text-sm text-slate-600 mt-2">
-                      Office / Google Business:{" "}
+                      Office:{" "}
                       <a
                         href={officePhone.href}
                         className="font-semibold text-blue-600 hover:text-blue-700"

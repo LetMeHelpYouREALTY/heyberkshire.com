@@ -21,12 +21,12 @@ export type LeftoverCopy = {
 export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/": [
     {
-      h2: "Google Reviews on this homepage — open them from the Maps pin, then book the office",
-      body: "Reviews on this URL support Maps ranking for the office. Named campuses and commute minutes beat a slogan row.",
+      h2: "Call or book a call from this homepage",
+      body: "Named campuses and commute minutes beat a slogan row.",
       pins: [
         {
-          name: "Reviews on the pin",
-          note: "Write the review on the Google listing that matches this NAP.",
+          name: "Reviews",
+          note: "Read client reviews on her Realtor.com profile.",
         },
         {
           name: "Book a call",
@@ -34,7 +34,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "Two-ZIP clock",
-          note: "Summerlin 10–15 minutes. Henderson 25–35. We do not tour twelve ZIPs from a review caption.",
+          note: "Summerlin first, Henderson second. We do not tour twelve ZIPs in one day.",
         },
         {
           name: "License on the card",
@@ -43,8 +43,8 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
       ],
     },
     {
-      h2: "Call the office from this homepage — Summerlin 10–15 or Henderson 25–35 from the office",
-      body: "The Maps pin is this desk. Live MLS is RealScout. We sequence the first loop from",
+      h2: "Call the office from this homepage — Summerlin or Henderson first",
+      body: "Live MLS is RealScout. We sequence the first loop with you.",
       pins: [
         {
           name: "Buyer file",
@@ -272,7 +272,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "Las Vegas REALTOR®",
-          note: "Dr. Jan Duffy, licensed since 2008 · 35 years in Las Vegas. Showing access questions stay at this pin.",
+          note: "Dr. Jan Duffy, licensed since 2008 · 35 years in Las Vegas. Showing access questions stay with Dr. Jan.",
         },
       ],
     },
@@ -321,12 +321,12 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
       ],
     },
     {
-      h2: "Padlock on heyberkshire.com, then the office pin — phishing stays off this file",
+      h2: "Padlock on heyberkshire.com — phishing stays off this file",
       body: "Confirm the domain and HTTPS before you send documents. Email homes@heyberkshire.com. Do not change wiring from a text that is not this number.",
       pins: [
         {
           name: "Correct domain",
-          note: "heyberkshire.com with the padlock. Maps pin is",
+          note: "heyberkshire.com with the padlock.",
         },
         {
           name: "Out of scope",
@@ -450,7 +450,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
       pins: [
         {
           name: "Brokerage on the contract",
-          note: "Samples are reviewed at this pin before you sign.",
+          note: "Samples are reviewed before you sign.",
         },
         {
           name: "Referral desk",
@@ -509,7 +509,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "Shea / Pulte / Taylor Morrison",
-          note: "Trilogy, Inspirada, Cadence, Mountains Edge. One corridor per afternoon from this pin.",
+          note: "Trilogy, Inspirada, Cadence, Mountains Edge. One corridor per afternoon.",
         },
       ],
     },
@@ -726,7 +726,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "Downsize",
-          note: "List the larger home or tour Sun City Summerlin the same afternoon — 10–15 minutes from this pin.",
+          note: "List the larger home or tour Sun City Summerlin the same afternoon.",
         },
         {
           name: "Divorce or probate",
@@ -889,7 +889,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
           note: "Published January 2026 bands ~$525K to $750K+. Robert Trent Jones Jr. card 74.1 / 140.",
         },
         {
-          name: "Two stops from this pin",
+          name: "Two stops on tour days",
           note: "Current house and next ZIP share the office as the start.",
         },
         {
@@ -1602,7 +1602,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   ],
   "/contact": [
     {
-      h2: "Walk-in hours and (702) 500-1955 at the office — the Maps pin is this desk",
+      h2: "Office hours and (702) 500-1955",
       body: "Dr. Duffy Group career sales: $127M+. Book a call and Google Reviews stay on this URL.",
       pins: [
         {
@@ -1618,8 +1618,8 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
           note: "Brokerage and license are in the footer.",
         },
         {
-          name: "Hours on the GBP listing",
-          note: "Mon–Fri 9am–6pm, Sat 10am–4pm, Sunday by appointment. Walk-ins welcome during posted hours.",
+          name: "Hours",
+          note: "Mon–Fri 9am–6pm, Sat 10am–4pm, Sunday by appointment. Call or text to set a time to meet.",
         },
       ],
     },
@@ -1638,10 +1638,6 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         {
           name: "Calendly column",
           note: "Phone consult, showing, or the office meeting. Bring photo ID and target ZIPs.",
-        },
-        {
-          name: "Maps pin",
-          note: "",
         },
       ],
     },
@@ -2205,12 +2201,12 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
       ],
     },
     {
-      h2: "Google reviews on this URL — Maps ranking uses the office pin",
-      body: "Review schema and the Google Reviews link stay aligned with",
+      h2: "Client reviews for Dr. Jan Duffy",
+      body: "Read client reviews on her Realtor.com profile.",
       pins: [
         {
           name: "View Google Reviews",
-          note: "Same pin as the footer NAP. Do not use a different street.",
+          note: "The link is in the footer on every page.",
         },
         {
           name: "Dated files",
@@ -2358,10 +2354,6 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         {
           name: "Email",
           note: "homes@heyberkshire.com for documents. Do not send listing keys by unsecured email.",
-        },
-        {
-          name: "Maps pin",
-          note: "",
         },
       ],
     },

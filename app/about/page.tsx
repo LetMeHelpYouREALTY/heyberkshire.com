@@ -316,8 +316,7 @@ export default function AboutPage() {
                   One agent on your file
                 </h3>
                 <p className="text-slate-300 text-sm">
-                  Dr. Jan Duffy handles your file herself, not a slogan. The
-                  Maps pin is the office.
+                  Dr. Jan Duffy handles your file herself, not a slogan.
                 </p>
               </div>
               <div className="text-center">
@@ -383,7 +382,7 @@ export default function AboutPage() {
           {/* Client Testimonials */}
           <section className="mb-16 max-w-5xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-4 text-center">
-              Google Reviews on the office pin
+              Client reviews
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
               5.0 stars across 50 reviews on{" "}
@@ -394,15 +393,6 @@ export default function AboutPage() {
                 className="underline"
               >
                 Realtor.com
-              </a>
-              . Read and leave reviews on the{" "}
-              <a
-                href={googleReviewsUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="underline"
-              >
-                Google listing
               </a>
               .
             </p>

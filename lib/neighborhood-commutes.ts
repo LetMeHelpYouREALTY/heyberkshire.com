@@ -27,7 +27,7 @@ export const neighborhoodCommutes: Record<string, NeighborhoodCommuteCopy> = {
       {
         pin: "The office",
         typical: "Tour start",
-        why: "GBP pin and builder-registration desk before any model row",
+        why: "Builder registration before any model row",
       },
       {
         pin: "Summerlin villages",
@@ -53,7 +53,7 @@ export const neighborhoodCommutes: Record<string, NeighborhoodCommuteCopy> = {
       {
         pin: "The office",
         typical: "Tour start",
-        why: "GBP office pin; The Trails or Pueblo is the usual first stop",
+        why: "The Trails or Pueblo is the usual first stop",
       },
       {
         pin: "Palo Verde High School, Pavilion Center Dr",
@@ -136,7 +136,7 @@ export const neighborhoodCommutes: Record<string, NeighborhoodCommuteCopy> = {
       },
       {
         pin: "Skye Canyon via the 215",
-        typical: "20–25 min from the GBP pin",
+        typical: "Northwest loop",
         why: "Northwest loop; no second freeway hop to walk models and resales",
       },
       {
@@ -283,7 +283,7 @@ export const neighborhoodCommutes: Record<string, NeighborhoodCommuteCopy> = {
   },
   "/neighborhoods/mountains-edge": {
     h3: "Southwest Beltway to Exploration Peak, then Southern Highlands if needed",
-    body: "Mountains Edge is 20–30 minutes via the southwest Beltway from the GBP pin. I-215 / I-15 access: Strip about 15–20 minutes, airport about 20 minutes on the unique-interior facts. Southern Highlands is the 5 mile / about 10 minute golf comparison so southwest luxury is not mixed with Exploration Peak trails by accident.",
+    body: "I-215 / I-15 access: Strip about 15–20 minutes, airport about 20 minutes on the unique-interior facts. Southern Highlands is the 5 mile / about 10 minute golf comparison so southwest luxury is not mixed with Exploration Peak trails by accident.",
     pins: [
       {
         pin: "The office via southwest Beltway",
