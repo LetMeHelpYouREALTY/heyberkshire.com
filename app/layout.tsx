@@ -5,6 +5,7 @@ import "./globals.css";
 import { headers } from "next/headers";
 import { getDomainConfig, isKnownHost } from "@/lib/domain-config";
 import { Analytics } from "@vercel/analytics/react";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import Script from "next/script";
 import Navbar from "@/components/layouts/Navbar";
 import Footer from "@/components/layouts/Footer";
@@ -98,6 +99,7 @@ export default async function RootLayout({
         <MobileStickyCTA />
         <AIChatWidget />
         <Analytics />
+        <SpeedInsights />
         <Script
           src={realscout.scriptSrc}
           type="module"
