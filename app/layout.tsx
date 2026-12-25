@@ -18,6 +18,7 @@ import { photos } from "@/lib/media";
 import { generateWebSiteSchema, combineSchemas } from "@/lib/schema";
 import { buildSiteNodes } from "@/lib/entity-schema";
 import { realscout, nap, resolveSiteUrl } from "@/lib/contact";
+import { SpeedInsights as VercelSpeedInsights } from "@vercel/speed-insights/next";
 
 const display = Cormorant_Garamond({
   subsets: ["latin"],
@@ -116,6 +117,7 @@ export default async function RootLayout({
           window.widgetTracker("create","WT-XQHVYQWW");
           window.widgetTracker("send","pageview");
         `}</Script>
+        <VercelSpeedInsights />
       </body>
     </html>
   );
