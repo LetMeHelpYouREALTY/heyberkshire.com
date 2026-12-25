@@ -4,7 +4,7 @@ import { Cormorant_Garamond } from "next/font/google";
 import "./globals.css";
 import { headers } from "next/headers";
 import { getDomainConfig, isKnownHost } from "@/lib/domain-config";
-import { Analytics } from "@vercel/analytics/react";
+import { Analytics } from "@vercel/analytics/next";
 import Script from "next/script";
 import Navbar from "@/components/layouts/Navbar";
 import Footer from "@/components/layouts/Footer";
