@@ -80,7 +80,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "Liberty",
-          note: "Original phase near Anthem Center. Published January 2026 band starts near $350K. Confirm the week you tour.",
+          note: "Original phase near Anthem Center. Ask us for current list prices. Confirm the week you tour.",
         },
         {
           name: "Independence",
@@ -118,7 +118,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
     },
     {
       h2: "25,000+ 55+ homes, $280K–$1.2M published bands, HOA $140–$350 — packet at the office",
-      body: "January 2026 snapshot on this hub. Occupancy rules are reviewed at the office before any clubhouse. Pick one west campus or one Henderson campus.",
+      body: "Occupancy rules are reviewed at the office before any clubhouse. Pick one west campus or one Henderson campus.",
       pins: [
         {
           name: "West first",
@@ -185,24 +185,24 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
       ],
     },
     {
-      h2: "+161% since 2015, $1.45M Dec 2025 luxury median, 60% cash — dated at this desk",
+      h2: "ZIP 89135, which includes The Ridges: $1,000,000 median, 35 sold in November 2026 — dated at this desk",
       body: "Numbers on this URL are a snapshot, not a CMA for one lot. Gate lists stay off group texts.",
       pins: [
         {
-          name: "+161% since 2015",
-          note: "Cited on this page. Your street can differ. We will not invent a lot price.",
+          name: "$1,000,000 median",
+          note: "ZIP 89135, November 2026. Source: Rechat market data. Your street can differ. We will not invent a lot price.",
         },
         {
-          name: "#4 national luxury growth",
-          note: "Headline on this URL. Offer language is written at the office, not from a rank.",
+          name: "35 homes sold",
+          note: "ZIP 89135, November 2026. Source: Rechat market data. Offer language is written at the office, not from a rank.",
         },
         {
-          name: "$1.45M Dec 2025 median",
-          note: "Luxury median cited here. Ridges published bands on this site start near $1.5M.",
+          name: "45 days on market",
+          note: "Median for homes sold in ZIP 89135 in November 2026. Source: Rechat market data.",
         },
         {
-          name: "60% cash",
-          note: "Cash share cited on this page. Proof of funds is reviewed at the desk before the gate block.",
+          name: "Proof of funds",
+          note: "Valley-wide, 26.7% of November 2026 buyers paid cash (Las Vegas REALTORS®). Proof of funds is reviewed at the desk before the gate block.",
         },
       ],
     },
@@ -231,24 +231,24 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
       ],
     },
     {
-      h2: "$1.2M luxury median, 890 $1M+ listings, 45 DOM, +8.5% YoY — January 2026 on this hub",
-      body: "Snapshot on this listing-or-search URL. A Ridges CMA is not a MacDonald Highlands CMA. ",
+      h2: "ZIP 89135: $1,000,000 median, 35 sold, 320 for sale — November 2026 on this hub",
+      body: "Source: Rechat market data, November 2026. A Ridges CMA is not a MacDonald Highlands CMA. ",
       pins: [
         {
-          name: "$1.2M luxury median",
-          note: "January 2026 figure cited here. Confirm the week you list or search.",
+          name: "$1,000,000 median",
+          note: "ZIP 89135, which includes The Ridges, November 2026. Confirm the week you list or search.",
         },
         {
-          name: "+8.5% year over year",
-          note: "Cited on this page. Your gate file can differ. We will not invent a lot price.",
+          name: "35 homes sold",
+          note: "ZIP 89135, November 2026. Your gate file can differ. We will not invent a lot price.",
         },
         {
-          name: "890 active $1M+ listings",
-          note: "Inventory count on this hub. Filter square footage before you screenshot 40 cards.",
+          name: "320 homes for sale",
+          note: "Active listings in ZIP 89135, November 2026. Filter square footage before you screenshot 40 cards.",
         },
         {
           name: "45 days on market",
-          note: "Luxury average cited here. Well-priced files move faster.",
+          note: "Median for homes sold in ZIP 89135, November 2026. Well-priced files move faster.",
         },
       ],
     },
@@ -399,24 +399,24 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   ],
   "/listings": [
     {
-      h2: "Village cards with January 2026 medians — commute minutes from the office",
+      h2: "Village cards with November 2026 medians — commute minutes from the office",
       body: "This hub is inventory. Neighborhood pages hold named campuses and parks. Filter here, then call Dr. Jan. We will not tour twelve ZIPs in one afternoon.",
       pins: [
         {
-          name: "Summerlin $625K",
-          note: "10–15 minutes. 342 listings and 22 DOM on the January 2026 snapshot. Palo Verde High School commute mapped by address.",
+          name: "Summerlin $445K–$1M",
+          note: "10–15 minutes. November 2026 medians in ZIP 89134 to 89144 (Rechat market data). Palo Verde High School commute mapped by address.",
         },
         {
-          name: "Henderson $485K",
-          note: "25–35 minutes via I-215 east. Parks and rec campuses compared by acreage, not a slogan.",
+          name: "Henderson $472K",
+          note: "25–35 minutes via I-215 east. November 2026 city median (Rechat market data). Parks and rec campuses compared by acreage, not a slogan.",
         },
         {
-          name: "The Ridges $2.5M",
-          note: "15–20 minutes to the guardhouse. Gate list from the office.",
+          name: "The Ridges (ZIP 89135) $1M",
+          note: "15–20 minutes to the guardhouse. November 2026 ZIP median (Rechat market data). Gate list from the office.",
         },
         {
-          name: "North Las Vegas $385K",
-          note: "Aliante rec first. Legacy High School commute at ccsd.net/zoning. Not a Summerlin swap.",
+          name: "North Las Vegas $408K",
+          note: "November 2026 city median (Rechat market data). Aliante rec first. Legacy High School commute at ccsd.net/zoning. Not a Summerlin swap.",
         },
       ],
     },
@@ -515,7 +515,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
     },
     {
       h2: "Toll, Lennar, KB, Shea — one builder row per afternoon after the office registration",
-      body: "The card grid is a menu. Registration happens before any model. Incentives on this page are January 2026 — confirm the week you tour.",
+      body: "The card grid is a menu. Registration happens before any model. Builder incentives change often — confirm the week you tour.",
       pins: [
         {
           name: "Northwest rows",
@@ -563,7 +563,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
       pins: [
         {
           name: "Closing-cost and rate credits",
-          note: "January 2026 examples on this page include sub-5% buydowns and 6% closing credits. Confirm the week you register.",
+          note: "Builder offers change month to month. Ask us for the current offer before you register.",
         },
         {
           name: "Design-studio dollars",
@@ -790,7 +790,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
       pins: [
         {
           name: "Sun City Summerlin",
-          note: "Four rec campuses. Published January 2026 band often $375K–$650K. Confirm the week you tour.",
+          note: "Four rec campuses. Confirm the week you tour.",
         },
         {
           name: "Sun City Anthem",
@@ -886,7 +886,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "Inspirada to Southern Highlands",
-          note: "Published January 2026 bands ~$525K to $750K+. Robert Trent Jones Jr. card 74.1 / 140.",
+          note: "Robert Trent Jones Jr. card 74.1 / 140.",
         },
         {
           name: "Two stops on tour days",
@@ -1305,24 +1305,24 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   ],
   "/market-report": [
     {
-      h2: "January 2026 area medians — then a CMA on YOUR APN at the office",
-      body: "Las Vegas valley, November 2026 (Las Vegas REALTORS®): $476,000 median, 7,753 single-family homes for sale, nearly a 7-month supply. The area cards below are January 2026 figures and are not a substitute for one address.",
+      h2: "November 2026 area medians — then a CMA on YOUR APN at the office",
+      body: "Las Vegas valley, November 2026 (Las Vegas REALTORS®): $476,000 median, 7,753 single-family homes for sale, nearly a 7-month supply. The area cards below are November 2026 Rechat market data and are not a substitute for one address.",
       pins: [
         {
-          name: "Summerlin $625K",
-          note: "22 DOM on the January 2026 snapshot. 10–15 minutes from the office.",
+          name: "ZIP 89135 $1,000,000",
+          note: "Summerlin South, 35 sold, 45 days on market, November 2026 (Rechat). 10–15 minutes from the office.",
         },
         {
-          name: "Henderson $485K",
-          note: "24 DOM. 25–35 minutes via I-215 east.",
+          name: "Henderson $472,375",
+          note: "238 sold, 37 days on market, November 2026 (Rechat). 25–35 minutes via I-215 east.",
         },
         {
-          name: "North Las Vegas $385K",
-          note: "32 DOM. Aliante rec first. Not a Summerlin swap.",
+          name: "North Las Vegas $408,000",
+          note: "133 sold, 35 days on market, November 2026 (Rechat). Aliante rec first. Not a Summerlin swap.",
         },
         {
-          name: "$1M+ $1.2M median",
-          note: "45 DOM. Gate lists from the office. Confirm the week you tour.",
+          name: "$1M+ streets",
+          note: "Ask us for recent sales above $1 million. Gate lists from the office. Confirm the week you tour.",
         },
       ],
     },
@@ -1361,11 +1361,11 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
           note: "Nevada line item. HOA and property tax still apply. Run the sheet at the desk.",
         },
         {
-          name: "North Las Vegas ~$385K",
-          note: "Published January 2026 average on this page. Confirm rent comps the week you tour.",
+          name: "North Las Vegas $408K",
+          note: "November 2026 city median (Rechat market data). Confirm rent comps the week you tour.",
         },
         {
-          name: "Henderson ~$485K",
+          name: "Henderson $472K",
           note: "Separate east clock. HOA rental caps kill deals — packet first.",
         },
         {
@@ -1375,16 +1375,16 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
       ],
     },
     {
-      h2: "January 2026 published bands: NLV $385K, Henderson $485K — cap rates at the office",
-      body: "Table figures on this page are averages, not your deal. Confirm rent comps the week you tour.",
+      h2: "November 2026 medians: NLV $408K, Henderson $472K — cap rates at the office",
+      body: "Table figures on this page are November 2026 medians (Rechat market data), not your deal. Confirm rent comps the week you tour.",
       pins: [
         {
           name: "North Las Vegas",
-          note: "Published ~$385K on this page. Aliante rec first if that is the brief.",
+          note: "November 2026 median $408,000 (Rechat). Aliante rec first if that is the brief.",
         },
         {
           name: "Henderson",
-          note: "Published ~$485K. HOA rental caps in the packet before the east clock.",
+          note: "November 2026 median $472,375 (Rechat). HOA rental caps in the packet before the east clock.",
         },
         {
           name: "Southwest cluster",
@@ -1467,11 +1467,11 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
       body: "Do not tour twelve ZIPs the day you land. Occupancy and rental packets at the office first.",
       pins: [
         {
-          name: "NLV ~$385K",
-          note: "Published January 2026 average on this page. Confirm rents that week.",
+          name: "NLV $408K",
+          note: "November 2026 city median (Rechat market data). Confirm rents that week.",
         },
         {
-          name: "Henderson ~$485K",
+          name: "Henderson $472K",
           note: "25–35 minutes via I-215 east. Separate clock.",
         },
         {
@@ -1579,7 +1579,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
     },
     {
       h2: "$1,800 rent vs $1,900 PITI on a $400K / 3.5% FHA file — run the sheet at the office",
-      body: "Figures on this page are a worked example, not your payment. Rate cited here: 6.5%. 2026 FHA limit: $498,257. Lender letter before the first showing.",
+      body: "Figures on this page are a worked example, not your payment. 2026 FHA limit: $498,257. Lender letter before the first showing.",
       pins: [
         {
           name: "Rent column",
@@ -1645,7 +1645,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/market-insights": [
     {
       h2: "37% California in-migration, 0% NV state income tax, $1B+ data-center spend — apply at the office",
-      body: "Figures on this page are January 2026 snapshots. They are not a CMA for your APN. We apply them at the office, then drive one ZIP.",
+      body: "Figures on this page are not a CMA for your APN. We apply them at the office, then drive one ZIP.",
       pins: [
         {
           name: "37% California buyers",
@@ -1733,8 +1733,8 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
       ],
     },
     {
-      h2: "Henderson Inspirada, Summerlin Ridges, Aliante rec, Mountains Edge trails — January 2026 ZIP notes",
-      body: "Outlook copy on this page is a snapshot. Appreciation ranges are not a CMA. Named villages and commute minutes beat a caption.",
+      h2: "Henderson Inspirada, Summerlin Ridges, Aliante rec, Mountains Edge trails — ZIP notes",
+      body: "Outlook copy on this page is a snapshot. Price trends are not a CMA. Named villages and commute minutes beat a caption.",
       pins: [
         {
           name: "Henderson",
@@ -1772,71 +1772,71 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "Listing CMA",
-          note: "Overpriced files sit. Correctly priced files on this page are cited under 30 DOM. Bring the APN.",
+          note: "Overpriced files sit. Correctly priced files sell first. Bring the APN.",
         },
       ],
     },
   ],
   "/market-update": [
     {
-      h2: "$452,500 median, 847 sales, 4,892 listings, 26 DOM, 98.2% list-to-sale — not your street CMA",
-      body: "This week's snapshot on this URL. Week deltas cited here: median +1.2%, sales +8.3%, listings -2.1%, DOM -2 days, list-to-sale +0.4%. We will not price your house from a metro headline.",
+      h2: "$476,000 median, 1,602 sold, 7,753 without offers — Las Vegas Valley, November 2026",
+      body: "Las Vegas Valley, November 2026 · Source: Las Vegas REALTORS®. The single-family median was down 2.7% from a year earlier. We will not price your house from a metro headline.",
       pins: [
         {
-          name: "$452,500 median",
-          note: "Dated week of January 20, 2026. November 2026 valley figures are on /market-report.",
+          name: "$476,000 median",
+          note: "Single-family, down 2.7% from a year earlier. Condos and townhomes: $263,500, down 13.3%.",
         },
         {
-          name: "847 homes sold",
-          note: "+8.3% vs last week on this page. Volume is not your offer strategy.",
+          name: "1,602 homes sold",
+          note: "Single-family sales in November 2026. 26.7% of buyers paid cash. Volume is not your offer strategy.",
         },
         {
-          name: "4,892 active listings",
-          note: "-2.1% vs last week. Inventory still needs your ZIP filter.",
+          name: "7,753 without offers",
+          note: "Single-family homes without offers, up 10.2% from a year earlier. 2,779 condos and townhomes, up 6.4%. Inventory still needs your ZIP filter.",
         },
         {
-          name: "26 DOM / 98.2% list-to-sale",
-          note: "Urgency and close-to-ask are dated. Bring the APN to",
+          name: "Nearly a 7-month supply",
+          note: "Five months a year earlier. 69.2% of homes and 59.8% of condos sold within 60 days. Bring the APN to",
         },
       ],
     },
     {
-      h2: "Ridges 8,400 sq ft custom closed at $4.2M in 12 days — one Summerlin gate file",
-      body: "6 bed, 7 bath, 8,400 sq ft. Cited at 97% of ask vs a luxury-segment 67-day average on this page. Gate lists stay off group texts. Call Dr. Jan from the office.",
+      h2: "ZIP 89135, which includes The Ridges: $1,000,000 median in November 2026 — one Summerlin gate file",
+      body: "35 homes sold and 320 for sale in ZIP 89135 in November 2026. Source: Rechat market data. Gate lists stay off group texts. Call Dr. Jan from the office.",
       pins: [
         {
           name: "The Ridges",
           note: "15–20 minutes to the guardhouse from the office. Confirm the list that morning.",
         },
         {
-          name: "8,400 sq ft",
-          note: "Square footage and bath count are the listing facts. Views vary by lot — measure from the file.",
+          name: "320 homes for sale",
+          note: "Active listings in ZIP 89135, November 2026. Views vary by lot — measure from the file.",
         },
         {
-          name: "12 days on market",
-          note: "Below the luxury average cited here. Not a promise for the next Ridges listing.",
+          name: "45 days on market",
+          note: "Median for homes sold in ZIP 89135, November 2026. Not a promise for the next Ridges listing.",
         },
         {
           name: "California inbound demand",
-          note: "Named on this page as a luxury driver. Your buyer still needs a letter.",
+          note: "Buyers moving from California still need a letter. Your buyer still needs a letter.",
         },
       ],
     },
     {
-      h2: "26 DOM and 98.2% close-to-ask — write the offer or list price at the office",
-      body: "This week's story on this URL: modest +1.2% prices, +8.3% volume, -2.1% inventory. A metro balance is not a CMA. Bring the address.",
+      h2: "69.2% sold within 60 days, 26.7% cash — write the offer or list price at the office",
+      body: "Las Vegas Valley, November 2026 · Source: Las Vegas REALTORS®. 59.8% of condos and townhomes sold within 60 days. A metro balance is not a CMA. Bring the address.",
       pins: [
         {
           name: "Buyer clock",
-          note: "26-day average DOM. Lender letter before the first showing.",
+          note: "Nearly a 7-month supply gives buyers more room to negotiate. Lender letter before the first showing.",
         },
         {
           name: "Seller clock",
           note: "Near-ask closes when priced to comps. Overpricing costs days.",
         },
         {
-          name: "Spring inventory",
-          note: "If listings keep falling while sales hold, competition can tighten. Dated — re-check the week you list.",
+          name: "Inventory",
+          note: "Homes without offers were up 10.2% from a year earlier. Re-check the week you list.",
         },
         {
           name: "Paperwork",
@@ -1845,8 +1845,8 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
       ],
     },
     {
-      h2: "Pre-approval on a 26-day clock, or list before spring inventory — pick the file type",
-      body: "Buyers: letter, then two ZIPs. Sellers: comps at the desk, then photos. 98.2% list-to-sale on this page means deep discounts are uncommon this week.",
+      h2: "Pre-approval first, or list priced to comps — pick the file type",
+      body: "Buyers: letter, then two ZIPs. Sellers: comps at the desk, then photos. With nearly a 7-month supply valley-wide in November 2026, buyers have more room to negotiate (Las Vegas REALTORS®).",
       pins: [
         {
           name: "Get the letter",
@@ -1854,7 +1854,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "Price to comps",
-          note: "Homes priced to the CMA are the ones hitting 26 DOM. We will not invent your number.",
+          note: "Homes priced to the CMA are the ones that sell first. We will not invent your number.",
         },
         {
           name: "Photos and HOA packet",
@@ -1862,29 +1862,29 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "Do not wait for a slogan season",
-          note: "January/February inventory on this page can be thinner. Confirm the week you act.",
+          note: "Inventory changes month to month. Confirm the week you act.",
         },
       ],
     },
     {
-      h2: "Summerlin $628K / 21 DOM vs Henderson $487,500 / 23 DOM vs Mountains Edge $478K / 26 DOM",
-      body: "Area rows on this page are this week's snapshot. Central Las Vegas is cited at $425,000. Two clocks from the office — not twelve ZIPs.",
+      h2: "ZIP 89135 $1M vs Henderson $472,375 vs ZIP 89178 $469,750 — November 2026",
+      body: "Source: Rechat market data, November 2026. ZIP codes do not match neighborhood lines exactly. Two clocks from the office — not twelve ZIPs.",
       pins: [
         {
-          name: "Summerlin $628,000",
-          note: "142 sold, 21 DOM this week on this page. 10–15 minutes from the office.",
+          name: "ZIP 89135 $1,000,000",
+          note: "Summerlin South. 35 sold, 45 days on market. 10–15 minutes from the office.",
         },
         {
-          name: "Henderson $487,500",
-          note: "198 sold, 23 DOM. 25–35 minutes. Separate east afternoon.",
+          name: "Henderson $472,375",
+          note: "238 sold, 37 days on market, down 6.5% from a year earlier. 25–35 minutes. Separate east afternoon.",
         },
         {
-          name: "Central Las Vegas $425,000",
-          note: "Cited on this table. Confirm ZIP before you treat it as a Summerlin substitute.",
+          name: "North Las Vegas $408,000",
+          note: "133 sold, 35 days on market, down 4.0% from a year earlier.",
         },
         {
-          name: "Mountains Edge $478,000",
-          note: "64 sold, 26 DOM. Southwest clock. Square footage vs new-construction after registration.",
+          name: "ZIP 89178 $469,750",
+          note: "Includes Mountains Edge. 23 sold, 37 days on market. Southwest clock. Square footage vs new-construction after registration.",
         },
       ],
     },
@@ -1938,7 +1938,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/neighborhoods/the-ridges": [
     {
       h2: "900 homesites on 793 acres — Bear's Best, Falcon Ridge, Azure, Talon Ridge from the office",
-      body: "Gate lists are confirmed at the office before the 15–20 minute drive. January 2026 on this page: $2.5M median, 67 DOM, 42 listings. Architectural guidelines vary by village — compare lot elevation and golf access at the desk.",
+      body: "Gate lists are confirmed at the office before the 15–20 minute drive. ZIP 89135, which includes The Ridges, had a $1,000,000 median and 35 sales in November 2026 (Rechat market data). Architectural guidelines vary by village — compare lot elevation and golf access at the desk.",
       pins: [
         {
           name: "Bear's Best",
@@ -1961,7 +1961,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   ],
   "/neighborhoods/summerlin": [
     {
-      h2: "$625K median, 22 DOM, 342 listings, +6.8% YoY — Downtown Summerlin vs Red Rock from the office",
+      h2: "Downtown Summerlin vs Red Rock from the office",
       body: "The snapshot on this URL is not a CMA for your street. Palo Verde High School commute minutes by address at the office. 10–15 minute west-valley clock.",
       pins: [
         {
@@ -1985,7 +1985,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   ],
   "/neighborhoods/southern-highlands": [
     {
-      h2: "$750K median, 35 DOM, 156 listings, +7.2% YoY — I-15 south golf-and-ridge from the office",
+      h2: "I-15 south golf-and-ridge from the office",
       body: "Southern Highlands is 25–35 minutes via I-15 south from the office. Robert Trent Jones Jr. scorecard 74.1 / 140 is on this page — HOA and golf membership rules are confirmed the week you tour.",
       pins: [
         {
@@ -2009,7 +2009,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   ],
   "/neighborhoods/skye-canyon": [
     {
-      h2: "$550K median, 21 DOM, 124 listings — Skye Center then Floyd Lamb after the office registration",
+      h2: "Skye Center then Floyd Lamb after the office registration",
       body: "Builder registration happens at the office before any northwest model row. Then Skye Center, splash pad, and Floyd Lamb Park sit on a 20–25 minute 215 clock.",
       pins: [
         {
@@ -2033,7 +2033,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   ],
   "/neighborhoods/centennial-hills": [
     {
-      h2: "$495K median, 25 DOM, 203 listings — Arbor View High School commute from the office",
+      h2: "Arbor View High School commute from the office",
       body: "Centennial Hills is 15–20 minutes via US-95 from the office. Mountain-view lots near Centennial Hills Park vs closer-in streets toward the hospital campus — compare square footage, not a slogan.",
       pins: [
         {
@@ -2057,7 +2057,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   ],
   "/neighborhoods/green-valley": [
     {
-      h2: "$520K median, 26 DOM, 187 listings — 1988 canopy and The District from the office",
+      h2: "1988 canopy and The District from the office",
       body: "Green Valley is 25–35 minutes via I-215 east from the office. Founded in 1988: 35-year street trees and larger lots than most newer Henderson villages. The District is the tour midpoint.",
       pins: [
         {
@@ -2081,7 +2081,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   ],
   "/neighborhoods/henderson": [
     {
-      h2: "$485K median, 24 DOM, 1,280 listings — two Henderson villages per afternoon from the office",
+      h2: "two Henderson villages per afternoon from the office",
       body: "Green Valley, Anthem, Inspirada, Water Street, and Lake Las Vegas are not interchangeable. From the office we pick two contrasting villages on a 25–35 minute east run.",
       pins: [
         {
@@ -2106,7 +2106,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   ],
   "/neighborhoods/inspirada": [
     {
-      h2: "$525K median, 23 DOM, 98 listings — Town Center rec on a 2,000-acre Henderson plat from the office",
+      h2: "Town Center rec on a 2,000-acre Henderson plat from the office",
       body: "Inspirada is 30–40 minutes from the office. Tours hit the central park, amenity center, and zero-entry pool in one south Henderson run. Builder registration still starts at this desk.",
       pins: [
         {
@@ -2130,7 +2130,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   ],
   "/neighborhoods/north-las-vegas": [
     {
-      h2: "$385K median, 32 DOM, 892 listings — Aliante rec vs Craig Road from the office",
+      h2: "Aliante rec vs Craig Road from the office",
       body: "North Las Vegas is 20–25 minutes via US-95 / I-15 from the office. Aliante recreation, Craig Road employment corridors, and new-construction villages are sequenced together — not mixed with a Henderson afternoon.",
       pins: [
         {
@@ -2154,7 +2154,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   ],
   "/neighborhoods/mountains-edge": [
     {
-      h2: "$475K median, 27 DOM, 234 listings — Exploration Peak then I-15/Blue Diamond from the office",
+      h2: "Exploration Peak then I-15/Blue Diamond from the office",
       body: "Mountains Edge is 20–30 minutes via the southwest Beltway from the office. Trailheads at Exploration Peak and tile-roof resale streets fit a single southwest loop. Strip about 15–20 minutes; Harry Reid International (LAS) about 20 minutes.",
       pins: [
         {
@@ -2275,11 +2275,11 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
       pins: [
         {
           name: "Summerlin",
-          note: "10–15 minutes. Downtown Summerlin retail, 150+ parks, Red Rock Canyon. Median cited here $726K.",
+          note: "10–15 minutes. Downtown Summerlin retail, 150+ parks, Red Rock Canyon. ZIP 89135 median $1,000,000 in November 2026 (Rechat).",
         },
         {
           name: "Henderson / Inspirada",
-          note: "25–35 minutes. 2,000-acre Inspirada campus and named rec. Median cited here $530K.",
+          note: "25–35 minutes. 2,000-acre Inspirada campus and named rec. ZIP 89044 median $478,250 in November 2026 (Rechat).",
         },
         {
           name: "The Ridges",

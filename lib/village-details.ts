@@ -20,7 +20,7 @@ export const villageDetails: Record<string, VillageDetailCopy[]> = {
   "/neighborhoods/the-ridges": [
     {
       h3: "Bear's Best, Falcon Ridge, Azure, Talon Ridge, Silver Ridge, Eagle Hills",
-      body: "Six named villages sit on the Ridges gate sheet. We confirm which village is on the appointment before we leave the office. List prices on this page are January 2026 bands, not a live quote.",
+      body: "Six named villages sit on the Ridges gate sheet. We confirm which village is on the appointment before we leave the office. List prices on this page are rough past ranges, not a live quote.",
       pins: [
         {
           name: "Bear's Best",
@@ -76,7 +76,7 @@ export const villageDetails: Record<string, VillageDetailCopy[]> = {
   "/neighborhoods/skye-canyon": [
     {
       h3: "Toll, Woodside, Shea vs Lennar, KB, Century — two Skye Canyon registration clocks",
-      body: "Builder registration happens at the office first. Premium rows and value rows are not the same model visit. Prices below are January 2026 bands on this page — confirm the week you tour.",
+      body: "Builder registration happens at the office first. Premium rows and value rows are not the same model visit. Prices below are rough past ranges, not current quotes — confirm the week you tour.",
       pins: [
         {
           name: "Toll Brothers",
@@ -108,7 +108,7 @@ export const villageDetails: Record<string, VillageDetailCopy[]> = {
   "/neighborhoods/inspirada": [
     {
       h3: "Toll and Beazer vs Lennar, Woodside, Richmond, Century — one south Henderson registration",
-      body: "Inspirada builder rows wrap the 2,000-acre rec campus. Register at the office before walking models. Bands below are January 2026 figures on this page.",
+      body: "Inspirada builder rows wrap the 2,000-acre rec campus. Register at the office before walking models. Bands below are rough past ranges, not current quotes.",
       pins: [
         {
           name: "Toll Brothers",
@@ -202,7 +202,7 @@ export const villageDetails: Record<string, VillageDetailCopy[]> = {
     },
     {
       h3: "Aliante, Tule Springs, Valley Vista, Camino Al Norte — four north builder plats",
-      body: "New rows are not interchangeable with Aliante golf lots. Register at the office. Bands below are January 2026 figures on this page — confirm live list prices.",
+      body: "New rows are not interchangeable with Aliante golf lots. Register at the office. Bands below are rough past ranges, not current quotes — confirm live list prices.",
       pins: [
         {
           name: "Aliante",

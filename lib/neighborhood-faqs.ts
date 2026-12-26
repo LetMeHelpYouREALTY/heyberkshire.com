@@ -27,7 +27,7 @@ export const neighborhoodFaqs: Record<string, NeighborhoodFaqCopy> = {
     items: [
       {
         q: "Which Las Vegas neighborhoods should I compare first?",
-        a: "Start with commute from the office, then HOA dues and home size. Summerlin villages are typically 10–15 minutes. Green Valley is a 25–35 minute I-215 east run. January 2026 medians already published on those pages: Summerlin about $625,000, Henderson about $485,000, North Las Vegas about $385,000.",
+        a: "Start with commute from the office, then HOA dues and home size. Summerlin villages are typically 10–15 minutes. Green Valley is a 25–35 minute I-215 east run. November 2026 medians (Rechat market data): City of Henderson $472,375, City of North Las Vegas $408,000, ZIP 89135 in Summerlin $1,000,000.",
       },
       {
         q: "Can Dr. Jan Duffy tour more than one village in a day?",
@@ -51,12 +51,12 @@ export const neighborhoodFaqs: Record<string, NeighborhoodFaqCopy> = {
         a: "Most Summerlin streets are 10–15 minutes from the office. We typically start in The Trails or Pueblo, time Palo Verde High School on Pavilion Center Drive, then add Red Rock Canyon Scenic Drive on the west end of the same loop.",
       },
       {
-        q: "What January 2026 median was published for Summerlin on this page?",
-        a: "As of January 2026, the median home price in Summerlin is $625,000, representing a 6.8% increase year-over-year. Listings in The Ridges and other guard-gated villages can exceed $2 million. Confirm live MLS with Dr. Jan before an offer.",
+        q: "What did homes sell for in Summerlin in November 2026?",
+        a: "In November 2026, the median sale price was $444,944 in ZIP 89134 (Summerlin North), $1,000,000 in ZIP 89135 (Summerlin South), $730,000 in ZIP 89138 (Summerlin West) and $785,000 in ZIP 89144. Source: Rechat market data, November 2026. The Summerlin boundary does not match these ZIP codes exactly, so ask us for recent sales in the village you want.",
       },
       {
-        q: "How many days on market did this page last publish for Summerlin?",
-        a: "Summerlin homes averaged 22 days on market on the January 2026 snapshot published on this page. Well-priced homes in villages we tour from the office often receive multiple offers within the first week.",
+        q: "How long did Summerlin homes take to sell in November 2026?",
+        a: "In November 2026, the median days on market for homes sold was 45 in ZIP 89134, 45 in ZIP 89135, 42 in ZIP 89138 and 47 in ZIP 89144. Source: Rechat market data, November 2026.",
       },
       {
         q: "What makes a Summerlin loop different from a Henderson day?",
@@ -72,8 +72,8 @@ export const neighborhoodFaqs: Record<string, NeighborhoodFaqCopy> = {
         a: "Both. Gate lists and off-market windows are confirmed at the office. The drive to the guardhouse is typically 15–20 minutes. We do not text estate addresses on unsecured threads.",
       },
       {
-        q: "What January 2026 median was published for The Ridges?",
-        a: "As of January 2026, The Ridges median home price is $2.5 million. Properties range from $1.5 million for smaller homes to over $15 million for custom estates with Strip and Red Rock views. Confirm live MLS before you tour.",
+        q: "What did homes sell for in The Ridges in November 2026?",
+        a: "The Ridges is inside ZIP 89135, where the median sale price was $1,000,000 in November 2026, with 35 homes sold across the whole ZIP code. Source: Rechat market data, November 2026. Ask us for recent sales inside The Ridges itself.",
       },
       {
         q: "How many home sites and villages are on a Ridges showing sheet?",
@@ -93,8 +93,8 @@ export const neighborhoodFaqs: Record<string, NeighborhoodFaqCopy> = {
         a: "The office run is 25–35 minutes via I-15 south from the office. Once you are on I-15, Harry Reid International was previously published at about 10 miles / 15 minutes off-peak. The Strip was about 8 miles / 12 minutes off-peak. Call Dr. Jan to keep golf and ridge streets in one south-valley block.",
       },
       {
-        q: "What January 2026 median was published for Southern Highlands?",
-        a: "As of January 2026, Southern Highlands' median home price is $750,000, up 7.2% year-over-year. Prices range from $500,000 for non-gated homes to over $3 million in guard-gated sections. Confirm live MLS with Dr. Jan Duffy.",
+        q: "What did homes sell for in Southern Highlands in November 2026?",
+        a: "Southern Highlands is inside ZIP 89141, where the median sale price was $497,450 in November 2026, with 26 homes sold across the whole ZIP code. Source: Rechat market data, November 2026. Ask us for recent sales inside Southern Highlands itself.",
       },
       {
         q: "Do we tour the golf clubhouse and ridge lots the same afternoon?",
@@ -114,8 +114,8 @@ export const neighborhoodFaqs: Record<string, NeighborhoodFaqCopy> = {
         a: "Yes. Builder registration happens at the office first. The 215 northwest run is typically 20–25 minutes. Then we walk model rows and adjacent resales without a second freeway hop.",
       },
       {
-        q: "What January 2026 median was published for Skye Canyon?",
-        a: "As of January 2026, Skye Canyon's median home price is $550,000, up 5.5% year-over-year. New construction ranges from $450,000 to $800,000, with resales across other price points. Confirm live MLS before a model visit.",
+        q: "What did homes sell for in Skye Canyon in November 2026?",
+        a: "Skye Canyon is inside ZIP 89166, where the median sale price was $532,000 in November 2026, with 30 homes sold across the whole ZIP code. Source: Rechat market data, November 2026. Ask us for recent sales inside Skye Canyon itself.",
       },
       {
         q: "What is Skye Center, and how close is Floyd Lamb Park?",
@@ -135,8 +135,8 @@ export const neighborhoodFaqs: Record<string, NeighborhoodFaqCopy> = {
         a: "US-95 from the office is typically 15–20 minutes. We compare mountain-view lots near Centennial Hills Park with closer-in streets toward the hospital campus, then map Arbor View High School by address.",
       },
       {
-        q: "What January 2026 median was published for Centennial Hills?",
-        a: "As of January 2026, Centennial Hills' median home price is $495,000, up 4.8% year-over-year. Prices range from $380,000 for smaller homes to over $900,000 for larger properties with mountain views. Confirm live MLS.",
+        q: "What did homes sell for in Centennial Hills in November 2026?",
+        a: "Centennial Hills is inside ZIP 89149, where the median sale price was $564,888 in November 2026, with 37 homes sold across the whole ZIP code. Source: Rechat market data, November 2026. Ask us for recent sales inside Centennial Hills itself.",
       },
       {
         q: "What retail sits on the same loop as Centennial Hills Park?",
@@ -156,8 +156,8 @@ export const neighborhoodFaqs: Record<string, NeighborhoodFaqCopy> = {
         a: "Either. The office run is 25–35 minutes via I-215 east from the office. The District at Green Valley Ranch is the practical midpoint for listing tours. Call Dr. Jan and we will pick the start that saves a freeway hop.",
       },
       {
-        q: "What January 2026 median and days on market were published for Green Valley?",
-        a: "As of January 2026, Green Valley's median home price is $520,000, with 4.8% appreciation year-over-year. Homes averaged 26 days on market. Prices range from about $400,000 to over $1.2 million. Confirm live MLS.",
+        q: "What did homes sell for in Green Valley in November 2026?",
+        a: "Green Valley is inside ZIP 89014, where the median sale price was $400,000 in November 2026, with 27 homes sold across the whole ZIP code and a median of 28 days on market. Source: Rechat market data, November 2026. Ask us for recent sales inside Green Valley itself.",
       },
       {
         q: "What can newer Henderson villages not copy from Green Valley?",
@@ -177,8 +177,8 @@ export const neighborhoodFaqs: Record<string, NeighborhoodFaqCopy> = {
         a: "Yes. From the office we pick two contrasting villages as a 25–35 minute east run so you compare 35-year-old trees vs new rec campuses in one day.",
       },
       {
-        q: "What January 2026 median was published for Henderson as a city?",
-        a: "As of January 2026, Henderson's median home price is $485,000, up 5.1% from last year. Prices range from $350,000 for condos to over $2 million in MacDonald Highlands. Village-level inventory is tighter than a city median — confirm live MLS.",
+        q: "What did homes sell for in Henderson in November 2026?",
+        a: "In November 2026, the median sale price in the City of Henderson was $472,375, down 6.5% from a year earlier, with 238 homes sold. Source: Rechat market data, November 2026. Prices vary widely by village, so ask us for recent sales on the streets you want.",
       },
       {
         q: "Which Henderson villages do you actually sequence?",
@@ -198,8 +198,8 @@ export const neighborhoodFaqs: Record<string, NeighborhoodFaqCopy> = {
         a: "Yes. Inspirada is 30–40 minutes from the office. Green Valley was previously about 5 miles / 10 minutes from Inspirada streets. Tours hit the central park and amenity campus, then The District if you want 35-year-old trees the same afternoon.",
       },
       {
-        q: "What January 2026 median was published for Inspirada?",
-        a: "As of January 2026, Inspirada's median home price is $525,000, up 5.0% year-over-year. New construction ranges from $450,000 to $750,000, with resales and mature-tree yards as alternatives. Confirm live MLS.",
+        q: "What did homes sell for in Inspirada in November 2026?",
+        a: "Inspirada is inside ZIP 89044, where the median sale price was $478,250 in November 2026, with 28 homes sold across the whole ZIP code. Source: Rechat market data, November 2026. Ask us for recent sales inside Inspirada itself.",
       },
       {
         q: "What is on the Inspirada amenity campus besides the pools?",
@@ -219,8 +219,8 @@ export const neighborhoodFaqs: Record<string, NeighborhoodFaqCopy> = {
         a: "Yes. North Las Vegas is 20–25 minutes via US-95 / I-15 from the office. Aliante recreation is the north anchor; Craig Road employment corridors and new-construction villages are sequenced on the same tour.",
       },
       {
-        q: "What January 2026 median was published for North Las Vegas?",
-        a: "As of January 2026, North Las Vegas' median home price is $385,000. Newer product often lists from the $320,000s, with new construction commonly $380,000 to $550,000 on this page. Confirm live MLS. Rental-yield figures on older copy are not a live cap-rate quote.",
+        q: "What did homes sell for in North Las Vegas in November 2026?",
+        a: "In November 2026, the median sale price in the City of North Las Vegas was $408,000, down 4.0% from a year earlier, with 133 homes sold. Source: Rechat market data, November 2026. Ask us for recent sales on the streets you want.",
       },
       {
         q: "Which builders and villages are on a north-tour showing sheet?",
@@ -240,8 +240,8 @@ export const neighborhoodFaqs: Record<string, NeighborhoodFaqCopy> = {
         a: "The office first (20–30 minutes via the southwest Beltway), then Exploration Peak Park as the trailhead pin on the same showing block. Southern Highlands Golf Club is about 5 miles / 10 minutes if you want a southwest golf comparison the same day.",
       },
       {
-        q: "What January 2026 median was published for Mountains Edge?",
-        a: "As of January 2026, Mountains Edge's median home price is $475,000, up 4.5% year-over-year. Prices range from $380,000 for smaller homes to over $750,000 for larger properties with mountain and Strip views. Confirm live MLS.",
+        q: "What did homes sell for in Mountains Edge in November 2026?",
+        a: "Mountains Edge is inside ZIP 89178, where the median sale price was $469,750 in November 2026, with 23 homes sold across the whole ZIP code. Source: Rechat market data, November 2026. Ask us for recent sales inside Mountains Edge itself.",
       },
       {
         q: "What are the published Strip and Harry Reid times from Mountains Edge?",

@@ -79,7 +79,7 @@ export const communityHighlights: Record<string, CommunityHighlightCopy> = {
     pins: [
       {
         name: "1,800–3,500 sq ft product mix",
-        note: "Median often cited near $398,000–$495,000 depending on vintage and lot (January 2026 figures on this page). Measure mountain-view lots near Centennial Hills Park in person.",
+        note: "ZIP 89149, which includes much of Centennial Hills, had a $564,888 median sale price in November 2026 (Rechat market data). Measure mountain-view lots near Centennial Hills Park in person.",
       },
       {
         name: "Centennial Center on the Durango cluster",

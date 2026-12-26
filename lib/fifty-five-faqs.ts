@@ -35,8 +35,8 @@ export const fiftyFiveFaqs: Record<string, FiftyFiveFaqCopy> = {
         a: "HOPA requires at least 80% of occupied units to have one resident 55 or older. Most campuses allow a younger spouse. Solera at Anthem requires all residents 55+ — confirm that packet in writing. The office is at",
       },
       {
-        q: "What January 2026 price band did this hub last publish?",
-        a: "This hub last published a campus span of roughly $280,000–$1.2 million depending on the 55+ campus. HOA figures on individual pages range about $140–$350/month plus any separate golf dues. Confirm the listing packet and live MLS before an offer.",
+        q: "What price range should I expect across 55+ campuses?",
+        a: "Prices vary by campus, home size and lot, so ask us for current listings. HOA figures on individual pages range about $140–$350/month plus any separate golf dues. Confirm the listing packet and live MLS before an offer.",
       },
       {
         q: "Is Solera occupancy the same as Sun City Summerlin?",
@@ -52,8 +52,8 @@ export const fiftyFiveFaqs: Record<string, FiftyFiveFaqCopy> = {
         a: "Yes. Sun City Summerlin is 10–15 minutes from the office. Highland Falls, Palm Valley, and Eagle Crest plus Mountain Shadows, Sun Shadows, Pinnacle, and Desert Vista rec centers can be sequenced the same afternoon.",
       },
       {
-        q: "What January 2026 price and HOA range was published for Sun City Summerlin?",
-        a: "Homes typically list from about $320,000 to $850,000 as of January 2026. HOA dues are about $155–$195 per month and include rec-center access rules, golf access rules, and common-area maintenance. Confirm the current packet.",
+        q: "What prices and HOA dues should I expect at Sun City Summerlin?",
+        a: "List prices vary by home size, lot and age, so ask us for current listings. HOA dues are about $155–$195 per month and include rec-center access rules, golf access rules, and common-area maintenance. Confirm the current packet.",
       },
       {
         q: "How many homes and rec centers are on this campus?",
@@ -73,8 +73,8 @@ export const fiftyFiveFaqs: Record<string, FiftyFiveFaqCopy> = {
         a: "No. Sun City Anthem is 30–35 minutes from the office. Anthem Center, golf, and upper-elevation streets are one Henderson 55+ block — not mixed with Summerlin 55+ the same morning.",
       },
       {
-        q: "What January 2026 price and HOA range was published for Sun City Anthem?",
-        a: "This page last published about $350,000 to $1.2 million. Monthly HOA is about $180–$230 depending on section and home type. Liberty vs Heritage vs Eagle's Landing is a street-level comparison, not a slogan. Confirm live MLS.",
+        q: "What prices and HOA dues should I expect at Sun City Anthem?",
+        a: "List prices vary by home size, lot and age, so ask us for current listings. Monthly HOA is about $180–$230 depending on section and home type. Liberty vs Heritage vs Eagle's Landing is a street-level comparison, not a slogan. Confirm live MLS.",
       },
       {
         q: "Which golf campuses do you time on an Anthem 55+ block?",
@@ -94,8 +94,8 @@ export const fiftyFiveFaqs: Record<string, FiftyFiveFaqCopy> = {
         a: "Trilogy at Summerlin is 12–18 minutes from the office. Clubhouse, spa, and Shea Homes plan rows sit on the same west-valley side as the office — no Henderson freeway tax.",
       },
       {
-        q: "What January 2026 price and HOA range was published for Trilogy?",
-        a: "Homes typically range from about $500,000 to $1.1 million as of January 2026. Monthly HOA is about $250–$350 and includes the clubhouse, spa, and dining amenities. Confirm the current packet.",
+        q: "What prices and HOA dues should I expect at Trilogy?",
+        a: "List prices vary by home size, lot and age, so ask us for current listings. Monthly HOA is about $250–$350 and includes the clubhouse, spa, and dining amenities. Confirm the current packet.",
       },
       {
         q: "What is on the Trilogy clubhouse campus besides the pool terrace?",
@@ -115,8 +115,8 @@ export const fiftyFiveFaqs: Record<string, FiftyFiveFaqCopy> = {
         a: "Yes. We put you on the guest list from the office so arrival is not improvised.",
       },
       {
-        q: "What January 2026 price and HOA range was published for Heritage at Stonebridge?",
-        a: "Homes typically range from about $400,000 to $750,000 as of January 2026. Monthly HOA is about $175–$220. Confirm live MLS and the current packet.",
+        q: "What prices and HOA dues should I expect at Heritage at Stonebridge?",
+        a: "List prices vary by home size, lot and age, so ask us for current listings. Monthly HOA is about $175–$220. Confirm live MLS and the current packet.",
       },
       {
         q: "How is Heritage different from a 7,700-home Sun City campus?",
@@ -136,8 +136,8 @@ export const fiftyFiveFaqs: Record<string, FiftyFiveFaqCopy> = {
         a: "All residents must be 55+ at Solera at Anthem. Confirm the HOA occupancy rule in writing at the office before the 30–35 minute Henderson drive.",
       },
       {
-        q: "What January 2026 price and HOA range was published for Solera at Anthem?",
-        a: "Homes typically range from about $380,000 to $650,000 as of January 2026. Monthly HOA is about $170–$210. Confirm the current packet.",
+        q: "What prices and HOA dues should I expect at Solera at Anthem?",
+        a: "List prices vary by home size, lot and age, so ask us for current listings. Monthly HOA is about $170–$210. Confirm the current packet.",
       },
       {
         q: "How many homes sit behind the Solera staffed gate?",
@@ -157,8 +157,8 @@ export const fiftyFiveFaqs: Record<string, FiftyFiveFaqCopy> = {
         a: "Yes. Sun City Aliante is 20–25 minutes from the office. The golf course and rec campus sit next to Aliante retail for a compact north tour.",
       },
       {
-        q: "What January 2026 price and HOA range was published for Sun City Aliante?",
-        a: "Homes typically range from about $280,000 to $550,000 as of January 2026. Monthly HOA is about $140–$175, among the lowest Sun City dues published on this site. Confirm the current packet.",
+        q: "What prices and HOA dues should I expect at Sun City Aliante?",
+        a: "List prices vary by home size, lot and age, so ask us for current listings. Monthly HOA is about $140–$175, among the lowest Sun City dues published on this site. Confirm the current packet.",
       },
       {
         q: "What sits next to the rec campus besides the 18-hole course?",
@@ -178,8 +178,8 @@ export const fiftyFiveFaqs: Record<string, FiftyFiveFaqCopy> = {
         a: "Lake-adjacent plans and Reflection Bay golf are blocked as an east-Henderson half day so you are not mixing Summerlin 55+ into the same morning.",
       },
       {
-        q: "What January 2026 price and HOA range was published for Del Webb at Lake Las Vegas?",
-        a: "Homes typically range from about $400,000 to $900,000 as of January 2026. Monthly HOA is about $200–$280. Dock and golf rules are in the packet reviewed at the office. Confirm live MLS.",
+        q: "What prices and HOA dues should I expect at Del Webb at Lake Las Vegas?",
+        a: "List prices vary by home size, lot and age, so ask us for current listings. Monthly HOA is about $200–$280. Dock and golf rules are in the packet reviewed at the office. Confirm live MLS.",
       },
       {
         q: "What do we time before floor plans — shoreline or golf?",

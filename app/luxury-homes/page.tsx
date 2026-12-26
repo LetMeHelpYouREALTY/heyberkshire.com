@@ -49,7 +49,7 @@ const luxuryNeighborhoods = [
     location: "Summerlin",
     priceRange: "$2M - $15M+",
     description:
-      "Guard-gated Summerlin ridge lots, Bear's Best Golf Club, and custom estates. January 2026 median $2.5M. Gate lists from the office.",
+      "Guard-gated Summerlin ridge lots, Bear's Best Golf Club, and custom estates. Gate lists from the office.",
     features: [
       "Guard-gated",
       "Custom estates",
@@ -175,35 +175,17 @@ export default function LuxuryHomesPage() {
 
           {/* Luxury Stats */}
           <LeftoverBand path="/luxury-homes" slot={1} />
-          <section className="mb-16 bg-blue-900 text-white rounded-sm p-8 md:p-12 max-w-5xl mx-auto">
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
-              <div className="text-center">
-                <div className="text-3xl font-bold text-blue-400 mb-1">
-                  $1.2M
-                </div>
-                <div className="text-slate-300 text-sm">
-                  Median Luxury Price
-                </div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">
-                  +8.5%
-                </div>
-                <div className="text-slate-300 text-sm">YoY Appreciation</div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl font-bold mb-1">890</div>
-                <div className="text-slate-300 text-sm">
-                  Active $1M+ Listings
-                </div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl font-bold mb-1">45 Days</div>
-                <div className="text-slate-300 text-sm">
-                  Avg. Days on Market
-                </div>
-              </div>
-            </div>
+          <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
+            <h2 className="text-2xl font-bold mb-4 text-center">
+              Higher-end sales, November 2026
+            </h2>
+            <p className="text-slate-300 text-center max-w-3xl mx-auto">
+              In ZIP 89135, which includes The Ridges and much of Summerlin
+              South, the median sale price was $1,000,000 in November 2026, with
+              35 homes sold and 320 for sale. Source: Rechat market data,
+              November 2026. Ask us for recent sales above $1 million in the
+              neighborhoods you are considering.
+            </p>
           </section>
 
           <ProcessSteps path="/luxury-homes" />
@@ -288,7 +270,7 @@ export default function LuxuryHomesPage() {
 
         {/* Last Updated */}
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: January 2026
+          Last Updated: December 26, 2026
         </div>
       </main>
       <RealScoutListings />

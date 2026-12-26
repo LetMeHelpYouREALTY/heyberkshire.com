@@ -20,7 +20,7 @@ export const metadata: Metadata = pageMetadata({
   path: "/neighborhoods/henderson",
   title: "Henderson Real Estate | Nevada Real Estate",
   description:
-    "Find Henderson homes with a local expert. Dr. Jan Duffy specializes in Henderson's residential communities with parks and recreation. Median price $485K.",
+    "Find Henderson homes with a local expert. Dr. Jan Duffy specializes in Henderson's residential communities with parks and recreation.",
   keywords: [
     "Berkshire Hathaway HomeServices Henderson",
     "Henderson homes for sale",
@@ -64,7 +64,7 @@ export default function HendersonPage() {
 
             <p className="text-xl text-slate-600">
               Green Valley trees vs Inspirada rec — two villages, 25–35 minutes
-              from the office. $485K median, 1,280 listings with Dr. Jan Duffy.
+              from the office. Tour it with Dr. Jan Duffy.
             </p>
             <div className="mt-8">
               <CtaActions variant="onLight" />
@@ -83,36 +83,37 @@ export default function HendersonPage() {
             className="mb-16 bg-blue-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto"
             data-market-snapshot="/neighborhoods/henderson"
           >
-            <h2 className="scroll-mt-32 text-2xl font-bold mb-8 text-center">
-              1,280 listings, 24 days — January 2026 Henderson city snapshot,
-              not one village
+            <h2 className="scroll-mt-32 text-2xl font-bold mb-2 text-center">
+              Henderson home sales, November 2026
             </h2>
+            <p className="text-slate-400 text-sm text-center mb-8">
+              City of Henderson · Source: Rechat market data, November 2026
+            </p>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
-                <div className="text-3xl font-bold text-blue-400 mb-1">
-                  $485,000
-                </div>
-                <div className="text-slate-300 text-sm">Median Home Price</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">$472,375</div>
+                <div className="text-slate-300 text-sm">Median Sale Price</div>
+                <div className="text-slate-400 text-xs mt-1">Down 6.5% from a year earlier</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">
-                  24 Days
-                </div>
-                <div className="text-slate-300 text-sm">
-                  Avg. Days on Market
-                </div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">238</div>
+                <div className="text-slate-300 text-sm">Homes Sold</div>
+                <div className="text-slate-400 text-xs mt-1">In November 2026</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">1,280</div>
-                <div className="text-slate-300 text-sm">Active Listings</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">2,089</div>
+                <div className="text-slate-300 text-sm">Homes for Sale</div>
+                <div className="text-slate-400 text-xs mt-1">Active listings</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">
-                  +5.1%
-                </div>
-                <div className="text-slate-300 text-sm">YoY Appreciation</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">37 Days</div>
+                <div className="text-slate-300 text-sm">Median Days on Market</div>
+                <div className="text-slate-400 text-xs mt-1">Homes sold in November</div>
               </div>
             </div>
+            <p className="text-slate-300 text-sm text-center max-w-3xl mx-auto mt-8">
+              Prices vary widely by village, so ask us for the numbers for the streets you are considering.
+            </p>
           </section>
 
           {/* Main Content */}
@@ -161,14 +162,7 @@ export default function HendersonPage() {
               <NeighborhoodAmenities path="/neighborhoods/henderson" />
 
               <p className="mt-8">
-                With <strong>1,280 active listings</strong> and homes averaging
-                just <strong>24 days on market</strong>, Henderson's real estate
-                market moves quickly. The median price of{" "}
-                <strong>$485,000</strong> offers excellent value compared to
-                similar communities in California, Arizona, or Colorado.
-                First-time buyers find attainable options starting in the
-                $350,000s, while luxury buyers can explore properties exceeding
-                $2 million in guard-gated communities.
+                In November 2026, 238 homes sold in the City of Henderson at a median price of $472,375, down 6.5% from a year earlier, and 2,089 homes were for sale. Source: Rechat market data, November 2026. For the whole Las Vegas Valley, Las Vegas REALTORS® reported a $476,000 single-family median for November 2026, down 2.7% from a year earlier, with nearly a 7-month supply of homes.
               </p>
               <p>
                 Choosing Dr. Jan Duffy for your Henderson home search means
@@ -198,7 +192,7 @@ export default function HendersonPage() {
           </section>
         </div>
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: January 2026
+          Last Updated: December 26, 2026
         </div>
       </main>
       <RealScoutListings />

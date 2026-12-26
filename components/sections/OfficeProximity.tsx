@@ -213,9 +213,9 @@ const byPath: Record<string, PlaceDrive> = {
     note: "November 2026 valley inventory, sales pace, and ZIP-level notes are walked through here, then applied to your search or listing.",
   },
   "/market-update": {
-    place: "this week's numbers review",
+    place: "monthly numbers review",
     driveMinutes: "on-site or phone from this desk",
-    note: "Weekly stats are interpreted against your address or buyer criteria—not as a valley-wide average only.",
+    note: "Monthly stats are interpreted against your address or buyer criteria—not as a valley-wide average only.",
   },
   "/market-report": {
     place: "full CMA and report review",

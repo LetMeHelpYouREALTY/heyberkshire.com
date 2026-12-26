@@ -115,9 +115,9 @@ Schedule a community tour: (702) 500-1955`,
 Dr. Jan Duffy guides first-time buyers through every step—from pre-approval to keys. Free consultation, no pressure.
 
 Popular first-time buyer neighborhoods:
-- North Las Vegas (median $385K)
-- Mountains Edge (median $475K)
-- Centennial Hills (median $495K)
+- North Las Vegas (city median $408,000, November 2026, Rechat)
+- Mountains Edge (ZIP 89178 median $469,750, November 2026, Rechat)
+- Centennial Hills (ZIP 89149 median $564,888, November 2026, Rechat)
 
 Call (702) 500-1955 to start your homeownership journey.`,
     cta: {

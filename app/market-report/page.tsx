@@ -154,7 +154,6 @@ export default function MarketReportPage() {
                 <ul className="space-y-2 text-slate-600">
                   <li>• More homes to choose from: nearly a 7-month supply</li>
                   <li>• More room to negotiate on price and terms</li>
-                  <li>• Interest rates stabilizing around 6.5%</li>
                   <li>• New construction offering incentives</li>
                 </ul>
               </div>
@@ -211,7 +210,7 @@ export default function MarketReportPage() {
                 </div>
                 <h3 className="font-bold text-lg mb-2">Luxury Strength</h3>
                 <p className="text-slate-600 text-sm">
-                  The $1M+ segment showing strongest appreciation at 8.5% YoY.
+                  Ask us for recent sales above $1 million.
                   The Ridges and Southern Highlands leading the luxury market.
                 </p>
               </div>

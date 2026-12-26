@@ -88,8 +88,8 @@ export const buyerFaqs: Record<string, BuyerFaqCopy> = {
         a: "No. The Ridges is typically 15–20 minutes from the office. Gate codes and off-market windows are confirmed at the office. We do not send a PDF of 40 estates.",
       },
       {
-        q: "What December 2025 luxury median did this page last publish?",
-        a: "This page last published a December 2025 luxury median of $1.45 million, with cash buyers around 60% of luxury transactions and 161% appreciation since 2015 as a previously published national-rank note. Confirm live MLS before an offer.",
+        q: "What did higher-end homes sell for in November 2026?",
+        a: "In ZIP 89135, which includes The Ridges, the median sale price was $1,000,000 in November 2026 with 35 homes sold (Source: Rechat market data, November 2026). Valley-wide, 26.7% of November buyers paid cash (Las Vegas REALTORS®). Confirm live MLS before an offer.",
       },
       {
         q: "Which luxury campuses do we sequence from the office vs a Henderson block?",

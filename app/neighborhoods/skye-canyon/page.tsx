@@ -20,7 +20,7 @@ export const metadata: Metadata = pageMetadata({
   path: "/neighborhoods/skye-canyon",
   title: "Skye Canyon Real Estate | Northwest Las Vegas",
   description:
-    "Find Skye Canyon homes with a local expert. Register at the office before any northwest builder row. January 2026 median $550K.",
+    "Find Skye Canyon homes with a local expert. Register at the office before any northwest builder row.",
   keywords: [
     "Berkshire Hathaway HomeServices Skye Canyon",
     "Skye Canyon homes for sale",
@@ -66,36 +66,37 @@ export default function SkyeCanyonPage() {
             className="mb-16 bg-blue-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto"
             data-market-snapshot="/neighborhoods/skye-canyon"
           >
-            <h2 className="scroll-mt-32 text-2xl font-bold mb-8 text-center">
-              124 listings, 21 days — January 2026 Skye Canyon model-and-resale
-              snapshot
+            <h2 className="scroll-mt-32 text-2xl font-bold mb-2 text-center">
+              ZIP 89166 home sales, November 2026
             </h2>
+            <p className="text-slate-400 text-sm text-center mb-8">
+              ZIP 89166, which includes Skye Canyon · Source: Rechat market data, November 2026
+            </p>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
-                <div className="text-3xl font-bold text-blue-400 mb-1">
-                  $550,000
-                </div>
-                <div className="text-slate-300 text-sm">Median Home Price</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">$532,000</div>
+                <div className="text-slate-300 text-sm">Median Sale Price</div>
+                <div className="text-slate-400 text-xs mt-1">Homes sold in November</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">
-                  21 Days
-                </div>
-                <div className="text-slate-300 text-sm">
-                  Avg. Days on Market
-                </div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">30</div>
+                <div className="text-slate-300 text-sm">Homes Sold</div>
+                <div className="text-slate-400 text-xs mt-1">In November 2026</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">124</div>
-                <div className="text-slate-300 text-sm">Active Listings</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">228</div>
+                <div className="text-slate-300 text-sm">Homes for Sale</div>
+                <div className="text-slate-400 text-xs mt-1">Active listings</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">
-                  +5.5%
-                </div>
-                <div className="text-slate-300 text-sm">YoY Appreciation</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">44 Days</div>
+                <div className="text-slate-300 text-sm">Median Days on Market</div>
+                <div className="text-slate-400 text-xs mt-1">Homes sold in November</div>
               </div>
             </div>
+            <p className="text-slate-300 text-sm text-center max-w-3xl mx-auto mt-8">
+              ZIP 89166 also takes in neighborhoods outside Skye Canyon, so ask us for Skye Canyon sales on their own.
+            </p>
           </section>
 
           {/* Main Content */}
@@ -140,14 +141,7 @@ export default function SkyeCanyonPage() {
               <NeighborhoodAmenities path="/neighborhoods/skye-canyon" />
 
               <p className="mt-8">
-                The current Skye Canyon market shows{" "}
-                <strong>124 active listings</strong> with homes averaging just{" "}
-                <strong>21 days on market</strong>—among the fastest in the
-                valley. The median price of <strong>$550,000</strong> reflects
-                5.5% year-over-year appreciation, driven by continued demand
-                from buyers seeking modern homes with exceptional amenities. New
-                construction from builders like Toll Brothers, Lennar, and
-                Woodside Homes ranges from $450,000 to $800,000.
+                In November 2026, 30 homes sold in ZIP 89166, which includes Skye Canyon, at a median price of $532,000, and 228 homes were for sale. Source: Rechat market data, November 2026. For the whole Las Vegas Valley, Las Vegas REALTORS® reported a $476,000 single-family median for November 2026, down 2.7% from a year earlier, with nearly a 7-month supply of homes.
               </p>
               <p>
                 Choosing Dr. Jan Duffy for your Skye Canyon purchase means
@@ -178,7 +172,7 @@ export default function SkyeCanyonPage() {
           </section>
         </div>
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: January 2026
+          Last Updated: December 26, 2026
         </div>
       </main>
       <RealScoutListings />

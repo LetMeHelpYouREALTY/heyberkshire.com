@@ -29,7 +29,7 @@ export const metadata: Metadata = pageMetadata({
   path: "/neighborhoods/summerlin",
   title: "Summerlin Real Estate | Las Vegas Luxury Real Estate",
   description:
-    "Find Summerlin homes with a local expert. Downtown Summerlin and Red Rock trailheads are 10–15 minutes from the office. January 2026 median $625K.",
+    "Find Summerlin homes with a local expert. Downtown Summerlin and Red Rock trailheads are 10–15 minutes from the office.",
   keywords: [
     "Berkshire Hathaway HomeServices Summerlin",
     "Summerlin homes for sale",
@@ -104,36 +104,37 @@ export default function SummerlinPage() {
             className="mb-16 bg-blue-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto"
             data-market-snapshot="/neighborhoods/summerlin"
           >
-            <h2 className="scroll-mt-32 text-2xl font-bold mb-8 text-center">
-              342 listings, 22 days — January 2026 Summerlin snapshot from the
-              office
+            <h2 className="scroll-mt-32 text-2xl font-bold mb-2 text-center">
+              Summerlin home sales by ZIP code, November 2026
             </h2>
+            <p className="text-slate-400 text-sm text-center mb-8">
+              Median sale price · Source: Rechat market data, November 2026
+            </p>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
-                <div className="text-3xl font-bold text-blue-400 mb-1">
-                  $625,000
-                </div>
-                <div className="text-slate-300 text-sm">Median Home Price</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">$444,944</div>
+                <div className="text-slate-300 text-sm">ZIP 89134 (Summerlin North)</div>
+                <div className="text-slate-400 text-xs mt-1">38 sold · 45 days on market</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">
-                  22 Days
-                </div>
-                <div className="text-slate-300 text-sm">
-                  Avg. Days on Market
-                </div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">$1,000,000</div>
+                <div className="text-slate-300 text-sm">ZIP 89135 (Summerlin South)</div>
+                <div className="text-slate-400 text-xs mt-1">35 sold · 45 days on market</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">342</div>
-                <div className="text-slate-300 text-sm">Active Listings</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">$730,000</div>
+                <div className="text-slate-300 text-sm">ZIP 89138 (Summerlin West)</div>
+                <div className="text-slate-400 text-xs mt-1">43 sold · 42 days on market</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">
-                  +6.8%
-                </div>
-                <div className="text-slate-300 text-sm">YoY Appreciation</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">$785,000</div>
+                <div className="text-slate-300 text-sm">ZIP 89144 (Central Summerlin)</div>
+                <div className="text-slate-400 text-xs mt-1">11 sold · 47 days on market</div>
               </div>
             </div>
+            <p className="text-slate-300 text-sm text-center max-w-3xl mx-auto mt-8">
+              Summerlin&apos;s boundary does not match these ZIP codes exactly.
+            </p>
           </section>
 
           {/* Main Content */}
@@ -174,14 +175,7 @@ export default function SummerlinPage() {
               <NeighborhoodAmenities path="/neighborhoods/summerlin" />
 
               <p className="mt-8">
-                The current Summerlin real estate market shows strong demand
-                with <strong>342 active listings</strong> and an average of just{" "}
-                <strong>22 days on market</strong>. The median home price of{" "}
-                <strong>$625,000</strong> represents solid appreciation while
-                still offering value compared to similar communities in
-                California. Buyers relocating from the West Coast compare
-                January 2026 medians at the office against California net
-                proceeds — with no Nevada state income tax.
+                In November 2026 the median sale price was $444,944 in ZIP 89134 (Summerlin North), $1,000,000 in ZIP 89135 (Summerlin South), $730,000 in ZIP 89138 (Summerlin West) and $785,000 in ZIP 89144, with 127 homes sold across the four ZIP codes. Source: Rechat market data, November 2026. For the whole Las Vegas Valley, Las Vegas REALTORS® reported a $476,000 single-family median for November 2026, down 2.7% from a year earlier, with nearly a 7-month supply of homes.
               </p>
               <p>
                 Working with Dr. Jan Duffy gives you access to listings before
@@ -211,7 +205,7 @@ export default function SummerlinPage() {
           </section>
         </div>
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: January 2026
+          Last Updated: December 26, 2026
         </div>
       </main>
       <RealScoutListings />

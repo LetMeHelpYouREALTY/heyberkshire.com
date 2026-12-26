@@ -96,7 +96,7 @@ export const faqHubCategories: FaqHubCategory[] = [
       },
       {
         q: "What cash-on-cash range did this hub last publish?",
-        a: "Prior copy put typical Las Vegas rentals around 5–8% cash-on-cash. That is not a live quote on a specific APN. Bring target cap rate and cash-to-close to the desk.",
+        a: "Returns depend on the property and the loan, so we do not quote a typical cash-on-cash figure. Bring target cap rate and cash-to-close to the desk.",
       },
       {
         q: "Do you work 1031 identification windows from this office?",

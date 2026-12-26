@@ -197,7 +197,7 @@ export default function ListingsPage() {
           {/* Price Range Guide */}
           <section className="mb-16 bg-ivory rounded-sm p-8 md:p-12 max-w-6xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-4 text-center">
-              January 2026 price bands — under $400K through $2M+ estates
+              Price bands — under $400K through $2M+ estates
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
               Nevada has no state income tax. Confirm the week you tour: under
@@ -355,7 +355,7 @@ export default function ListingsPage() {
 
         {/* Last Updated */}
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: January 2026
+          Last Updated: December 26, 2026
         </div>
       </main>
     </>

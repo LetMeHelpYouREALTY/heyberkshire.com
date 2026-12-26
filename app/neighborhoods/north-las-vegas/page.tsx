@@ -20,7 +20,7 @@ export const metadata: Metadata = pageMetadata({
   path: "/neighborhoods/north-las-vegas",
   title: "North Las Vegas Real Estate | Affordable Homes",
   description:
-    "Find North Las Vegas homes with a local expert. January 2026 median $385K. Named campuses and commute minutes from the office.",
+    "Find North Las Vegas homes with a local expert. Named campuses and commute minutes from the office.",
   keywords: [
     "Berkshire Hathaway HomeServices North Las Vegas",
     "North Las Vegas homes for sale",
@@ -46,7 +46,7 @@ export default function NorthLasVegasPage() {
             <HeadingPhoto path="/neighborhoods/north-las-vegas" />
 
             <p className="text-xl text-slate-600">
-              $385K median, 32 DOM, 892 listings — Aliante rec vs Craig Road,
+              Aliante rec vs Craig Road,
               20–25 minutes from the office with Dr. Jan Duffy.
             </p>
             <div className="mt-8">
@@ -66,36 +66,37 @@ export default function NorthLasVegasPage() {
             className="mb-16 bg-blue-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto"
             data-market-snapshot="/neighborhoods/north-las-vegas"
           >
-            <h2 className="scroll-mt-32 text-2xl font-bold mb-8 text-center">
-              892 listings, 32 days — January 2026 North Las Vegas snapshot from
-              Aliante
+            <h2 className="scroll-mt-32 text-2xl font-bold mb-2 text-center">
+              North Las Vegas home sales, November 2026
             </h2>
+            <p className="text-slate-400 text-sm text-center mb-8">
+              City of North Las Vegas · Source: Rechat market data, November 2026
+            </p>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
-                <div className="text-3xl font-bold text-blue-400 mb-1">
-                  $385,000
-                </div>
-                <div className="text-slate-300 text-sm">Median Home Price</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">$408,000</div>
+                <div className="text-slate-300 text-sm">Median Sale Price</div>
+                <div className="text-slate-400 text-xs mt-1">Down 4.0% from a year earlier</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">
-                  32 Days
-                </div>
-                <div className="text-slate-300 text-sm">
-                  Avg. Days on Market
-                </div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">133</div>
+                <div className="text-slate-300 text-sm">Homes Sold</div>
+                <div className="text-slate-400 text-xs mt-1">In November 2026</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">892</div>
-                <div className="text-slate-300 text-sm">Active Listings</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">974</div>
+                <div className="text-slate-300 text-sm">Homes for Sale</div>
+                <div className="text-slate-400 text-xs mt-1">Active listings</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">
-                  +3.2%
-                </div>
-                <div className="text-slate-300 text-sm">YoY Appreciation</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">35 Days</div>
+                <div className="text-slate-300 text-sm">Median Days on Market</div>
+                <div className="text-slate-400 text-xs mt-1">Homes sold in November</div>
               </div>
             </div>
+            <p className="text-slate-300 text-sm text-center max-w-3xl mx-auto mt-8">
+              Prices vary by neighborhood and home age, so ask us for the numbers for the streets you are considering.
+            </p>
           </section>
 
           {/* Main Content */}
@@ -108,18 +109,11 @@ export default function NorthLasVegasPage() {
                 distant suburb is now a thriving city with new master-planned
                 communities, major employers, and infrastructure improvements
                 that make it an inventory band to compare at the office. Dr. Jan
-                Duffy compares $385K median listings, named campuses, and
+                Duffy compares listings, named campuses, and
                 commute minutes on this north clock.
               </p>
               <p>
-                With a median home price of <strong>$385,000</strong>—roughly
-                $65,000 less than Las Vegas and $100,000 less than
-                Henderson—North Las Vegas listings at that band are compared by
-                square footage and commute, not a caption. Buyers priced out of
-                Summerlin $625K or Henderson $485K January 2026 medians can walk
-                North Las Vegas product at $385K. And with Nevada's lack of
-                state income tax, more of a paycheck can go toward the PITI
-                line.
+                In November 2026 the median sale price was $408,000 in the City of North Las Vegas and $472,375 in the City of Henderson (Source: Rechat market data, November 2026). North Las Vegas listings are compared by square footage and commute, not a caption. And with no Nevada state income tax, more of a paycheck can go toward the monthly payment.
               </p>
               <p>
                 Dr. Jan Duffy provides the same expert service in North Las
@@ -144,14 +138,7 @@ export default function NorthLasVegasPage() {
               <VillageDetails path="/neighborhoods/north-las-vegas" slot={1} />
 
               <p className="mt-8">
-                The current market shows <strong>892 active listings</strong>{" "}
-                with homes averaging
-                <strong> 32 days on market</strong>—slightly longer than the
-                valley average, giving buyers more time to make informed
-                decisions. Year-over-year appreciation of <strong>3.2%</strong>
-                is more modest than luxury markets but represents solid,
-                sustainable growth. Investors find particularly strong
-                opportunities here, with rental yields often exceeding 6%.
+                In November 2026, 133 homes sold in the City of North Las Vegas at a median price of $408,000, down 4.0% from a year earlier, and 974 homes were for sale. Source: Rechat market data, November 2026. For the whole Las Vegas Valley, Las Vegas REALTORS® reported a $476,000 single-family median for November 2026, down 2.7% from a year earlier, with nearly a 7-month supply of homes.
               </p>
               <p>
                 Working with Dr. Jan Duffy in North Las Vegas means getting
@@ -182,7 +169,7 @@ export default function NorthLasVegasPage() {
           </section>
         </div>
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: January 2026
+          Last Updated: December 26, 2026
         </div>
       </main>
       <RealScoutListings />

@@ -52,37 +52,37 @@ const buyerSchema = {
 const neighborhoods = [
   {
     name: "Summerlin",
-    price: "$625K",
+    price: "$445K–$1M",
     description:
       "10–15 minutes from the office. Red Rock trailheads and Downtown Summerlin on the same west clock.",
   },
   {
     name: "Henderson",
-    price: "$485K",
+    price: "$472K",
     description:
       "25–35 minutes via I-215 east. Parks, trails, and named villages compared by square footage.",
   },
   {
     name: "Green Valley",
-    price: "$520K",
+    price: "$400K",
     description:
       "35-year street trees and The District. Green Valley High School commute mapped by address.",
   },
   {
     name: "The Ridges",
-    price: "$2.5M",
+    price: "$1M",
     description:
       "15–20 minutes to the guardhouse. Gate lists confirmed from the office.",
   },
   {
     name: "North Las Vegas",
-    price: "$385K",
+    price: "$408K",
     description:
       "Aliante rec and Craig Road employers first — not a Summerlin swap.",
   },
   {
     name: "Southern Highlands",
-    price: "$750K",
+    price: "$497K",
     description:
       "25–35 minutes via I-15 south. Robert Trent Jones Jr. course on that clock.",
   },
@@ -186,11 +186,11 @@ export default function BuyersPage() {
           {/* Neighborhood Guide */}
           <section className="mb-16 bg-ivory rounded-sm p-8 md:p-12 max-w-6xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-4 text-center">
-              January 2026 medians by village — then we time the drive from the
+              November 2026 median sale prices — then we time the drive from the
               office
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              Published January 2026 bands, not a live quote. Square footage,
+              Source: Rechat market data, November 2026 (city medians for Henderson and North Las Vegas; ZIP 89014 for Green Valley, 89135 for The Ridges, 89141 for Southern Highlands, and 89134 to 89135 for Summerlin). ZIP codes do not match neighborhood lines exactly. Square footage,
               HOA dues, and commute minutes from the office beat a slogan. Named
               campuses are mapped by address at ccsd.net/zoning.
             </p>
@@ -371,7 +371,7 @@ export default function BuyersPage() {
 
         {/* Last Updated */}
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: January 2026
+          Last Updated: December 26, 2026
         </div>
       </main>
       <RealScoutListings />

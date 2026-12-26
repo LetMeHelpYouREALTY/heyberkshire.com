@@ -230,8 +230,7 @@ export default function DownsizingPage() {
           {/* 55+ Community Comparison */}
           <section className="mb-16 max-w-5xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-8 text-center">
-              Sun City, Heritage, Del Webb, Solera — HOA dues and rec campuses,
-              January 2026 bands
+              Sun City, Heritage, Del Webb, Solera — HOA dues and rec campuses
             </h2>
             <p className="text-slate-600 text-center mb-8 max-w-3xl mx-auto">
               Occupancy packets are reviewed at the office. Compare
@@ -478,7 +477,7 @@ export default function DownsizingPage() {
           </section>
         </div>
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: January 2026
+          Last Updated: December 26, 2026
         </div>
       </main>
       <RealScoutListings />

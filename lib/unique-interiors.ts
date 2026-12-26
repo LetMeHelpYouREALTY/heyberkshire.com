@@ -19,7 +19,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     facts: [
       "150+ parks and 150+ miles of trails inside the Howard Hughes villages",
       "Red Rock trailheads and Palo Verde High School on the same west loop",
-      "Median about $625,000 (January 2026); The Ridges and RCC list much higher",
+      "Summerlin ZIP medians $444,944 to $1,000,000 in November 2026 (Rechat market data); The Ridges and RCC list much higher",
     ],
     h3: "Red Rock trailheads and named campuses on the same loop",
     h3Body:
@@ -67,7 +67,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     facts: [
       "Northwest Las Vegas with US-95 access and desert mountain backdrop",
       "Centennial Center retail and Centennial Hills Park on the same loop",
-      "Median often cited near $398,000–$450,000 depending on vintage and lot",
+      "ZIP 89149 median sale price $564,888 in November 2026 (Rechat market data)",
     ],
     h3: "Arbor View High School commute, not slogans",
     h3Body:
@@ -77,7 +77,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     h2: "Green Valley trees, golf, and The District as a Henderson block",
     body: "Green Valley is 25–35 minutes via I-215 east. Founded in 1988, the streets have 35-year-old trees and larger lots than most newer Henderson villages. The District at Green Valley Ranch is the practical midpoint for listing tours.",
     facts: [
-      "Median about $520,000 (January 2026); 26 days on market typical",
+      "ZIP 89014 median $400,000 and 28 days on market in November 2026 (Rechat market data)",
       "Green Valley High School and Coronado High School named campuses",
       "Golf, The District retail, and 15–25 minute Strip drives from many streets",
     ],
@@ -89,7 +89,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     h2: "Inspirada amenity center and builder rows as a south Henderson block",
     body: "Inspirada is 30–40 minutes from the office. Tours hit the central park, amenity center, zero-entry pool, and builder/resale rows in one south Henderson run.",
     facts: [
-      "Median about $525,000 (January 2026)",
+      "ZIP 89044 median $478,250 in November 2026 (Rechat market data)",
       "Central park, walking paths, and resort-style rec campus",
       "Builder registration still starts at the west-valley office",
     ],
@@ -490,7 +490,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     body: "Market briefing is at the desk. Days on market, inventory, and ZIP-level notes are applied to your search or listing. Figures that cannot be sourced stay UNKNOWN.",
     facts: [
       "Valley median $476,000 (November 2026, Las Vegas REALTORS®)",
-      "Summerlin median often cited near $625,000",
+      "Summerlin ZIP medians $444,944 to $1,000,000 in November 2026 (Rechat market data)",
       "Call Dr. Jan to interpret YOUR address",
     ],
     h3: "Skyline photos are context; comps are the decision",

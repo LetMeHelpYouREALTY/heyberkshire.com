@@ -114,8 +114,7 @@ export default function MoveUpSellerPage() {
                     Inspirada → Southern Highlands
                   </h3>
                   <p className="text-slate-600 text-sm">
-                    Inspirada (~$525K published January 2026) to Southern
-                    Highlands (~$750K+). Guard-gated streets and Robert Trent
+                    Inspirada (ZIP 89044 median $478,250) to Southern Highlands (ZIP 89141 median $497,450), November 2026 Rechat market data. Guard-gated streets and Robert Trent
                     Jones Jr. card 74.1 / 140. Confirm the week you tour.
                   </p>
                 </div>
@@ -326,7 +325,7 @@ export default function MoveUpSellerPage() {
           {/* CTA */}
           <section className="text-center bg-blue-600 text-white rounded-sm p-8 md:p-12 max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              January 2026 CMA on this APN at the office, not a slogan
+              A dated CMA on this APN at the office, not a slogan
             </h2>
             <p className="text-xl text-blue-100 mb-8">
               Get a free equity analysis and see what your next home could look
@@ -337,7 +336,7 @@ export default function MoveUpSellerPage() {
           </section>
         </div>
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: January 2026
+          Last Updated: December 26, 2026
         </div>
       </main>
       <RealScoutListings />

@@ -34,48 +34,11 @@ export const metadata: Metadata = pageMetadata({
 });
 
 const investmentAreas = [
-  {
-    area: "North Las Vegas",
-    avgPrice: "$385K",
-    avgRent: "$1,950",
-    capRate: "5.2%",
-    appreciation: "+3.2%",
-  },
-  {
-    area: "Henderson",
-    avgPrice: "$485K",
-    avgRent: "$2,300",
-    capRate: "4.5%",
-    appreciation: "+5.1%",
-  },
-  {
-    area: "Spring Valley",
-    avgPrice: "$420K",
-    avgRent: "$2,100",
-    capRate: "4.8%",
-    appreciation: "+4.0%",
-  },
-  {
-    area: "Summerlin",
-    avgPrice: "$625K",
-    avgRent: "$2,800",
-    capRate: "4.0%",
-    appreciation: "+6.8%",
-  },
-  {
-    area: "Enterprise",
-    avgPrice: "$450K",
-    avgRent: "$2,200",
-    capRate: "4.6%",
-    appreciation: "+4.5%",
-  },
-  {
-    area: "Centennial Hills",
-    avgPrice: "$495K",
-    avgRent: "$2,400",
-    capRate: "4.4%",
-    appreciation: "+4.8%",
-  },
+  { area: "City of North Las Vegas", medianPrice: "$408,000", sold: "133" },
+  { area: "City of Henderson", medianPrice: "$472,375", sold: "238" },
+  { area: "ZIP 89178 (Enterprise, Mountains Edge)", medianPrice: "$469,750", sold: "23" },
+  { area: "ZIP 89135 (Summerlin South)", medianPrice: "$1,000,000", sold: "35" },
+  { area: "ZIP 89149 (Centennial Hills)", medianPrice: "$564,888", sold: "37" },
 ];
 
 export default function InvestmentPropertiesPage() {
@@ -94,8 +57,7 @@ export default function InvestmentPropertiesPage() {
             <HeadingPhoto path="/investment-properties" />
 
             <p className="text-xl text-slate-600">
-              No state income tax, strong appreciation, and excellent rental
-              yields. Discover why investors choose Las Vegas—with guidance from
+              No state income tax and a wide range of rental homes to compare. Discover why investors choose Las Vegas—with guidance from
               Dr. Jan Duffy.
             </p>
             <div className="mt-8">
@@ -111,55 +73,27 @@ export default function InvestmentPropertiesPage() {
 
           <section className="mb-16 max-w-6xl mx-auto">
             <div className="overflow-x-auto">
-              <table className="w-full bg-white border border-slate-200 rounded-sm">
-                <thead className="bg-ivory">
+              <table className="w-full bg-white border border-slate-200 rounded-lg">
+                <thead className="bg-slate-50">
                   <tr>
-                    <th className="px-6 py-3 text-left text-sm font-semibold text-slate-900">
-                      Area
-                    </th>
-                    <th className="px-6 py-3 text-left text-sm font-semibold text-slate-900">
-                      Avg Price
-                    </th>
-                    <th className="px-6 py-3 text-left text-sm font-semibold text-slate-900">
-                      Avg Rent
-                    </th>
-                    <th className="px-6 py-3 text-left text-sm font-semibold text-slate-900">
-                      Cap Rate
-                    </th>
-                    <th className="px-6 py-3 text-left text-sm font-semibold text-slate-900">
-                      Appreciation
-                    </th>
+                    <th className="px-6 py-3 text-left text-sm font-semibold text-slate-900">Area</th>
+                    <th className="px-6 py-3 text-left text-sm font-semibold text-slate-900">Median Sale Price</th>
+                    <th className="px-6 py-3 text-left text-sm font-semibold text-slate-900">Homes Sold</th>
                   </tr>
                 </thead>
                 <tbody>
                   {investmentAreas.map((area, index) => (
-                    <tr
-                      key={area.area}
-                      className={index % 2 === 0 ? "bg-white" : "bg-ivory"}
-                    >
-                      <td className="px-6 py-4 font-medium text-slate-900">
-                        {area.area}
-                      </td>
-                      <td className="px-6 py-4 text-slate-700">
-                        {area.avgPrice}
-                      </td>
-                      <td className="px-6 py-4 text-slate-700">
-                        {area.avgRent}/mo
-                      </td>
-                      <td className="px-6 py-4 text-green-600 font-medium">
-                        {area.capRate}
-                      </td>
-                      <td className="px-6 py-4 text-blue-600 font-medium">
-                        {area.appreciation}
-                      </td>
+                    <tr key={area.area} className={index % 2 === 0 ? "bg-white" : "bg-slate-50"}>
+                      <td className="px-6 py-4 font-medium text-slate-900">{area.area}</td>
+                      <td className="px-6 py-4 text-slate-700">{area.medianPrice}</td>
+                      <td className="px-6 py-4 text-slate-700">{area.sold}</td>
                     </tr>
                   ))}
                 </tbody>
               </table>
             </div>
             <p className="text-center text-slate-500 text-sm mt-4">
-              Data represents single-family rental properties. Actual returns
-              vary by property.
+              Home sales in November 2026, all home types. Source: Rechat market data, November 2026. Rents, cap rates and returns depend on the property, so ask us for current rent comps on any home you are considering.
             </p>
           </section>
 
@@ -231,12 +165,11 @@ export default function InvestmentPropertiesPage() {
                   Cap Rate (Capitalization Rate)
                 </h3>
                 <p className="text-slate-600 text-sm mb-4">
-                  Net Operating Income ÷ Property Value. Las Vegas cap rates
-                  range from 4-6%, Higher cap rates typically mean more HOA or
+                  Net Operating Income ÷ Property Value. Higher cap rates typically mean more HOA or
                   vacancy variables — we date them at the office.
                 </p>
                 <div className="bg-ivory rounded p-3 text-sm">
-                  <strong>Example:</strong> $485K Henderson home renting at
+                  <strong>Example:</strong> A $485K home renting at
                   $2,300/mo = ~4.5% cap rate
                 </div>
               </div>
@@ -246,9 +179,7 @@ export default function InvestmentPropertiesPage() {
                   Cash-on-Cash Return
                 </h3>
                 <p className="text-slate-600 text-sm mb-4">
-                  Annual cash flow ÷ Cash invested. With 25% down payment and
-                  financing, Las Vegas properties often achieve 8-12%
-                  cash-on-cash returns through leverage.
+                  Annual cash flow ÷ Cash invested. With a 25% down payment and a loan, leverage can raise cash-on-cash returns, and it raises risk too.
                 </p>
                 <div className="bg-ivory rounded p-3 text-sm">
                   <strong>Example:</strong> $121K down on $485K property with
@@ -261,9 +192,7 @@ export default function InvestmentPropertiesPage() {
                   Total Return
                 </h3>
                 <p className="text-slate-600 text-sm mb-4">
-                  Cash flow + appreciation + loan paydown + tax benefits. Las
-                  Vegas's strong appreciation (4-6% annually) combined with
-                  rental income creates total returns of 12-18%.
+                  Cash flow + appreciation + loan paydown + tax benefits. Returns depend on the property, the loan and what prices do next. In November 2026 the Las Vegas Valley single-family median was $476,000, down 2.7% from a year earlier (Las Vegas Valley, November 2026 · Source: Las Vegas REALTORS®).
                 </p>
                 <div className="bg-ivory rounded p-3 text-sm">
                   <strong>Note:</strong> Tax benefits include depreciation,
@@ -276,13 +205,10 @@ export default function InvestmentPropertiesPage() {
                   Price-to-Rent Ratio
                 </h3>
                 <p className="text-slate-600 text-sm mb-4">
-                  Property price ÷ Annual rent. Las Vegas ratios of 15-18
-                  indicate healthy investment potential. Ratios above 20 suggest
-                  overpriced markets.
+                  Property price ÷ Annual rent. A lower ratio means the rent covers more of the price.
                 </p>
                 <div className="bg-ivory rounded p-3 text-sm">
                   <strong>Example:</strong> $385K ÷ $23,400/year = 16.5 ratio
-                  (favorable)
                 </div>
               </div>
             </div>
@@ -297,10 +223,7 @@ export default function InvestmentPropertiesPage() {
                   North Las Vegas
                 </h3>
                 <p className="text-slate-600 mb-4">
-                  <strong>
-                    Highest published cap rates on this page (5.2%+)
-                  </strong>{" "}
-                  with lower entry prices. Growing population as Amazon,
+                  <strong>$408,000 median sale price in November 2026</strong>{" "} (Source: Rechat market data, November 2026). Growing population as Amazon,
                   Fanatics, and other employers expand. Compare commute times to
                   named campuses such as Legacy High School.
                 </p>
@@ -309,7 +232,7 @@ export default function InvestmentPropertiesPage() {
                     <span className="font-medium">Entry:</span> $350K-$450K
                   </div>
                   <div>
-                    <span className="font-medium">Rent:</span> $1,800-$2,200
+                    <span className="font-medium">Rent:</span> Ask for current rent comps
                   </div>
                   <div>
                     <span className="font-medium">Tenant Pool:</span> Warehouse,
@@ -324,14 +247,14 @@ export default function InvestmentPropertiesPage() {
                 <p className="text-slate-600 mb-4">
                   <strong>Lower vacancy and longer leases on this page.</strong>{" "}
                   Commute times to named campuses such as Coronado High School.
-                  Steady appreciation offsets slightly lower cap rates.
+                  Compare rent comps against price before you buy.
                 </p>
                 <div className="grid grid-cols-3 gap-4 text-sm">
                   <div>
                     <span className="font-medium">Entry:</span> $450K-$600K
                   </div>
                   <div>
-                    <span className="font-medium">Rent:</span> $2,100-$2,800
+                    <span className="font-medium">Rent:</span> Ask for current rent comps
                   </div>
                   <div>
                     <span className="font-medium">Tenant Pool:</span> Office,
@@ -344,8 +267,7 @@ export default function InvestmentPropertiesPage() {
                   Summerlin
                 </h3>
                 <p className="text-slate-600 mb-4">
-                  <strong>6.8% YoY appreciation cited on this page.</strong>{" "}
-                  Lower cap rates but longer lease terms and very low vacancy.
+                  <strong>ZIP 89135 median sale price $1,000,000 in November 2026</strong>{" "} (Source: Rechat market data, November 2026). Higher prices but longer lease terms and very low vacancy.
                   Downtown Summerlin amenities and Palo Verde High School
                   commute.
                 </p>
@@ -354,7 +276,7 @@ export default function InvestmentPropertiesPage() {
                     <span className="font-medium">Entry:</span> $550K-$800K
                   </div>
                   <div>
-                    <span className="font-medium">Rent:</span> $2,500-$3,500
+                    <span className="font-medium">Rent:</span> Ask for current rent comps
                   </div>
                   <div>
                     <span className="font-medium">Tenant Pool:</span>{" "}
@@ -458,7 +380,7 @@ export default function InvestmentPropertiesPage() {
 
         {/* Last Updated */}
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: January 2026
+          Last Updated: December 26, 2026
         </div>
       </main>
       <RealScoutListings />

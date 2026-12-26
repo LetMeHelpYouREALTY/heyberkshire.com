@@ -87,8 +87,8 @@ export const intentFaqs: Record<string, IntentFaqCopy> = {
         a: "Yes. Most Las Vegas and Henderson builders require your agent on the first visit. Sign the guest registry alone and you can forfeit buyer representation. Start at",
       },
       {
-        q: "What January 2026 builder incentive range did this page last publish?",
-        a: "This page last published about 4–6% toward closing costs, some rate buydowns advertised as low as 4.99%, and upgrade packages in a $15,000–$50,000 range. Incentives change. Confirm the builder sheet the week you register — not this snapshot.",
+        q: "What builder incentives are available right now?",
+        a: "Builder incentives change month to month, so we do not publish a range. Confirm the builder sheet the week you register.",
       },
       {
         q: "Is the builder sales rep my agent?",
@@ -109,7 +109,7 @@ export const intentFaqs: Record<string, IntentFaqCopy> = {
       },
       {
         q: "What cap-rate range did this page last publish?",
-        a: "This page last published typical cap rates around 4–6%, with separate appreciation commentary of about 4–5% in recent years. That is not a live cap-rate quote on a specific APN. Bring target cap rate and cash-to-close to the desk.",
+        a: "Cap rates depend on the price, rent and expenses of each property, so we do not publish a typical range. Bring target cap rate and cash-to-close to the desk.",
       },
       {
         q: "Do you work 1031 identification windows from the office?",
@@ -117,7 +117,7 @@ export const intentFaqs: Record<string, IntentFaqCopy> = {
       },
       {
         q: "Are North Las Vegas, Henderson, and Summerlin interchangeable for rentals?",
-        a: "No. This page previously contrasted North Las Vegas for published cap-rate ranges, Summerlin for published appreciation, and Henderson as a mix — still a CMA per APN, not a slogan. Downtown mid-rise vs suburban 3/2 product is a separate loop.",
+        a: "No. Each area is still a CMA per APN, not a slogan. Downtown mid-rise vs suburban 3/2 product is a separate loop.",
       },
     ],
   },

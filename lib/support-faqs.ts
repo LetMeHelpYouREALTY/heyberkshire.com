@@ -140,7 +140,7 @@ export const supportFaqs: Record<string, SupportFaqCopy> = {
       },
       {
         q: "What conventional-rate range did this report last publish?",
-        a: "This page last published conventional rates around 6.5%, with some builder buydowns advertised into a low-5% effective range. Rates move. Confirm with the lender we introduce — not this snapshot.",
+        a: "Rates move week to week, so we do not quote one here. Confirm with the lender we introduce.",
       },
     ],
   },
@@ -166,23 +166,23 @@ export const supportFaqs: Record<string, SupportFaqCopy> = {
     ],
   },
   "/market-update": {
-    h2: "This week's MLS print vs your APN — weekly-update FAQ",
+    h2: "November 2026 valley figures vs your APN — market-update FAQ",
     items: [
       {
-        q: "What week does this update cover, and where do I get same-week comps?",
-        a: "This update covers the week of January 20, 2026. Call Dr. Jan for same-week comps in your ZIP. Desk:",
+        q: "What month does this update cover, and where do I get recent comps?",
+        a: "This update covers November 2026 figures from Las Vegas REALTORS®, released December 8, 2026. Call Dr. Jan for recent comps in your ZIP. Desk:",
       },
       {
-        q: "What valley print did that week last publish?",
-        a: "Median sale price $452,500 with 847 closings. A one-week move is noise until it stacks. We compare your home to the last 90 days of sold comps before you set a list price.",
+        q: "What valley figures did November 2026 show?",
+        a: "A $476,000 single-family median, down 2.7% from a year earlier, with 1,602 single-family homes sold (Las Vegas Valley, November 2026 · Source: Las Vegas REALTORS®). A one-month move is noise until it stacks. We compare your home to the last 90 days of sold comps before you set a list price.",
       },
       {
-        q: "What Summerlin, Henderson, and North Las Vegas DOM did that week last publish?",
-        a: "Summerlin about 21 days at a $628,000 median. Henderson about 23 days at $487,500. North Las Vegas about 31 days at $387,000. Those are weekly prints, not a live quote on your APN.",
+        q: "What did Summerlin, Henderson, and North Las Vegas show in November 2026?",
+        a: "ZIP 89135 (Summerlin South): $1,000,000 median, 45 days on market. City of Henderson: $472,375 median, 37 days. City of North Las Vegas: $408,000 median, 35 days. Source: Rechat market data, November 2026. Not a live quote on your APN.",
       },
       {
         q: "Is the inbox signup on this page a blast, or can it attach to my listing?",
-        a: "If you want the update applied to a listing, send the APN to the desk. Do not treat a weekly bump as an automatic list-now order.",
+        a: "If you want the update applied to a listing, send the APN to the desk. Do not treat a monthly bump as an automatic list-now order.",
       },
     ],
   },

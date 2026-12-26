@@ -20,7 +20,7 @@ export const metadata: Metadata = pageMetadata({
   path: "/neighborhoods/inspirada",
   title: "Inspirada Real Estate | Henderson Resort Living",
   description:
-    "Find Inspirada homes with a local expert. Dr. Jan Duffy specializes in Henderson's resort-style community. Median price $525K.",
+    "Find Inspirada homes with a local expert. Dr. Jan Duffy specializes in Henderson's resort-style community.",
   keywords: [
     "Berkshire Hathaway HomeServices Inspirada",
     "Inspirada homes for sale",
@@ -46,8 +46,7 @@ export default function InspiradaPage() {
             <HeadingPhoto path="/neighborhoods/inspirada" />
 
             <p className="text-xl text-slate-600">
-              2,000-acre Henderson campus, 30–40 minutes from the office. $525K
-              median, 23 DOM, 98 listings (January 2026) with Dr. Jan Duffy.
+              2,000-acre Henderson campus, 30–40 minutes from the office. Tour it with Dr. Jan Duffy.
             </p>
             <div className="mt-8">
               <CtaActions variant="onLight" />
@@ -66,35 +65,37 @@ export default function InspiradaPage() {
             className="mb-16 bg-blue-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto"
             data-market-snapshot="/neighborhoods/inspirada"
           >
-            <h2 className="scroll-mt-32 text-2xl font-bold mb-8 text-center">
-              98 listings, 23 days — January 2026 Inspirada rec-campus snapshot
+            <h2 className="scroll-mt-32 text-2xl font-bold mb-2 text-center">
+              ZIP 89044 home sales, November 2026
             </h2>
+            <p className="text-slate-400 text-sm text-center mb-8">
+              ZIP 89044, which includes Inspirada · Source: Rechat market data, November 2026
+            </p>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
-                <div className="text-3xl font-bold text-blue-400 mb-1">
-                  $525,000
-                </div>
-                <div className="text-slate-300 text-sm">Median Home Price</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">$478,250</div>
+                <div className="text-slate-300 text-sm">Median Sale Price</div>
+                <div className="text-slate-400 text-xs mt-1">Homes sold in November</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">
-                  23 Days
-                </div>
-                <div className="text-slate-300 text-sm">
-                  Avg. Days on Market
-                </div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">28</div>
+                <div className="text-slate-300 text-sm">Homes Sold</div>
+                <div className="text-slate-400 text-xs mt-1">In November 2026</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">98</div>
-                <div className="text-slate-300 text-sm">Active Listings</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">248</div>
+                <div className="text-slate-300 text-sm">Homes for Sale</div>
+                <div className="text-slate-400 text-xs mt-1">Active listings</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">
-                  +5.0%
-                </div>
-                <div className="text-slate-300 text-sm">YoY Appreciation</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">37 Days</div>
+                <div className="text-slate-300 text-sm">Median Days on Market</div>
+                <div className="text-slate-400 text-xs mt-1">Homes sold in November</div>
               </div>
             </div>
+            <p className="text-slate-300 text-sm text-center max-w-3xl mx-auto mt-8">
+              ZIP 89044 also takes in Anthem-area neighborhoods outside Inspirada, so ask us for Inspirada sales on their own.
+            </p>
           </section>
 
           {/* Main Content */}
@@ -136,15 +137,7 @@ export default function InspiradaPage() {
               <VillageDetails path="/neighborhoods/inspirada" />
 
               <p className="mt-8">
-                The current Inspirada market shows{" "}
-                <strong>98 active listings</strong> with homes averaging{" "}
-                <strong>23 days on market</strong>—reflecting demand for the
-                Town Center rec campus. The median price of{" "}
-                <strong>$525,000</strong> represents solid 5.0% year-over-year
-                appreciation. New construction from builders like Toll Brothers,
-                Lennar, and Beazer ranges from $450,000 to $750,000, while
-                resales with resale yards with mature trees and upgraded
-                features offer compelling alternatives.
+                In November 2026, 28 homes sold in ZIP 89044, which includes Inspirada, at a median price of $478,250, and 248 homes were for sale. Source: Rechat market data, November 2026. For the whole Las Vegas Valley, Las Vegas REALTORS® reported a $476,000 single-family median for November 2026, down 2.7% from a year earlier, with nearly a 7-month supply of homes.
               </p>
               <p>
                 Choosing Dr. Jan Duffy for your Inspirada purchase means working
@@ -175,7 +168,7 @@ export default function InspiradaPage() {
           </section>
         </div>
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: January 2026
+          Last Updated: December 26, 2026
         </div>
       </main>
       <RealScoutListings />

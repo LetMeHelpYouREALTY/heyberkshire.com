@@ -12,9 +12,9 @@ import { pageMetadata, absoluteUrl } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
   path: "/market-update",
-  title: "Las Vegas Market Update | January 2026",
+  title: "Las Vegas Market Update | November 2026",
   description:
-    "Weekly Las Vegas real estate market update. Get the latest stats, notable sales, and expert analysis from Dr. Jan Duffy.",
+    "November 2026 Las Vegas real estate market update. Valley figures from Las Vegas REALTORS® and area figures from Rechat market data from Dr. Jan Duffy.",
   keywords: [
     "Berkshire Hathaway HomeServices Las Vegas market update",
     "Las Vegas real estate market",
@@ -27,11 +27,11 @@ export const metadata: Metadata = pageMetadata({
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "NewsArticle",
-  headline: "Las Vegas Real Estate Market Update - Week of January 20, 2026",
+  headline: "Las Vegas Real Estate Market Update - November 2026",
   description:
-    "Weekly Las Vegas Valley market analysis from Dr. Jan Duffy: trends, statistics, and what changed this week.",
-  datePublished: "2026-01-20",
-  dateModified: "2026-01-24",
+    "November 2026 Las Vegas Valley market figures from Dr. Jan Duffy: valley numbers from Las Vegas REALTORS® and area numbers from Rechat market data.",
+  datePublished: "2026-12-26",
+  dateModified: "2026-12-26",
   author: {
     "@type": "Person",
     name: "Dr. Jan Duffy",
@@ -61,7 +61,7 @@ export default function MarketUpdatePage() {
           <div className="max-w-4xl mx-auto text-center mb-12">
             <div className="inline-flex items-center bg-blue-100 text-blue-800 px-4 py-2 rounded-full text-sm font-semibold mb-6">
               <Calendar className="h-4 w-4 mr-2" />
-              Week of January 20, 2026
+              November 2026 Numbers
             </div>
             <h1 className="text-4xl md:text-5xl font-bold text-slate-900 mb-4">
               Las Vegas Market Update
@@ -69,7 +69,7 @@ export default function MarketUpdatePage() {
             <HeadingPhoto path="/market-update" />
 
             <p className="text-xl text-slate-600">
-              Your weekly insider report on Las Vegas Valley real estate from
+              November 2026 Las Vegas Valley real estate figures from
               Dr. Jan Duffy
             </p>
             <div className="flex items-center justify-center mt-6 text-slate-500 text-sm">
@@ -94,10 +94,10 @@ export default function MarketUpdatePage() {
           {/* CTA */}
           <section className="text-center bg-blue-600 text-white rounded-sm p-8 md:p-12 max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              Price this week against your APN at the office
+              Price this month against your APN at the office
             </h2>
             <p className="text-xl text-blue-100 mb-8">
-              $452,500 median is a snapshot. Bring the address to the office.
+              The $476,000 valley median is not your home&apos;s value. Bring the address to the office.
             </p>
             <CtaActions variant="onDark" />
           </section>
@@ -127,7 +127,7 @@ export default function MarketUpdatePage() {
           </section>
         </div>
         <div className="text-center text-sm text-slate-500 mt-12">
-          Last Updated: January 24, 2026 | Data Source: Las Vegas REALTORS® MLS
+          Last Updated: December 26, 2026 | Valley figures: Las Vegas REALTORS®, November 2026 · Area figures: Rechat market data, November 2026
         </div>
       </main>
       <RealScoutListings />
