@@ -31,7 +31,7 @@ export const supportFaqs: Record<string, SupportFaqCopy> = {
       },
       {
         q: "What hours can I reach Dr. Jan?",
-        a: "Monday–Friday 9am–6pm, Saturday 10am–4pm, Sunday by appointment. Book a call and Google Reviews are in the footer on every page.",
+        a: "Monday–Friday 9am–6pm, Saturday 10am–4pm, Sunday by appointment. You can book a call from any page.",
       },
       {
         q: "Are buyer-broker fees posted as a number on the homepage?",

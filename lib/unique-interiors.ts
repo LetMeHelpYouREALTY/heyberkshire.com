@@ -226,7 +226,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     ],
     h3: "Office hours and how to start",
     h3Body:
-      "Mon–Fri 9am–6pm, Sat 10am–4pm, Sunday by appointment. Book a consult, then we drive. Book a call and Google Reviews links are in the footer on every page.",
+      "Mon–Fri 9am–6pm, Sat 10am–4pm, Sunday by appointment. Book a consult, then we drive. You can book a call from any page.",
   },
   "/about": {
     h2: "Meet Dr. Jan Duffy at the office, not a call center",
