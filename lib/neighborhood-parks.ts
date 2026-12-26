@@ -39,7 +39,7 @@ export const neighborhoodParks: Record<string, NeighborhoodParkCopy> = {
       },
       {
         name: "Angel Park Golf Club",
-        note: "Two public courses, 36 holes, on the west-valley side toward Summerlin. Call the office to sequence golf vs the 120-acre park.",
+        note: "Two public courses, 36 holes, on the west-valley side toward Summerlin. Call Dr. Jan to sequence golf vs the 120-acre park.",
       },
     ],
   },

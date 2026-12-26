@@ -202,7 +202,7 @@ export default function ListingsPage() {
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
               Nevada has no state income tax. Confirm the week you tour: under
               $400K condos and townhomes, $400K–$600K at 1,800–2,400 sq ft
-              typical, $1M+ guard-gated product. Call the office from the
+              typical, $1M+ guard-gated product. Call Dr. Jan from the
               office.
             </p>
             <div className="space-y-4">

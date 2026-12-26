@@ -107,7 +107,7 @@ export const neighborhoodAmenities: Record<string, NeighborhoodAmenityCopy> = {
       },
       {
         name: "Centennial Hills Hospital",
-        note: "Northwest ER pin on the same US-95 corridor. Call the office to sequence the drive.",
+        note: "Northwest ER pin on the same US-95 corridor. Call Dr. Jan to sequence the drive.",
       },
     ],
   },

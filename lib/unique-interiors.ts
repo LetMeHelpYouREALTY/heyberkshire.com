@@ -23,7 +23,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     ],
     h3: "Red Rock trailheads and named campuses on the same loop",
     h3Body:
-      "Scenic Drive and Red Rock Canyon trailheads sit west of the villages. Named campuses on the same west-valley loop include Palo Verde High School, West Career & Technical Academy, and Sig Rogich Middle School. Call the office to lock a same-afternoon village tour.",
+      "Scenic Drive and Red Rock Canyon trailheads sit west of the villages. Named campuses on the same west-valley loop include Palo Verde High School, West Career & Technical Academy, and Sig Rogich Middle School. Call Dr. Jan to lock a same-afternoon village tour.",
   },
   "/neighborhoods/the-ridges": {
     h2: "Guard-gate timing for The Ridges estate showings",
@@ -35,7 +35,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     ],
     h3: "Pool terraces and valley overlooks on the showing route",
     h3Body:
-      "Most Ridges tours include the club campus, selected ridge streets, and a return to Downtown Summerlin if you also want retail context. Call the office for a private gate window.",
+      "Most Ridges tours include the club campus, selected ridge streets, and a return to Downtown Summerlin if you also want retail context. Call Dr. Jan for a private gate window.",
   },
   "/neighborhoods/southern-highlands": {
     h2: "South-valley golf and ridge streets in one tour block",
@@ -47,7 +47,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     ],
     h3: "Clubhouse, fairways, and I-15 access",
     h3Body:
-      "Ask for current HOA dues, golf membership rules, and commute minutes to Harry Reid International Airport. Call the office to schedule the south-valley block from the office.",
+      "Ask for current HOA dues, golf membership rules, and commute minutes to Harry Reid International Airport. Call Dr. Jan to schedule the south-valley block from the office.",
   },
   "/neighborhoods/skye-canyon": {
     h2: "Skye Canyon model rows and resale streets in one northwest loop",
@@ -59,7 +59,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     ],
     h3: "Trails, splash pad, and northwest commute minutes",
     h3Body:
-      "Resort pool, splash pad, sports courts, and desert trails are the amenity core. Call the office to register and tour the same day.",
+      "Resort pool, splash pad, sports courts, and desert trails are the amenity core. Call Dr. Jan to register and tour the same day.",
   },
   "/neighborhoods/centennial-hills": {
     h2: "Mountain-view streets near Floyd Lamb",
@@ -71,7 +71,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     ],
     h3: "Arbor View High School commute, not slogans",
     h3Body:
-      "Named campuses and drive times replace generic school talk. Call the office with the addresses you want timed from the office.",
+      "Named campuses and drive times replace generic school talk. Call Dr. Jan with the addresses you want timed from the office.",
   },
   "/neighborhoods/green-valley": {
     h2: "Green Valley trees, golf, and The District as a Henderson block",
@@ -83,7 +83,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     ],
     h3: "The District as the tour midpoint",
     h3Body:
-      "We often park at The District, then fan out to golf-course HOAs and interior streets. Call the office to start that Henderson block from the office.",
+      "We often park at The District, then fan out to golf-course HOAs and interior streets. Call Dr. Jan to start that Henderson block from the office.",
   },
   "/neighborhoods/inspirada": {
     h2: "Inspirada amenity center and builder rows as a south Henderson block",
@@ -95,7 +95,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     ],
     h3: "Central park and rec campus on the same stop",
     h3Body:
-      "Square footage, HOA dues, and park acreage are the comparison points—not slogans. Call the office to schedule the south Henderson block.",
+      "Square footage, HOA dues, and park acreage are the comparison points—not slogans. Call Dr. Jan to schedule the south Henderson block.",
   },
   "/neighborhoods/henderson": {
     h2: "Henderson villages sequenced from one west-valley start",
@@ -119,7 +119,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     ],
     h3: "Trailhead first, then streets",
     h3Body:
-      "We start at the trailhead so you see the recreation campus, then drive listing streets. Call the office to lock the southwest loop.",
+      "We start at the trailhead so you see the recreation campus, then drive listing streets. Call Dr. Jan to lock the southwest loop.",
   },
   "/neighborhoods/north-las-vegas": {
     h2: "Aliante, Craig Road, and new villages grouped as a north tour",
@@ -155,7 +155,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     ],
     h3: "Golf fairways against the McCullough Range",
     h3Body:
-      "Bring the HOA packet questions to the office, then we tour fairway vs interior streets. Call the office to book the Henderson 55+ block.",
+      "Bring the HOA packet questions to the office, then we tour fairway vs interior streets. Call Dr. Jan to book the Henderson 55+ block.",
   },
   "/55-plus-communities/trilogy-summerlin": {
     h2: "Trilogy clubhouse, spa, and Shea plans on the office side of the valley",
@@ -191,7 +191,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     ],
     h3: "Boutique clubhouse and pool, not a mega rec campus",
     h3Body:
-      "If you want fewer homes and a staffed gate in Henderson, Solera is the comparison to Sun City Anthem. Call the office to see both in one Henderson 55+ block only if that is the brief.",
+      "If you want fewer homes and a staffed gate in Henderson, Solera is the comparison to Sun City Anthem. Call Dr. Jan to see both in one Henderson 55+ block only if that is the brief.",
   },
   "/55-plus-communities/sun-city-aliante": {
     h2: "18-hole course and rec campus next to the Aliante retail strip",
@@ -203,7 +203,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     ],
     h3: "Rec campus first, then fairway vs interior lots",
     h3Body:
-      "We time Craig Road and I-15 commutes if you still work. Call the office to book the north 55+ loop.",
+      "We time Craig Road and I-15 commutes if you still work. Call Dr. Jan to book the north 55+ loop.",
   },
   "/55-plus-communities/del-webb-lake-las-vegas": {
     h2: "Lake-adjacent Del Webb plans as an east-Henderson half day",
@@ -218,7 +218,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
   },
   "/": {
     h2: "Same-day Summerlin-then-Henderson routing",
-    body: "Buyer and seller appointments start at the office. We loop Summerlin first (10–15 minutes) and Henderson second (25–35 minutes) so you are not crisscrossing I-15.",
+    body: "Buyer and seller appointments start with a call to Dr. Jan. We loop Summerlin first (10–15 minutes) and Henderson second (25–35 minutes) so you are not crisscrossing I-15.",
     facts: [
       "Call or text Dr. Jan",
       "Call or text Dr. Jan for a same-day showing window",
@@ -238,7 +238,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     ],
     h3: "Parking, hours, and the consult desk",
     h3Body:
-      "Bring pre-approval or an APN. Call the office if you need a Sunday appointment.",
+      "Bring pre-approval or an APN. Call Dr. Jan if you need a Sunday appointment.",
   },
   "/contact": {
     h2: "Walk-in desk and Calendly showings from the same pin",
@@ -250,7 +250,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     ],
     h3: "What to bring to the contact desk",
     h3Body:
-      "Photo ID, lender contact, and target ZIPs. We map commute minutes before the first tour. Call the office if you are already in the parking lot.",
+      "Photo ID, lender contact, and target ZIPs. We map commute minutes before the first tour. Call Dr. Jan if you are already in the parking lot.",
   },
   "/google-business": {
     h2: "This page exists so Maps, GBP, and the website say the same thing",
@@ -269,16 +269,16 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     body: "Bring loan pre-approval and a target ZIP to the office. We map commute minutes to listings from this desk instead of answering with valley-wide averages only.",
     facts: [
       "FAQs below are Fair Housing-safe: square footage, amenities, named campuses, commute times",
-      "Call the office",
+      "Call Dr. Jan",
       "Questions answered by Dr. Jan, not a call center",
     ],
     h3: "Still stuck after the accordion",
     h3Body:
-      "Call the office or book Calendly. Dr. Jan Duffy will answer from the actual addresses you care about.",
+      "Call Dr. Jan or book Calendly. Dr. Jan Duffy will answer from the actual addresses you care about.",
   },
   "/services": {
     h2: "Buy, sell, 55+, and relocation paperwork start at one desk",
-    body: "Each service meeting starts at the office so MLS, showing routes, and paperwork use the same west-valley start.",
+    body: "Each service meeting starts with a call to Dr. Jan so MLS, showing routes, and paperwork use the same west-valley start.",
     facts: [
       "Buyer representation, listing, 55+ campuses, California relocation",
       "RealScout handles property matching; we do not duplicate that engine",
@@ -298,7 +298,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     ],
     h3: "What we will not do",
     h3Body:
-      "No unsecured key photos, no off-platform wire instructions. Call the office if a message claiming to be Dr. Jan asks you to change wiring details.",
+      "No unsecured key photos, no off-platform wire instructions. Call Dr. Jan if a message claiming to be Dr. Jan asks you to change wiring details.",
   },
   "/listings": {
     h2: "Live MLS search, then a sequenced tour from the office",
@@ -306,11 +306,11 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     facts: [
       "Agent ID QWdlbnQtMjI1MDUw on RealScout widgets",
       "MLS disclaimer and listing attribution stay visible",
-      "Same-day tours start at the office",
+      "Same-day tours start with a call to Dr. Jan",
     ],
     h3: "How to use the live search without getting lost",
     h3Body:
-      "Filter beds, baths, and square footage, save the list, then call the office. We will not tour 12 ZIPs in one day.",
+      "Filter beds, baths, and square footage, save the list, then call Dr. Jan. We will not tour 12 ZIPs in one day.",
   },
   "/home-valuation": {
     h2: "Comps at the desk, then photos at the house",
@@ -318,11 +318,11 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     facts: [
       "CMA review on-site or at your property",
       "Marketing scope is set before the photographer is booked",
-      "Call the office",
+      "Call Dr. Jan",
     ],
     h3: "What a priced-to-comps listing looks like",
     h3Body:
-      "Days on market climb when the ask ignores last month's closes. Call the office for a CMA that starts at this office.",
+      "Days on market climb when the ask ignores last month's closes. Call Dr. Jan for a CMA that starts at this office.",
   },
   "/new-construction": {
     h2: "Register the buyer agent before any model-home visit",
@@ -334,19 +334,19 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     ],
     h3: "Northwest vs south Henderson builder rows",
     h3Body:
-      "We pick one builder corridor per tour day. Call the office to register, then drive.",
+      "We pick one builder corridor per tour day. Call Dr. Jan to register, then drive.",
   },
   "/buyers": {
     h2: "Pre-approval, search criteria, and first-tour routing at one desk",
     body: "Buyer-agent onboarding happens at the office so you are not touring without a plan. RealScout does matching; we sequence the drives and the offer.",
     facts: [
       "Named campuses and commute minutes, not school ratings as slogans",
-      "Call the office to start",
+      "Call Dr. Jan to start",
       "RealScout does the live MLS matching",
     ],
     h3: "Keys-on-the-counter is the last step, not the first",
     h3Body:
-      "Search, tour, offer, inspection, close. Call the office when pre-approval is in hand.",
+      "Search, tour, offer, inspection, close. Call Dr. Jan when pre-approval is in hand.",
   },
   "/buyers/first-time-buyers": {
     h2: "FHA, VA, and Nevada down-payment programs before the first tour",
@@ -354,7 +354,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     facts: [
       "Lender intro and program checklist at this desk",
       "Arbor View High School and Legacy High School commute mapping by address",
-      "Call the office",
+      "Call Dr. Jan",
     ],
     h3: "Entry ZIPs without guessing prices",
     h3Body:
@@ -370,7 +370,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     ],
     h3: "Three-day itinerary, not a week of wasted drives",
     h3Body:
-      "Day 1 Summerlin, Day 2 Henderson, Day 3 55+ or new construction. Call the office to lock dates.",
+      "Day 1 Summerlin, Day 2 Henderson, Day 3 55+ or new construction. Call Dr. Jan to lock dates.",
   },
   "/buyers/luxury-homes-las-vegas": {
     h2: "Private luxury search—gate codes stay off group texts",
@@ -378,7 +378,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     facts: [
       "H1 on this URL: Private Luxury Home Search in Las Vegas",
       "Silverado High School commute is a Henderson luxury check when relevant",
-      "Call the office",
+      "Call Dr. Jan",
     ],
     h3: "Infinity-pool estates vs golf-course lots",
     h3Body:
@@ -389,7 +389,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     body: "Listing prep happens at the office, then we go on-site. Homes priced above last month's closes sit. We price to the comps and launch marketing once photos are done.",
     facts: [
       "Photographer and copy are booked after the walkthrough",
-      "Call the office for a listing appointment",
+      "Call Dr. Jan for a listing appointment",
       "",
     ],
     h3: "Staged living room is a tactic, not a slogan",
@@ -401,7 +401,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     facts: [
       "Two stops on tour days",
       "Palo Verde vs Coronado commute if campuses matter to the next house",
-      "Call the office",
+      "Call Dr. Jan",
     ],
     h3: "Do not list blind and then shop",
     h3Body:
@@ -413,7 +413,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     facts: [
       "HOA-maintained 55+ vs a smaller resale with a yard",
       "Age-restriction rules reviewed before you tour",
-      "Call the office",
+      "Call Dr. Jan",
     ],
     h3: "Square footage you will actually use",
     h3Body: "Measure furniture against plan widths at the office or the model.",
@@ -424,7 +424,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     facts: [
       "Corporate and individual relocations",
       "Named campuses and commute times for the destination if you stay local first",
-      "Call the office",
+      "Call Dr. Jan",
     ],
     h3: "Do not let two closings collide",
     h3Body: "Bring both contract drafts to the desk.",
@@ -434,7 +434,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     body: "Confidential file review is by appointment at the office. Court dates, attorney contacts, and lockbox rules are handled here—not in a public lobby conversation.",
     facts: [
       "Neutral process, documented access, written offers",
-      "Call the office to schedule a private slot",
+      "Call Dr. Jan to schedule a private slot",
       "Do not email sensitive orders to a shared inbox without a heads-up call",
     ],
     h3: "What to bring",
@@ -447,7 +447,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     facts: [
       "Palo Verde High School and Coronado High School commute mapping",
       "HOA dues and park acreage as comparison points",
-      "Call the office",
+      "Call Dr. Jan",
     ],
     h3: "Remote buying is possible; the tour week still starts here",
     h3Body: "Video walkthroughs, then a concentrated trip.",
@@ -458,7 +458,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     facts: [
       "Downtown and mid-rise product vs suburban 3/2 rentals",
       "Named campus commutes only as a location fact, not a targeting pitch",
-      "Call the office",
+      "Call Dr. Jan",
     ],
     h3: "Do not buy the photo; buy the lease math",
     h3Body: "Bring target cap rate and cash-to-close.",
@@ -469,7 +469,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     facts: [
       "H1 here: List or Buy Las Vegas Luxury Homes With Dr. Jan Duffy",
       "Buyer-only search lives at /buyers/luxury-homes-las-vegas",
-      "Call the office",
+      "Call Dr. Jan",
     ],
     h3: "Gate access is a logistics problem",
     h3Body: "We confirm HOA vendor lists and drone rules before listing day.",
@@ -479,8 +479,8 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     body: "Brand questions are answered on-site: referral network, listing marketing samples, and who actually answers the phone. Dr. Jan Duffy, Las Vegas REALTOR®.",
     facts: [
       "Global referral network for inbound and outbound moves",
-      "Local showing still starts at the office",
-      "Call the office",
+      "Local showing still starts with a call to Dr. Jan",
+      "Call Dr. Jan",
     ],
     h3: "Reputation is the brokerage; the work is the agent",
     h3Body: "Ask who photographs, who writes remarks, who negotiates.",
@@ -491,7 +491,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     facts: [
       "Valley median often cited near $450,000 (January 2026)",
       "Summerlin median often cited near $625,000",
-      "Call the office to interpret YOUR address",
+      "Call Dr. Jan to interpret YOUR address",
     ],
     h3: "Skyline photos are context; comps are the decision",
     h3Body: "Bring the address.",
@@ -502,7 +502,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     facts: [
       "DOM and inventory move; we will not invent a rate or a price",
       "Office hours Mon–Fri 9am–6pm, Sat 10am–4pm",
-      "Call the office",
+      "Call Dr. Jan",
     ],
     h3: "Subscribe to a conversation, not a blast",
     h3Body: "If you want the update applied to a listing, send the APN.",
@@ -513,7 +513,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     facts: [
       "Report date on this page: January 2026",
       "Area breakdown is not a substitute for a CMA on one APN",
-      "Call the office",
+      "Call Dr. Jan",
     ],
     h3: "Snapshot vs decision",
     h3Body:
@@ -521,11 +521,11 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
   },
   "/neighborhoods": {
     h2: "Two contrasting areas from one west-valley start",
-    body: "Neighborhood comparison starts at the office. Example: Summerlin (10–15 min) vs Green Valley (25–35 min) in one afternoon so the difference is trees, HOA, and commute—not a slogan.",
+    body: "Neighborhood comparison starts with a call to Dr. Jan. Example: Summerlin (10–15 min) vs Green Valley (25–35 min) in one afternoon so the difference is trees, HOA, and commute—not a slogan.",
     facts: [
       "Each community page has its own H1 photo and drive-time note",
       "Named campuses and commute times, not ratings as marketing",
-      "Call the office",
+      "Call Dr. Jan",
     ],
     h3: "Do not pick a ZIP from a card grid alone",
     h3Body: "Open the community page, then book the drive.",
@@ -536,7 +536,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     facts: [
       "Price bands on this hub span roughly $280,000–$1.2 million depending on campus",
       "California relocators: we still tour by amenity, not by slogan",
-      "Call the office",
+      "Call Dr. Jan",
     ],
     h3: "HOPA 80/20 vs all-residents-55+",
     h3Body:

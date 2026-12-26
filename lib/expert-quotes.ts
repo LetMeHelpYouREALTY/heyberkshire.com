@@ -14,7 +14,7 @@ export const expertQuotes: Record<string, ExpertQuoteCopy> = {
   "/neighborhoods": {
     h2: "I will not let you pick a ZIP from the card grid",
     quote:
-      "From the office we time one west loop and one Henderson loop. Summerlin is 10–15 minutes. Green Valley is 25–35. You compare parking, trees, and rec campuses — not a slogan. Call the office with two ZIPs.",
+      "From the office we time one west loop and one Henderson loop. Summerlin is 10–15 minutes. Green Valley is 25–35. You compare parking, trees, and rec campuses — not a slogan. Call Dr. Jan with two ZIPs.",
   },
   "/neighborhoods/summerlin": {
     h2: "Which Summerlin village I drive first from the office",
@@ -24,7 +24,7 @@ export const expertQuotes: Record<string, ExpertQuoteCopy> = {
   "/neighborhoods/the-ridges": {
     h2: "Gate lists stay off the group text",
     quote:
-      "Ridges appointments are booked from the office so the guard list is confirmed that morning. Typical run is 15–20 minutes. I do not text estate addresses on unsecured threads. Call the office for a private gate window.",
+      "Ridges appointments are booked from the office so the guard list is confirmed that morning. Typical run is 15–20 minutes. I do not text estate addresses on unsecured threads. Call Dr. Jan for a private gate window.",
   },
   "/neighborhoods/southern-highlands": {
     h2: "South-valley golf is its own I-15 block",
@@ -34,7 +34,7 @@ export const expertQuotes: Record<string, ExpertQuoteCopy> = {
   "/neighborhoods/skye-canyon": {
     h2: "Register at the desk before any Skye Canyon model row",
     quote:
-      "Builder registration happens at the office first. Then we walk Skye Center and Floyd Lamb on one northwest loop. Do not add Downtown Summerlin on the same clock. Call the office before the first model visit.",
+      "Builder registration happens at the office first. Then we walk Skye Center and Floyd Lamb on one northwest loop. Do not add Downtown Summerlin on the same clock. Call Dr. Jan before the first model visit.",
   },
   "/neighborhoods/centennial-hills": {
     h2: "Arbor View commute minutes, then the 120-acre park",
@@ -49,7 +49,7 @@ export const expertQuotes: Record<string, ExpertQuoteCopy> = {
   "/neighborhoods/henderson": {
     h2: "Two Henderson villages, one east afternoon",
     quote:
-      "I pick Green Valley trees or Inspirada rec — not both plus Water Street on the first east day. The office is 25–35 minutes west. Square footage, HOA dues, and park acreage are the comparison points. Call the office with the commute target.",
+      "I pick Green Valley trees or Inspirada rec — not both plus Water Street on the first east day. The office is 25–35 minutes west. Square footage, HOA dues, and park acreage are the comparison points. Call Dr. Jan with the commute target.",
   },
   "/neighborhoods/inspirada": {
     h2: "Town Center pool before any builder model",
@@ -84,7 +84,7 @@ export const expertQuotes: Record<string, ExpertQuoteCopy> = {
   "/55-plus-communities/trilogy-summerlin": {
     h2: "Club restaurant and spa — not a four-building Sun City campus",
     quote:
-      "Trilogy sits 10–20 minutes from the office. Rec is clubhouse-scale: restaurant, spa, pool terrace. I do not mix this with a Henderson Anthem day. Call the office to sequence the west-valley stop.",
+      "Trilogy sits 10–20 minutes from the office. Rec is clubhouse-scale: restaurant, spa, pool terrace. I do not mix this with a Henderson Anthem day. Call Dr. Jan to sequence the west-valley stop.",
   },
   "/55-plus-communities/heritage-stonebridge": {
     h2: "Staffed gate, then Downtown Summerlin",
@@ -109,12 +109,12 @@ export const expertQuotes: Record<string, ExpertQuoteCopy> = {
   "/": {
     h2: "Same-day routing with Dr. Jan, not a call center",
     quote:
-      "Buyer and seller appointments start at the office. Summerlin first, Henderson second, so you are not crisscrossing I-15.",
+      "Buyer and seller appointments start with a call to Dr. Jan. Summerlin first, Henderson second, so you are not crisscrossing I-15.",
   },
   "/about": {
     h2: "Appointments are at the office",
     quote:
-      "I do not route you through a call center. Walk in during posted hours or book Calendly. Bring pre-approval or an APN. Call the office for a Sunday window.",
+      "I do not route you through a call center. Walk in during posted hours or book Calendly. Bring pre-approval or an APN. Call Dr. Jan for a Sunday window.",
   },
   "/contact": {
     h2: "Calendly showings and documents",
@@ -134,7 +134,7 @@ export const expertQuotes: Record<string, ExpertQuoteCopy> = {
   "/services": {
     h2: "Buy, sell, 55+, and relocation paperwork share one desk",
     quote:
-      "Each service meeting starts at the office so MLS, showing routes, and HOA packets use the same west-valley start. Do not split the file across three offices.",
+      "Each service meeting starts with a call to Dr. Jan so MLS, showing routes, and HOA packets use the same west-valley start. Do not split the file across three offices.",
   },
   "/security-policy": {
     h2: "Showing access stays at the office, not unsecured email",
@@ -144,7 +144,7 @@ export const expertQuotes: Record<string, ExpertQuoteCopy> = {
   "/listings": {
     h2: "Save the RealScout results, then we sequence the tour",
     quote:
-      "Live MLS search sits on RealScout. I sequence Summerlin, Henderson, or 55+ stops from the office so you are not hopscotching I-15. Call the office with the saved-search link.",
+      "Live MLS search sits on RealScout. I sequence Summerlin, Henderson, or 55+ stops from the office so you are not hopscotching I-15. Call Dr. Jan with the saved-search link.",
   },
   "/home-valuation": {
     h2: "Bring the APN — we do not price from a Zestimate screenshot",
@@ -154,7 +154,7 @@ export const expertQuotes: Record<string, ExpertQuoteCopy> = {
   "/new-construction": {
     h2: "Do not walk a model unescorted — register Dr. Jan first",
     quote:
-      "Most builders require Dr. Jan on the first visit. Registration happens at the office, then Skye Canyon, Inspirada, or Mountains Edge rows. Call the office before you walk a model unescorted.",
+      "Most builders require Dr. Jan on the first visit. Registration happens at the office, then Skye Canyon, Inspirada, or Mountains Edge rows. Call Dr. Jan before you walk a model unescorted.",
   },
   "/buyers": {
     h2: "Pre-approval and first-tour routing at one desk",
@@ -169,17 +169,17 @@ export const expertQuotes: Record<string, ExpertQuoteCopy> = {
   "/buyers/california-relocator": {
     h2: "California sale proceeds vs Las Vegas ZIP targets",
     quote:
-      "We compare your net to Summerlin vs Henderson vs North Las Vegas before a tour week. Nevada has no state income tax — that is a tax fact, not a slogan. Call the office for a video intake from the office.",
+      "We compare your net to Summerlin vs Henderson vs North Las Vegas before a tour week. Nevada has no state income tax — that is a tax fact, not a slogan. Call Dr. Jan for a video intake from the office.",
   },
   "/buyers/luxury-homes-las-vegas": {
     h2: "Gate codes stay off group texts",
     quote:
-      "Ridges, Southern Highlands, and Lake Las Vegas windows are confirmed from the office. I do not send luxury addresses on unsecured threads. Call the office for a private showing block.",
+      "Ridges, Southern Highlands, and Lake Las Vegas windows are confirmed from the office. I do not send luxury addresses on unsecured threads. Call Dr. Jan for a private showing block.",
   },
   "/sellers": {
     h2: "Day-one pricing from comps, not from a portal estimate",
     quote:
-      "We pull comps at the desk, then go on-site for photos. Overpricing from a Zestimate costs days on market. Call the office with the APN. ",
+      "We pull comps at the desk, then go on-site for photos. Overpricing from a Zestimate costs days on market. Call Dr. Jan with the APN. ",
   },
   "/sellers/move-up": {
     h2: "Your current house and the next ZIP share one tour clock",
@@ -209,7 +209,7 @@ export const expertQuotes: Record<string, ExpertQuoteCopy> = {
   "/investment-properties": {
     h2: "Check HOA rental caps at the desk before any investment loop",
     quote:
-      "North Las Vegas, Henderson, and southwest ZIP clusters are not interchangeable. We check HOA rental caps at the office before we tour. Call the office with the APN list.",
+      "North Las Vegas, Henderson, and southwest ZIP clusters are not interchangeable. We check HOA rental caps at the office before we tour. Call Dr. Jan with the APN list.",
   },
   "/luxury-homes": {
     h2: "Ridges, Highlands, or Lake Las Vegas — pick the first gate",

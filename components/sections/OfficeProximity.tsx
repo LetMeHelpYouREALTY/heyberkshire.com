@@ -95,7 +95,7 @@ const byPath: Record<string, PlaceDrive> = {
   "/": {
     place: "Las Vegas, Henderson, and Summerlin tours",
     driveMinutes: "same day from the office",
-    note: "Buyer and seller appointments start at the west-valley office, then loop Summerlin first and Henderson second.",
+    note: "Buyer and seller appointments start with a call to Dr. Jan, then we loop Summerlin first and Henderson second.",
   },
   "/about": {
     place: "an in-person consult with Dr. Jan Duffy",

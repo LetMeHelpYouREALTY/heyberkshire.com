@@ -186,7 +186,7 @@ export default function RelocationPage() {
               Summerlin, Henderson, or 55+ — one ZIP per inbound afternoon
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              Inbound itineraries start at the office. Named campuses, commute
+              Inbound itineraries start with a call to Dr. Jan. Named campuses, commute
               minutes, trailheads, and HOA packets are compared at the desk,
               then we drive one ZIP. We will not tour twelve ZIPs the day you
               land.
@@ -291,7 +291,7 @@ export default function RelocationPage() {
               California paycheck, Nevada PITI — run the net at the office
             </h2>
             <p className="text-blue-100 text-center max-w-3xl mx-auto mb-8">
-              California to Nevada inbound files start at the office, the
+              California to Nevada inbound files start with a call to Dr. Jan, the
               office. Housing prices 40–60% below many California coastal cities
               is a comparison, not a guarantee. No Nevada state income tax is a
               line item on the net sheet.

@@ -27,7 +27,7 @@ export const communityHighlights: Record<string, CommunityHighlightCopy> = {
       },
       {
         name: "Nine golf campuses including Red Rock Country Club",
-        note: "Public and private courses sit on the same west clock as Downtown Summerlin. Call the office to sequence golf streets vs interior lots.",
+        note: "Public and private courses sit on the same west clock as Downtown Summerlin. Call Dr. Jan to sequence golf streets vs interior lots.",
       },
     ],
   },
@@ -41,7 +41,7 @@ export const communityHighlights: Record<string, CommunityHighlightCopy> = {
       },
       {
         name: "Bear's Best Golf Club inside the plat",
-        note: "Jack Nicklaus tribute holes wind through the villages. We time the club campus before any public-mall stop. Call the office for a private gate window.",
+        note: "Jack Nicklaus tribute holes wind through the villages. We time the club campus before any public-mall stop. Call Dr. Jan for a private gate window.",
       },
     ],
   },
@@ -83,7 +83,7 @@ export const communityHighlights: Record<string, CommunityHighlightCopy> = {
       },
       {
         name: "Centennial Center on the Durango cluster",
-        note: "Target, Costco, and theatres without a Summerlin hopscotch. Call the office to time Arbor View High School by address after the park loop.",
+        note: "Target, Costco, and theatres without a Summerlin hopscotch. Call Dr. Jan to time Arbor View High School by address after the park loop.",
       },
     ],
   },
@@ -111,7 +111,7 @@ export const communityHighlights: Record<string, CommunityHighlightCopy> = {
       },
       {
         name: "MacDonald Highlands and Lake Las Vegas",
-        note: "Custom lots and shoreline product are a second Henderson clock. Call the office with the commute target (Strip, Harry Reid International, or a named campus).",
+        note: "Custom lots and shoreline product are a second Henderson clock. Call Dr. Jan with the commute target (Strip, Harry Reid International, or a named campus).",
       },
     ],
   },

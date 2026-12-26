@@ -23,19 +23,19 @@ export const supportFaqs: Record<string, SupportFaqCopy> = {
     items: [
       {
         q: "Where does a same-day Summerlin-then-Henderson tour actually start?",
-        a: "At the office. Summerlin first (10–15 minutes), Henderson second (25–35 minutes via I-215 east).",
+        a: "With a call to Dr. Jan. Summerlin first (10–15 minutes), Henderson second (25–35 minutes via I-215 east).",
       },
       {
         q: "Is the live MLS search on this homepage or on /listings?",
-        a: "RealScout widgets appear here and on /listings. Matching stays in RealScout; we sequence the drive from this desk. Agent ID QWdlbnQtMjI1MDUw. Call the office after you save a list.",
+        a: "RealScout widgets appear here and on /listings. Matching stays in RealScout; we sequence the drive from this desk. Agent ID QWdlbnQtMjI1MDUw. Call Dr. Jan after you save a list.",
       },
       {
-        q: "What hours is the office open for a walk-in?",
+        q: "What hours can I reach Dr. Jan?",
         a: "Monday–Friday 9am–6pm, Saturday 10am–4pm, Sunday by appointment. Book a call and Google Reviews are in the footer on every page.",
       },
       {
         q: "Are buyer-broker fees posted as a number on the homepage?",
-        a: "No. Buyer representation is typically paid by the listing side when the listing agreement allows it. Seller commission is negotiated in writing. Call the office for a cost walkthrough before you sign.",
+        a: "No. Buyer representation is typically paid by the listing side when the listing agreement allows it. Seller commission is negotiated in writing. Call Dr. Jan for a cost walkthrough before you sign.",
       },
     ],
   },
@@ -65,7 +65,7 @@ export const supportFaqs: Record<string, SupportFaqCopy> = {
     items: [
       {
         q: "Where do I see listing samples before I sign?",
-        a: "At the office. Brand questions are answered on-site: referral network, photography samples, and who actually answers the phone.",
+        a: "With a call to Dr. Jan. Brand questions are answered on-site: referral network, photography samples, and who actually answers the phone.",
       },
       {
         q: "How long has Dr. Jan Duffy been in real estate?",
@@ -86,7 +86,7 @@ export const supportFaqs: Record<string, SupportFaqCopy> = {
     items: [
       {
         q: "Is this page the live MLS search or a buyer-process explainer?",
-        a: "Live MLS search. RealScout widgets on this URL use agent ID QWdlbnQtMjI1MDUw. Buyer-process copy lives at /buyers. Filter beds, baths, and square footage, save the list, then call the office.",
+        a: "Live MLS search. RealScout widgets on this URL use agent ID QWdlbnQtMjI1MDUw. Buyer-process copy lives at /buyers. Filter beds, baths, and square footage, save the list, then call Dr. Jan.",
       },
       {
         q: "What inventory snapshot did this page last publish for January 2026?",
@@ -111,7 +111,7 @@ export const supportFaqs: Record<string, SupportFaqCopy> = {
       },
       {
         q: "How do I leave a Google review that actually helps the Maps listing?",
-        a: "Use the View Google Reviews button on this page. Mention the transaction type and the street or village you toured — not a protected-class slogan. Call the office if you cannot find the listing.",
+        a: "Use the View Google Reviews button on this page. Mention the transaction type and the street or village you toured — not a protected-class slogan. Call Dr. Jan if you cannot find the listing.",
       },
       {
         q: "Do GBP posts and photos on Google match this website?",
@@ -119,7 +119,7 @@ export const supportFaqs: Record<string, SupportFaqCopy> = {
       },
       {
         q: "Can I book a call and a same-day desk visit from this page?",
-        a: "Yes. Book a call, Call, and Reviews buttons are on this URL and in the footer. Walk-ins during posted hours start at the office. Call or text Dr. Jan if you are already in the parking lot.",
+        a: "Yes. Book a call, Call, and Reviews buttons are on this URL and in the footer. Walk-ins during posted hours start with a call to Dr. Jan. Call or text Dr. Jan if you are already in the parking lot.",
       },
     ],
   },
@@ -149,7 +149,7 @@ export const supportFaqs: Record<string, SupportFaqCopy> = {
     items: [
       {
         q: "Where are these 2026 forces applied to a specific ZIP?",
-        a: "At the office. California inbound demand, data-center hiring, no state income tax, new-construction inventory, and mortgage-rate ranges are briefing notes — not a forecast letter.",
+        a: "With a call to Dr. Jan. California inbound demand, data-center hiring, no state income tax, new-construction inventory, and mortgage-rate ranges are briefing notes — not a forecast letter.",
       },
       {
         q: "What median and DOM did the insights page last publish for January 2026?",
@@ -161,7 +161,7 @@ export const supportFaqs: Record<string, SupportFaqCopy> = {
       },
       {
         q: "How do I get a ZIP-level read instead of the valley average?",
-        a: "Book the desk or call the office. We map commute minutes, HOA dues, and recent comps for the villages you name — Palo Verde High School vs Coronado High School by street, not ratings.",
+        a: "Book the desk or call Dr. Jan. We map commute minutes, HOA dues, and recent comps for the villages you name — Palo Verde High School vs Coronado High School by street, not ratings.",
       },
     ],
   },
@@ -170,7 +170,7 @@ export const supportFaqs: Record<string, SupportFaqCopy> = {
     items: [
       {
         q: "What week does this update cover, and where do I get same-week comps?",
-        a: "This update covers the week of January 20, 2026. Call the office for same-week comps in your ZIP. Desk:",
+        a: "This update covers the week of January 20, 2026. Call Dr. Jan for same-week comps in your ZIP. Desk:",
       },
       {
         q: "What valley print did that week last publish?",

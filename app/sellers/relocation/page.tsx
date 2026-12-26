@@ -496,7 +496,7 @@ export default function RelocationPage() {
           {/* CTA */}
           <section className="text-center bg-blue-600 text-white rounded-sm p-8 md:p-12 max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              Call the office — listing window on this file, not a slogan
+              Call Dr. Jan — listing window on this file, not a slogan
             </h2>
             <p className="text-xl text-blue-100 mb-8">
               Let's create a relocation plan that works with your timeline. Dr.

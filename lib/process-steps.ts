@@ -40,7 +40,7 @@ export const processSteps: Record<string, ProcessCopy[]> = {
         },
         {
           title: "Keys after the occupancy date is on the calendar",
-          body: "Typical close is 30–45 days from acceptance. Call the office when the letter is in hand.",
+          body: "Typical close is 30–45 days from acceptance. Call Dr. Jan when the letter is in hand.",
         },
       ],
     },
@@ -48,7 +48,7 @@ export const processSteps: Record<string, ProcessCopy[]> = {
   "/listings": [
     {
       h2: "Filter this MLS, save addresses, then book — offer math lives on /buyers",
-      body: "This hub is inventory. Pre-approval, inspections, and closing are the buyers page. Agent ID QWdlbnQtMjI1MDUw. Call the office when two addresses are tour-ready.",
+      body: "This hub is inventory. Pre-approval, inspections, and closing are the buyers page. Agent ID QWdlbnQtMjI1MDUw. Call Dr. Jan when two addresses are tour-ready.",
       steps: [
         {
           title: "Set price and bed filters before you scroll",
@@ -64,7 +64,7 @@ export const processSteps: Record<string, ProcessCopy[]> = {
         },
         {
           title: "Book the showing clock, not a random open-house hopscotch",
-          body: "Call the office with the saved-search link. Same-day tours are available. Do not add twelve ZIPs to one afternoon.",
+          body: "Call Dr. Jan with the saved-search link. Same-day tours are available. Do not add twelve ZIPs to one afternoon.",
         },
         {
           title: "Leave the offer, inspection, and keys on the buyers page",
@@ -76,7 +76,7 @@ export const processSteps: Record<string, ProcessCopy[]> = {
   "/services": [
     {
       h2: "Intake, MLS filters, and closing paperwork — four clocks, one west-valley desk",
-      body: "Buyer, listing, 55+, and relocation files start at the office so showing routes and paperwork share one start.",
+      body: "Buyer, listing, 55+, and relocation files start with a call to Dr. Jan so showing routes and paperwork share one start.",
       steps: [
         {
           title: "Intake on address, timeline, and occupancy",
@@ -110,7 +110,7 @@ export const processSteps: Record<string, ProcessCopy[]> = {
         },
         {
           title: "Referral desks for inbound California and outbound states",
-          body: "Destination agents are briefed from this office. Local showings still start at the office — 10–15 minutes to most Summerlin villages.",
+          body: "Destination agents are briefed by Dr. Jan. Local showings start with a call — 10–15 minutes to most Summerlin villages.",
         },
       ],
     },
@@ -138,7 +138,7 @@ export const processSteps: Record<string, ProcessCopy[]> = {
         },
         {
           title: "Who does the work, not a slogan",
-          body: "Financial backing is the parent company name. Local showing still starts at the office.",
+          body: "Financial backing is the parent company name. Local showing still starts with a call to Dr. Jan.",
         },
         {
           title: "Closed-file street comps you can ask for at the desk",

@@ -443,7 +443,7 @@ export default function FiftyFiveCommunitiesPage() {
                     office
                   </h3>
                   <p className="text-slate-600 text-sm">
-                    Virtual tours and destination intros start at the office. We
+                    Virtual tours and destination intros start with a call to Dr. Jan. We
                     do not stack a Summerlin 55+ morning with a Henderson 55+
                     drive.
                   </p>
@@ -489,7 +489,7 @@ export default function FiftyFiveCommunitiesPage() {
             </h2>
             <p className="text-xl text-blue-100 mb-8">
               Sun City Summerlin is 10–15 minutes. Anthem campuses are 30–35.
-              Call the office with occupancy questions before we drive.
+              Call Dr. Jan with occupancy questions before we drive.
             </p>
             <CtaActions variant="onDark" />
             <p className="mt-4 text-blue-300 text-sm">

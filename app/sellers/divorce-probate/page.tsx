@@ -375,7 +375,7 @@ export default function DivorceProbatePage() {
           {/* CTA */}
           <section className="text-center bg-slate-800 text-white rounded-sm p-8 md:p-12 max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              Call the office — this file is not a group showing
+              Call Dr. Jan — this file is not a group showing
             </h2>
             <p className="text-xl text-slate-300 mb-8">
               Discuss your situation privately with Dr. Jan. No pressure, no

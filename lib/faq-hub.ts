@@ -26,7 +26,7 @@ export const faqHubCategories: FaqHubCategory[] = [
     items: [
       {
         q: "Where do I see local listing samples before I pick an agent?",
-        a: "At the office. Photography, remarks, and who answers the phone are shown here.",
+        a: "With a call to Dr. Jan. Photography, remarks, and who answers the phone are shown here.",
       },
       {
         q: "How long has Dr. Jan Duffy been in real estate?",

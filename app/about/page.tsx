@@ -156,7 +156,7 @@ export default function AboutPage() {
                     resources to deliver exceptional results.
                   </p>
                   <p>
-                    Files start at the office. Square-footage tours, listing
+                    Files start with a call to Dr. Jan. Square-footage tours, listing
                     APNs, 55+ occupancy packets, and California inbound nets get
                     the same dated CMA. Real estate is a walkthrough and a
                     number, not a caption.
@@ -304,7 +304,7 @@ export default function AboutPage() {
               Appointments at the office
             </h2>
             <p className="text-slate-300 text-center max-w-3xl mx-auto mb-8">
-              Appointments start at the office. Call or text Dr. Jan, the same
+              Appointments start with a call to Dr. Jan. Call or text Dr. Jan, the same
               line listed on Google.
             </p>
             <div className="grid md:grid-cols-3 gap-8 mb-8">
@@ -353,7 +353,7 @@ export default function AboutPage() {
               office
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              Files start at the office. Summerlin is 10–15 minutes. The Ridges
+              Files start with a call to Dr. Jan. Summerlin is 10–15 minutes. The Ridges
               gate is 15–20. Henderson is 25–35 via I-215 east. North Las Vegas
               new construction is a separate afternoon.
             </p>

@@ -22,7 +22,7 @@ export const sellerFaqs: Record<string, SellerFaqCopy> = {
     items: [
       {
         q: "Where does listing prep start before the photographer is booked?",
-        a: "At the office. Comps are pulled here, then we walk the house. Overpriced homes sit. We price to recent closes, then book professional photography.",
+        a: "With a call to Dr. Jan. Comps are pulled here, then we walk the house. Overpriced homes sit. We price to recent closes, then book professional photography.",
       },
       {
         q: "What January 2026 days-on-market figure did this page last publish?",
@@ -106,7 +106,7 @@ export const sellerFaqs: Record<string, SellerFaqCopy> = {
     items: [
       {
         q: "Where are court dates and lockbox rules reviewed?",
-        a: "By appointment at the office. Court dates, attorney contacts, and access rules are not a public-lobby conversation. Call the office to book a private slot.",
+        a: "By private appointment. Court dates, attorney contacts, and access rules are not a public-lobby conversation. Call Dr. Jan to book a private slot.",
       },
       {
         q: "What Nevada probate timing did this page last publish?",

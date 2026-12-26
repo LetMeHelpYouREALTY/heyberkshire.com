@@ -24,7 +24,7 @@ export async function generateMetadata(
     ...pageMetadata({
       title: `MLS Listing ${params.id} | Las Vegas Homes | Dr. Jan Duffy`,
       description:
-        "View this Las Vegas MLS listing with Dr. Jan Duffy. Call the office to schedule a showing.",
+        "View this Las Vegas MLS listing with Dr. Jan Duffy. Call Dr. Jan to schedule a showing.",
       path: `/listings/${params.id}`,
     }),
     robots: { index: false, follow: true },
@@ -44,7 +44,7 @@ export default async function PropertyPage(props: PropertyPageProps) {
             <p className="text-slate-700 mb-6">
               Live MLS details for listing reference{" "}
               <span className="font-semibold">{params.id}</span> are shown
-              through RealScout. Tours start at the office unless we meet at the
+              through RealScout. Tours start with a call to Dr. Jan unless we meet at the
               property. Dr. Jan Duffy can pull the listing packet, comps, and a
               private showing time.
             </p>

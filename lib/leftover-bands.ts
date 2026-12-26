@@ -43,7 +43,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
       ],
     },
     {
-      h2: "Call the office from this homepage — Summerlin or Henderson first",
+      h2: "Call Dr. Jan from this homepage — Summerlin or Henderson first",
       body: "Live MLS is RealScout. We sequence the first loop with you.",
       pins: [
         {
@@ -256,7 +256,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/security-policy": [
     {
       h2: "Lockbox, showing logs, and wire instructions stay at the office — not unsecured email",
-      body: "Report security@heyberkshire.com or call the office. Desk reply within 48 hours. We do not collect listing keys by open email.",
+      body: "Report security@heyberkshire.com or call Dr. Jan. Desk reply within 48 hours. We do not collect listing keys by open email.",
       pins: [
         {
           name: "security@heyberkshire.com",
@@ -278,7 +278,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
     },
     {
       h2: "Turnstile, CSP, TLS 1.3, and Fair Housing — measures named on this URL",
-      body: "This is the desk list, not a slogan. Cloudflare Turnstile, rate limits, CSP, HTTPS, and TLS 1.3 are named here. Call the office if a message claiming to be Dr. Jan changes wiring details.",
+      body: "This is the desk list, not a slogan. Cloudflare Turnstile, rate limits, CSP, HTTPS, and TLS 1.3 are named here. Call Dr. Jan if a message claiming to be Dr. Jan changes wiring details.",
       pins: [
         {
           name: "Protection",
@@ -346,7 +346,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/services": [
     {
       h2: "Buyer, listing, 55+, and relocation desks — pick the file type first",
-      body: "Each service meeting starts at the office so MLS, showing routes, and paperwork share one start.",
+      body: "Each service meeting starts with a call to Dr. Jan so MLS, showing routes, and paperwork share one start.",
       pins: [
         {
           name: "Buyer representation",
@@ -372,7 +372,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
     },
     {
       h2: "Investor math, new-construction registration, and 55+ packets — not a second slogan grid",
-      body: "Specialized files still start at the office. Builder registration happens before any model row. HOA rental caps are checked before you fly in.",
+      body: "Specialized files still start with a call to Dr. Jan. Builder registration happens before any model row. HOA rental caps are checked before you fly in.",
       pins: [
         {
           name: "Investment",
@@ -400,7 +400,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/listings": [
     {
       h2: "Village cards with January 2026 medians — commute minutes from the office",
-      body: "This hub is inventory. Neighborhood pages hold named campuses and parks. Filter here, then call the office. We will not tour twelve ZIPs in one afternoon.",
+      body: "This hub is inventory. Neighborhood pages hold named campuses and parks. Filter here, then call Dr. Jan. We will not tour twelve ZIPs in one afternoon.",
       pins: [
         {
           name: "Summerlin $625K",
@@ -537,7 +537,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
     },
     {
       h2: "Five builder clocks: register, models, design studio, framing walk, punch list — from the office",
-      body: "The sequence is written at the office. Most builders require Dr. Jan on visit one. Call the office before Skye Canyon, Inspirada, or Cadence.",
+      body: "The sequence is written at the office. Most builders require Dr. Jan on visit one. Call Dr. Jan before Skye Canyon, Inspirada, or Cadence.",
       pins: [
         {
           name: "Register first",
@@ -639,7 +639,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "Sunday",
-          note: "By appointment. Call the office for a window.",
+          note: "By appointment. Call Dr. Jan for a window.",
         },
         {
           name: "GBP match",
@@ -661,7 +661,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "Call",
-          note: "Call the office, the same line listed on Google.",
+          note: "Call Dr. Jan, the same line listed on Google.",
         },
         {
           name: "Address line",
@@ -673,7 +673,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/sellers": [
     {
       h2: "Photographer, remarks, and comps scoped at the office before go-live",
-      body: "Listing files start at the office. Photos and MLS remarks wait until the walkthrough. We do not promise a portal we cannot name.",
+      body: "Listing files start with a call to Dr. Jan. Photos and MLS remarks wait until the walkthrough. We do not promise a portal we cannot name.",
       pins: [
         {
           name: "Syndication punch list",
@@ -990,7 +990,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/sellers/relocation": [
     {
       h2: "Las Vegas sale calendar plus a named agent in the next city",
-      body: "Outbound files start at the office. Destination agents are briefed from the office so two closings do not collide.",
+      body: "Outbound files start with a call to Dr. Jan. Destination agents are briefed from the office so two closings do not collide.",
       pins: [
         {
           name: "Remote listing",
@@ -1101,7 +1101,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
     },
     {
       h2: "Inbound files: named ZIP, then a dated CMA at the office",
-      body: "If the file is inbound, start at the office. One ZIP per afternoon. Named campuses at ccsd.net/zoning by address.",
+      body: "If the file is inbound, start with a call to Dr. Jan. One ZIP per afternoon. Named campuses at ccsd.net/zoning by address.",
       pins: [
         {
           name: "Summerlin",
@@ -1238,7 +1238,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/relocation": [
     {
       h2: "No state income tax is a line item — then one Summerlin or Henderson clock",
-      body: "Inbound math starts at the office. Housing prices 40–60% below many California coastal cities is a comparison, not a guarantee.",
+      body: "Inbound math starts with a call to Dr. Jan. Housing prices 40–60% below many California coastal cities is a comparison, not a guarantee.",
       pins: [
         {
           name: "Nevada tax line",
@@ -1557,7 +1557,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
     },
     {
       h2: "NLV from $350K, Centennial, or Green Valley — one ZIP, named campuses, commute minutes",
-      body: "First-purchase tours start at the office. Legacy High School, Arbor View, and Coronado High School commutes are mapped at ccsd.net/zoning by address.",
+      body: "First-purchase tours start with a call to Dr. Jan. Legacy High School, Arbor View, and Coronado High School commutes are mapped at ccsd.net/zoning by address.",
       pins: [
         {
           name: "North Las Vegas",
@@ -1802,7 +1802,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
     },
     {
       h2: "Ridges 8,400 sq ft custom closed at $4.2M in 12 days — one Summerlin gate file",
-      body: "6 bed, 7 bath, 8,400 sq ft. Cited at 97% of ask vs a luxury-segment 67-day average on this page. Gate lists stay off group texts. Call the office from the office.",
+      body: "6 bed, 7 bath, 8,400 sq ft. Cited at 97% of ask vs a luxury-segment 67-day average on this page. Gate lists stay off group texts. Call Dr. Jan from the office.",
       pins: [
         {
           name: "The Ridges",
@@ -1914,7 +1914,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
     },
     {
       h2: "Two-ZIP tour, named-campus commute minutes, RealScout match — book from the office",
-      body: "Area tours start at the office. We map Palo Verde, Coronado, Arbor View, and Legacy High School minutes at ccsd.net/zoning by address.",
+      body: "Area tours start with a call to Dr. Jan. We map Palo Verde, Coronado, Arbor View, and Legacy High School minutes at ccsd.net/zoning by address.",
       pins: [
         {
           name: "Area tours",
@@ -2091,7 +2091,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "Inspirada",
-          note: "2,000-acre Town Center rec. Builder registration still starts at the office.",
+          note: "2,000-acre Town Center rec. Builder registration still starts with a call to Dr. Jan.",
         },
         {
           name: "Water Street",
@@ -2340,7 +2340,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   ],
   "/faq": [
     {
-      h2: "Accordion closed? Call the office or book Calendly at the office",
+      h2: "Accordion closed? Call Dr. Jan or book Calendly at the office",
       body: "FAQ copy is the desk version of the same questions. Bring a ZIP and a pre-approval. The office is about 10 minutes from most Summerlin villages.",
       pins: [
         {

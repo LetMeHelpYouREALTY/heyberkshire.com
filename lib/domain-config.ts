@@ -670,7 +670,7 @@ export const DOMAIN_CONFIGS: Record<string, DomainConfig> = {
     tagline: "Las Vegas Real Estate — Dr. Jan Duffy",
     description:
       "Search Las Vegas homes for sale. Expert real estate guidance from Dr. Jan Duffy, Nevada REALTOR®.",
-    heroHeadline: "Buy or sell from the office",
+    heroHeadline: "Buy or sell with Dr. Jan Duffy",
     heroSubheadline:
       "Dr. Jan Duffy sequences Summerlin 10–15 minutes, then Henderson 25–35. Call Dr. Jan.",
     keywords: [
@@ -770,7 +770,7 @@ export const DEFAULT_CONFIG: DomainConfig = {
   tagline: "Las Vegas Homes for Sale",
   description:
     "Search Las Vegas homes for sale. Expert real estate guidance from Dr. Jan Duffy.",
-  heroHeadline: "Buy or sell from the office",
+  heroHeadline: "Buy or sell with Dr. Jan Duffy",
   heroSubheadline:
     "Dr. Jan Duffy sequences Summerlin 10–15 minutes, then Henderson 25–35. Call Dr. Jan.",
   keywords: [

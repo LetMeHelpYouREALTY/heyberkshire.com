@@ -31,7 +31,7 @@ export const neighborhoodFaqs: Record<string, NeighborhoodFaqCopy> = {
       },
       {
         q: "Can Dr. Jan Duffy tour more than one village in a day?",
-        a: "Yes. Call the office to book a clustered tour. The office is at the office. We pair a west-valley loop with one east or northwest block so you are not recrossing the valley twice.",
+        a: "Yes. Call Dr. Jan to book a clustered tour. The office is at the office. We pair a west-valley loop with one east or northwest block so you are not recrossing the valley twice.",
       },
       {
         q: "Do these neighborhood pages use live MLS data?",
@@ -60,7 +60,7 @@ export const neighborhoodFaqs: Record<string, NeighborhoodFaqCopy> = {
       },
       {
         q: "What makes a Summerlin loop different from a Henderson day?",
-        a: "Summerlin is a west-valley loop: 150+ parks, 150+ miles of trails, Palo Verde High School, and Red Rock trailheads. Henderson is a 25–35 minute I-215 east run with Green Valley High School or Coronado High School timed by street. Call the office to book one afternoon, not two slogans.",
+        a: "Summerlin is a west-valley loop: 150+ parks, 150+ miles of trails, Palo Verde High School, and Red Rock trailheads. Henderson is a 25–35 minute I-215 east run with Green Valley High School or Coronado High School timed by street. Call Dr. Jan to book one afternoon, not two slogans.",
       },
     ],
   },
@@ -90,7 +90,7 @@ export const neighborhoodFaqs: Record<string, NeighborhoodFaqCopy> = {
     items: [
       {
         q: "How far is Southern Highlands from the office versus Harry Reid?",
-        a: "The office run is 25–35 minutes via I-15 south from the office. Once you are on I-15, Harry Reid International was previously published at about 10 miles / 15 minutes off-peak. The Strip was about 8 miles / 12 minutes off-peak. Call the office to keep golf and ridge streets in one south-valley block.",
+        a: "The office run is 25–35 minutes via I-15 south from the office. Once you are on I-15, Harry Reid International was previously published at about 10 miles / 15 minutes off-peak. The Strip was about 8 miles / 12 minutes off-peak. Call Dr. Jan to keep golf and ridge streets in one south-valley block.",
       },
       {
         q: "What January 2026 median was published for Southern Highlands?",
@@ -153,7 +153,7 @@ export const neighborhoodFaqs: Record<string, NeighborhoodFaqCopy> = {
     items: [
       {
         q: "Do Green Valley tours meet at The District or at the office?",
-        a: "Either. The office run is 25–35 minutes via I-215 east from the office. The District at Green Valley Ranch is the practical midpoint for listing tours. Call the office and we will pick the start that saves a freeway hop.",
+        a: "Either. The office run is 25–35 minutes via I-215 east from the office. The District at Green Valley Ranch is the practical midpoint for listing tours. Call Dr. Jan and we will pick the start that saves a freeway hop.",
       },
       {
         q: "What January 2026 median and days on market were published for Green Valley?",

@@ -156,7 +156,7 @@ export const villageDetails: Record<string, VillageDetailCopy[]> = {
         },
         {
           name: "Station Casinos — Green Valley Ranch and Sunset Station",
-          note: "Hospitality shifts. Call the office to sequence The District vs Water Street.",
+          note: "Hospitality shifts. Call Dr. Jan to sequence The District vs Water Street.",
         },
         {
           name: "Levi Strauss distribution and nearby Amazon",

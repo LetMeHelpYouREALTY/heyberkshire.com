@@ -60,8 +60,8 @@ export const fiftyFiveFaqs: Record<string, FiftyFiveFaqCopy> = {
         a: "About 7,700 homes with three golf courses, four recreation centers, and 100+ clubs. Mountain View Hospital sits adjacent to the campus. We walk one rec center and one golf campus before writing offers.",
       },
       {
-        q: "Do Sun City Summerlin tours start at the office or at a rec center?",
-        a: "The office first so age-restriction and HOA questions are on paper. Then we pick the rec center you will actually use. Register before walking model streets.",
+        q: "Where do Sun City Summerlin tours start?",
+        a: "With a call first so age-restriction and HOA questions are on paper. Then we pick the rec center you will actually use. Register before walking model streets.",
       },
     ],
   },
