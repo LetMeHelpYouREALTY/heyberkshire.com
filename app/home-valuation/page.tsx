@@ -120,39 +120,42 @@ export default function HomeValuationPage() {
 
               {/* Market Stats */}
               <div className="bg-blue-50 rounded-sm p-8">
-                <h3 className="font-bold text-slate-900 mb-4">
-                  Las Vegas Market | January 2026
+                <h3 className="font-bold text-slate-900 mb-1">
+                  Las Vegas Valley | November 2026
                 </h3>
+                <p className="text-xs text-slate-500 mb-4">
+                  Valley-wide figures. Source: Las Vegas REALTORS®
+                </p>
                 <div className="grid grid-cols-2 gap-4">
                   <div className="text-center">
                     <div className="text-2xl font-bold text-blue-600">
-                      $450K
+                      $476K
                     </div>
                     <div className="text-sm text-slate-600">
-                      Median Home Price
-                    </div>
-                  </div>
-                  <div className="text-center">
-                    <div className="text-2xl font-bold text-green-600">
-                      +4.2%
-                    </div>
-                    <div className="text-sm text-slate-600">
-                      YoY Appreciation
+                      Median Single-Family Price
                     </div>
                   </div>
                   <div className="text-center">
                     <div className="text-2xl font-bold text-blue-600">
-                      28 Days
+                      -2.7%
                     </div>
                     <div className="text-sm text-slate-600">
-                      Avg. Days on Market
+                      Median Price From a Year Ago
                     </div>
                   </div>
                   <div className="text-center">
                     <div className="text-2xl font-bold text-blue-600">
-                      2.1 Mo
+                      69.2%
                     </div>
-                    <div className="text-sm text-slate-600">Inventory</div>
+                    <div className="text-sm text-slate-600">
+                      Sold Within 60 Days
+                    </div>
+                  </div>
+                  <div className="text-center">
+                    <div className="text-2xl font-bold text-blue-600">
+                      Nearly 7 Mo
+                    </div>
+                    <div className="text-sm text-slate-600">Supply</div>
                   </div>
                 </div>
               </div>

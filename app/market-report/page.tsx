@@ -20,9 +20,9 @@ import LeftoverBand from "@/components/sections/LeftoverBand";
 export const metadata: Metadata = pageMetadata({
   path: "/market-report",
   title:
-    "Las Vegas Real Estate Market Report January 2026 | Dr. Jan Duffy, REALTOR®",
+    "Las Vegas Real Estate Market Report November 2026 | Dr. Jan Duffy, REALTOR®",
   description:
-    "Get the latest Las Vegas real estate market statistics for January 2026. Median prices, days on market, inventory levels, and expert analysis from Dr. Jan Duffy.",
+    "Las Vegas valley housing numbers for November 2026 from Las Vegas REALTORS®: median prices, homes for sale, months of supply, and what they mean for buyers and sellers, from Dr. Jan Duffy.",
   keywords: [
     "Las Vegas real estate market",
     "Las Vegas home prices 2026",
@@ -36,13 +36,15 @@ export const metadata: Metadata = pageMetadata({
 const reportSchema = {
   "@context": "https://schema.org",
   "@type": "Report",
-  name: "Las Vegas Real Estate Market Report - January 2026",
+  name: "Las Vegas Real Estate Market Report - November 2026",
   author: {
     "@type": "RealEstateAgent",
     name: "Dr. Jan Duffy",
     worksFor: "Berkshire Hathaway HomeServices Nevada Properties",
   },
-  datePublished: "2026-01-23",
+  datePublished: "2026-12-26",
+  isBasedOn:
+    "https://members.lasvegasrealtor.com/statistics/pdf/2026-11-GLVAR-Article.pdf",
   about: {
     "@type": "Place",
     name: "Las Vegas, Nevada",
@@ -69,7 +71,7 @@ export default function MarketReportPage() {
             <HeadingPhoto path="/market-report" />
 
             <p className="text-xl text-slate-600">
-              January 2026 | Expert analysis from Dr. Jan Duffy
+              November 2026 numbers | Expert analysis from Dr. Jan Duffy
             </p>
             <div className="mt-8">
               <CtaActions variant="onLight" />
@@ -81,47 +83,54 @@ export default function MarketReportPage() {
 
           {/* Key Stats Overview */}
           <section className="mb-16 bg-blue-900 text-white rounded-sm p-8 md:p-12 max-w-6xl mx-auto">
-            <h2 className="text-2xl font-bold mb-8 text-center">
-              January 2026: $450K median, 28 DOM, 4,850 listings, 2.1 months
-              inventory
+            <h2 className="text-2xl font-bold mb-2 text-center">
+              Las Vegas Valley Market, November 2026
             </h2>
+            <p className="text-slate-400 text-sm text-center mb-8">
+              Las Vegas valley, November 2026 · Source: Las Vegas REALTORS®
+            </p>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8">
               <div className="text-center">
                 <div className="text-3xl md:text-4xl font-bold text-blue-400 mb-2">
-                  $450,000
+                  $476,000
                 </div>
-                <div className="text-slate-300 text-sm">Median Home Price</div>
-                <div className="flex items-center justify-center mt-1 text-green-400 text-sm">
-                  <TrendingUp className="h-4 w-4 mr-1" />
-                  +4.2% YoY
+                <div className="text-slate-300 text-sm">
+                  Median Single-Family Price
                 </div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl md:text-4xl font-bold text-blue-400 mb-2">
-                  28
-                </div>
-                <div className="text-slate-300 text-sm">Days on Market</div>
-                <div className="flex items-center justify-center mt-1 text-green-400 text-sm">
-                  <TrendingDown className="h-4 w-4 mr-1" />
-                  -3 days
-                </div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl md:text-4xl font-bold text-blue-400 mb-2">
-                  4,850
-                </div>
-                <div className="text-slate-300 text-sm">Active Listings</div>
-                <div className="flex items-center justify-center mt-1 text-yellow-400 text-sm">
-                  +12% YoY
-                </div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl md:text-4xl font-bold text-blue-400 mb-2">
-                  2.1
-                </div>
-                <div className="text-slate-300 text-sm">Months Inventory</div>
                 <div className="flex items-center justify-center mt-1 text-slate-400 text-sm">
-                  Seller's Market
+                  <TrendingDown className="h-4 w-4 mr-1" />
+                  Down 2.7% from a year ago
+                </div>
+              </div>
+              <div className="text-center">
+                <div className="text-3xl md:text-4xl font-bold text-blue-400 mb-2">
+                  69.2%
+                </div>
+                <div className="text-slate-300 text-sm">
+                  Homes Sold Within 60 Days
+                </div>
+                <div className="flex items-center justify-center mt-1 text-slate-400 text-sm">
+                  59.8% of condos and townhomes
+                </div>
+              </div>
+              <div className="text-center">
+                <div className="text-3xl md:text-4xl font-bold text-blue-400 mb-2">
+                  7,753
+                </div>
+                <div className="text-slate-300 text-sm">
+                  Single-Family Homes for Sale
+                </div>
+                <div className="flex items-center justify-center mt-1 text-yellow-400 text-sm">
+                  Up 10.2% from a year ago
+                </div>
+              </div>
+              <div className="text-center">
+                <div className="text-3xl md:text-4xl font-bold text-blue-400 mb-2">
+                  Nearly 7
+                </div>
+                <div className="text-slate-300 text-sm">Months of Supply</div>
+                <div className="flex items-center justify-center mt-1 text-slate-400 text-sm">
+                  Five months a year ago
                 </div>
               </div>
             </div>
@@ -134,7 +143,7 @@ export default function MarketReportPage() {
           {/* Buyer and seller takeaways */}
           <section className="mb-16 max-w-4xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-8 text-center">
-              What the January 2026 snapshot means at the office
+              What the November 2026 numbers mean for buyers and sellers
             </h2>
             <div className="grid md:grid-cols-2 gap-6">
               <div className="bg-white border border-slate-200 rounded-sm p-6">
@@ -143,8 +152,8 @@ export default function MarketReportPage() {
                   For Buyers
                 </h3>
                 <ul className="space-y-2 text-slate-600">
-                  <li>• More inventory = more choices</li>
-                  <li>• Negotiating power is returning</li>
+                  <li>• More homes to choose from: nearly a 7-month supply</li>
+                  <li>• More room to negotiate on price and terms</li>
                   <li>• Interest rates stabilizing around 6.5%</li>
                   <li>• New construction offering incentives</li>
                 </ul>
@@ -155,10 +164,13 @@ export default function MarketReportPage() {
                   For Sellers
                 </h3>
                 <ul className="space-y-2 text-slate-600">
-                  <li>• Still a seller's market (2.1 months inventory)</li>
+                  <li>
+                    • Supply is above the roughly 6 months usually called
+                    balanced
+                  </li>
                   <li>• Proper pricing is crucial</li>
-                  <li>• 4.2% appreciation in past year</li>
-                  <li>• Well-priced homes sell in under 30 days</li>
+                  <li>• Median price $476,000, down 2.7% from a year ago</li>
+                  <li>• 69.2% of homes sold within 60 days</li>
                 </ul>
               </div>
             </div>
@@ -224,7 +236,8 @@ export default function MarketReportPage() {
 
         {/* Last Updated */}
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: January 2026
+          Last Updated: December 2026 · Market figures: Las Vegas REALTORS®,
+          November 2026
         </div>
       </main>
       <RealScoutListings />

@@ -486,10 +486,10 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     h3Body: "Ask who photographs, who writes remarks, who negotiates.",
   },
   "/market-insights": {
-    h2: "January 2026 inventory walked against your ZIP, not a valley average only",
+    h2: "November 2026 valley numbers walked against your ZIP, not a valley average only",
     body: "Market briefing is at the desk. Days on market, inventory, and ZIP-level notes are applied to your search or listing. Figures that cannot be sourced stay UNKNOWN.",
     facts: [
-      "Valley median often cited near $450,000 (January 2026)",
+      "Valley median $476,000 (November 2026, Las Vegas REALTORS®)",
       "Summerlin median often cited near $625,000",
       "Call Dr. Jan to interpret YOUR address",
     ],
@@ -511,7 +511,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     h2: "Full CMA and report review with the property address in the room",
     body: "Bring the property address to the office. We pull comps at this desk and map them to your next step—list, wait, or buy.",
     facts: [
-      "Report date on this page: January 2026",
+      "Report figures: Las Vegas valley, November 2026 (Las Vegas REALTORS®)",
       "Area breakdown is not a substitute for a CMA on one APN",
       "Call Dr. Jan",
     ],

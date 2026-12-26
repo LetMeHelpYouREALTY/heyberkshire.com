@@ -56,7 +56,7 @@ export const neighborhoodFaqs: Record<string, NeighborhoodFaqCopy> = {
       },
       {
         q: "How many days on market did this page last publish for Summerlin?",
-        a: "Summerlin homes currently average 22 days on market, faster than the Las Vegas Valley average of 28 days on the same January 2026 snapshot. Well-priced homes in villages we tour from the office often receive multiple offers within the first week.",
+        a: "Summerlin homes averaged 22 days on market on the January 2026 snapshot published on this page. Well-priced homes in villages we tour from the office often receive multiple offers within the first week.",
       },
       {
         q: "What makes a Summerlin loop different from a Henderson day?",

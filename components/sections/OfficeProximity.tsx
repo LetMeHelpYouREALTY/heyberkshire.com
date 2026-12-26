@@ -210,7 +210,7 @@ const byPath: Record<string, PlaceDrive> = {
   "/market-insights": {
     place: "market briefing",
     driveMinutes: "on-site",
-    note: "January 2026 inventory, days on market, and ZIP-level notes are walked through here, then applied to your search or listing.",
+    note: "November 2026 valley inventory, sales pace, and ZIP-level notes are walked through here, then applied to your search or listing.",
   },
   "/market-update": {
     place: "this week's numbers review",

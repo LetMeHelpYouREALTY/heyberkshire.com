@@ -25,8 +25,8 @@ export const sellerFaqs: Record<string, SellerFaqCopy> = {
         a: "With a call to Dr. Jan. Comps are pulled here, then we walk the house. Overpriced homes sit. We price to recent closes, then book professional photography.",
       },
       {
-        q: "What January 2026 days-on-market figure did this page last publish?",
-        a: "This page last published about 28 days for well-priced Las Vegas listings and 45+ days for $1 million-plus product. Those are snapshots, not a guarantee. Confirm live MLS the week you list.",
+        q: "What share of Las Vegas homes sold within 60 days in November 2026?",
+        a: "Las Vegas REALTORS® reported that 69.2% of homes and 59.8% of condos and townhomes sold within 60 days in November 2026, valley-wide. With nearly a seven-month supply, pricing right matters more. Confirm live MLS the week you list.",
       },
       {
         q: "How is a listing marketed once photos are done?",

@@ -73,8 +73,8 @@ export const faqHubCategories: FaqHubCategory[] = [
         a: "At the office, then we walk the house. Overpriced homes sit. We price to recent closes.",
       },
       {
-        q: "What January 2026 days-on-market figures did this hub last publish?",
-        a: "About 28 days for well-priced Las Vegas listings and 45+ days for luxury. Those are snapshots, not a guarantee. Confirm live MLS the week you list.",
+        q: "How quickly did Las Vegas valley homes sell in November 2026?",
+        a: "69.2% of homes and 59.8% of condos and townhomes sold within 60 days, per Las Vegas REALTORS®. Those are valley figures, not a guarantee. Confirm live MLS the week you list.",
       },
       {
         q: "What listing prep does this desk actually assign?",

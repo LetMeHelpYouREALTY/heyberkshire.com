@@ -313,7 +313,7 @@ const pages: { file: string; needles: string[]; banned: string[] }[] = [
       '<LeftoverBand path="/sellers" slot={2} />',
       '<LeftoverBand path="/sellers" slot={3} />',
       '<LeftoverBand path="/sellers" slot={4} />',
-      "January 2026: $450K median, 28 DOM, 2.1 months inventory",
+      "Las Vegas Valley Market, November 2026 — not your APN",
     ],
     banned: [
       ">The Berkshire Hathaway HomeServices Selling Advantage<",

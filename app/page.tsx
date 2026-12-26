@@ -225,7 +225,7 @@ export default async function Home() {
           <div className="mb-12 text-center">
             <p className="eyebrow mb-4 !text-gold-300">Market snapshot</p>
             <h2 className="mb-4 text-3xl font-semibold md:text-5xl">
-              January 2026 valley snapshot, applied to your ZIP
+              Las Vegas valley market, November 2026, applied to your ZIP
             </h2>
             <div className="gold-rule mb-8" />
             <HeadingPhoto
@@ -235,30 +235,32 @@ export default async function Home() {
               className="mx-auto max-w-4xl"
             />
             <p className="text-slate-300">
-              Current data, updated {stats.lastUpdated}
+              Las Vegas valley, {stats.lasVegas.period} · Source:{" "}
+              {stats.lasVegas.source}
             </p>
           </div>
           <div className="mx-auto grid max-w-4xl grid-cols-2 gap-8 md:grid-cols-4">
             {[
               {
                 value: stats.lasVegas.medianPriceFormatted,
-                label: "Median Price",
-                sub: stats.lasVegas.yearOverYearChange + " YoY",
+                label: "Median Single-Family Price",
+                sub: stats.lasVegas.priceChange,
               },
               {
-                value: String(stats.lasVegas.daysOnMarket),
-                label: "Avg Days on Market",
+                value: stats.lasVegas.soldWithin60DaysPct + "%",
+                label: "Homes Sold Within 60 Days",
                 sub: "",
               },
               {
-                value: stats.lasVegas.activeListings.toLocaleString("en-US"),
-                label: "Active Listings",
-                sub: "",
+                value:
+                  stats.lasVegas.singleFamilyForSale.toLocaleString("en-US"),
+                label: "Single-Family Homes for Sale",
+                sub: stats.lasVegas.singleFamilyForSaleChange,
               },
               {
-                value: String(stats.lasVegas.inventoryMonths),
-                label: "Months Inventory",
-                sub: "",
+                value: stats.lasVegas.monthsSupply,
+                label: "Months of Supply",
+                sub: stats.lasVegas.monthsSupplyYearAgo,
               },
             ].map(({ value, label, sub }) => (
               <div

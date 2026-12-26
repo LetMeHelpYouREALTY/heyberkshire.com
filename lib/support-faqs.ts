@@ -89,8 +89,8 @@ export const supportFaqs: Record<string, SupportFaqCopy> = {
         a: "Live MLS search. RealScout widgets on this URL use agent ID QWdlbnQtMjI1MDUw. Buyer-process copy lives at /buyers. Filter beds, baths, and square footage, save the list, then call Dr. Jan.",
       },
       {
-        q: "What inventory snapshot did this page last publish for January 2026?",
-        a: "This page last published about 2.1 months of inventory. That is a valley snapshot, not a guarantee that a specific street will see multiple offers. Confirm live MLS the week you tour.",
+        q: "What housing supply does this page show for November 2026?",
+        a: "Las Vegas REALTORS® reported nearly a seven-month supply valley-wide in November 2026, up from five months a year earlier. That gives buyers more homes to choose from; it does not predict how one street will sell. Confirm live MLS the week you tour.",
       },
       {
         q: "How do we sequence Summerlin vs Henderson after I save results?",
@@ -124,19 +124,19 @@ export const supportFaqs: Record<string, SupportFaqCopy> = {
     ],
   },
   "/market-report": {
-    h2: "January 2026 snapshot vs a CMA on your APN — report FAQ",
+    h2: "November 2026 valley numbers vs a CMA on your APN — report FAQ",
     items: [
       {
         q: "Is the dark stats band a live quote for my address?",
-        a: "No. Bring the APN to the office. The report is a January 2026 snapshot. The decision needs your address.",
+        a: "No. Bring the APN to the office. The report shows Las Vegas valley figures for November 2026. The decision needs your address.",
       },
       {
-        q: "What median and YoY figures did this report last publish?",
-        a: "This page last published a Las Vegas median near $450,000 and about 4.2% year-over-year. Henderson near $485,000 and Summerlin near $625,000 appear on the same snapshot. Those are not a CMA on one APN.",
+        q: "What median prices does this report show?",
+        a: "Las Vegas REALTORS® reported a valley-wide median single-family price of $476,000 for November 2026, down 2.7% from a year ago, and a median condo and townhome price of $263,500, down 13.3%. Those are valley figures, not a CMA on one APN.",
       },
       {
-        q: "What inventory and days-on-market snapshot did this report last publish?",
-        a: "About 2.1 months of inventory, with well-priced listings often cited near 28 days and $1 million-plus product often cited near 45+ days. Confirm live MLS the week you list or offer.",
+        q: "What supply and selling-time figures does this report show?",
+        a: "Nearly a seven-month supply valley-wide in November 2026, with 69.2% of homes and 59.8% of condos and townhomes sold within 60 days (Las Vegas REALTORS®). Confirm live MLS the week you list or offer.",
       },
       {
         q: "What conventional-rate range did this report last publish?",
@@ -152,8 +152,8 @@ export const supportFaqs: Record<string, SupportFaqCopy> = {
         a: "With a call to Dr. Jan. California inbound demand, data-center hiring, no state income tax, new-construction inventory, and mortgage-rate ranges are briefing notes — not a forecast letter.",
       },
       {
-        q: "What median and DOM did the insights page last publish for January 2026?",
-        a: "About $450,000 median and 28 days on market. That is a valley snapshot. We will not invent a 2027 price. Bring the address.",
+        q: "What valley median does this site show for November 2026?",
+        a: "Las Vegas REALTORS® reported a $476,000 median single-family price valley-wide for November 2026, with 69.2% of homes sold within 60 days. That is a valley figure. We will not invent a 2027 price. Bring the address.",
       },
       {
         q: "Does California equity stretch the same in every Las Vegas ZIP?",

@@ -99,7 +99,7 @@ export default function CaliforniaRelocatorPage() {
                   Lower published home prices
                 </div>
                 <div className="text-sm text-green-200 mt-2">
-                  January 2026 valley median $450K
+                  Valley median $476,000 (Nov. 2026, Las Vegas REALTORS®)
                 </div>
               </div>
               <div className="text-center bg-white/10 rounded-sm p-6">

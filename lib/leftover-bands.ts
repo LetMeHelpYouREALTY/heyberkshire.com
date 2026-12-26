@@ -421,24 +421,24 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
       ],
     },
     {
-      h2: "$450K median, 28 DOM, 4,850 listings, +4.2% YoY — valley snapshot at the office, not your street CMA",
-      body: "January 2026 figures on this search hub. Offer math lives on /buyers. ",
+      h2: "$476K median, 7,753 homes for sale, 69.2% sold within 60 days — Las Vegas valley, November 2026, not your street CMA",
+      body: "Las Vegas valley figures for November 2026 from Las Vegas REALTORS®. Offer math lives on /buyers. ",
       pins: [
         {
-          name: "$450K median",
-          note: "Valley snapshot cited here. Summerlin $625K and Henderson $485K live on their village cards.",
+          name: "$476K median",
+          note: "Single-family, valley-wide, down 2.7% from a year ago. Village pages carry their own dated figures.",
         },
         {
-          name: "28 days on market",
-          note: "Average. Priced-right files move faster. Filter beds, baths, and square footage first.",
+          name: "69.2% sold within 60 days",
+          note: "Valley-wide. Priced-right files move faster. Filter beds, baths, and square footage first.",
         },
         {
-          name: "4,850 active listings",
-          note: "Live MLS is on this URL. Do not screenshot 40 cards. Save two addresses, then book.",
+          name: "7,753 homes for sale",
+          note: "Single-family homes without offers, up 10.2% from a year ago. Live MLS is on this URL. Save two addresses, then book.",
         },
         {
-          name: "+4.2% year over year",
-          note: "Cited on this page. Your ZIP can differ. We will not invent a list price.",
+          name: "Nearly a 7-month supply",
+          note: "Up from five months a year ago: more choice and more room to negotiate. We will not invent a list price.",
         },
       ],
     },
@@ -681,7 +681,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "Street comps, not a Zestimate",
-          note: "Bring the APN. January 2026 valley median cited on this site is $450K; your street is a different file.",
+          note: "Bring the APN. The November 2026 valley median is $476,000; your street is a different file.",
         },
         {
           name: "Offer terms at the desk",
@@ -761,8 +761,8 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
       ],
     },
     {
-      h2: "January 2026 valley median $450K is not your CMA — bring the APN to the office",
-      body: "Send the address through the home valuation page. We will not invent your number from a metro headline. Typical close cited on this site: $450,000 valley snapshot.",
+      h2: "The November 2026 valley median ($476,000) is not your CMA — bring the APN to the office",
+      body: "Send the address through the home valuation page. We will not invent your number from a metro headline. Valley median cited on this site: $476,000 (Las Vegas REALTORS®, November 2026).",
       pins: [
         {
           name: "MLS comps",
@@ -858,7 +858,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
       pins: [
         {
           name: "CMA",
-          note: "APN at the office. January 2026 valley median $450K is not your number.",
+          note: "APN at the office. The November 2026 valley median of $476,000 is not your number.",
         },
         {
           name: "Occupancy packet",
@@ -878,7 +878,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/sellers/move-up": [
     {
       h2: "2015–2021 purchase equity is a CMA at the office, not a slogan",
-      body: "If you bought in that window, bring the APN. We will not invent a gain. January 2026 DOM cited on this site is 28 days for priced-right listings.",
+      body: "If you bought in that window, bring the APN. We will not invent a gain. Valley-wide, 69.2% of homes sold within 60 days in November 2026.",
       pins: [
         {
           name: "Centennial Hills to Summerlin",
@@ -944,7 +944,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
     },
     {
       h2: "Contingent, bridge, or cash-gap — pick one file type at the office",
-      body: "Three timing packets, not a slogan. January 2026 DOM cited on this site is 28 days for priced-right listings.",
+      body: "Three timing packets, not a slogan. Valley-wide, 69.2% of homes sold within 60 days in November 2026.",
       pins: [
         {
           name: "Sale contingent",
@@ -1034,11 +1034,11 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
     },
     {
       h2: "Job-start date first — 30/60/90 listing windows at this desk",
-      body: "The listing window is dated from the office, not a caption. January 2026 DOM cited on this site is 28 days for priced-right listings.",
+      body: "The listing window is dated from the office, not a caption. Valley-wide, 69.2% of homes sold within 60 days in November 2026.",
       pins: [
         {
           name: "30 days",
-          note: "Priced to the January 2026 snapshot. Confirm the week you list.",
+          note: "Priced to current comps. Confirm the week you list.",
         },
         {
           name: "60 days",
@@ -1083,7 +1083,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
       pins: [
         {
           name: "CMA",
-          note: "APN at this desk. Valley median $450K is not your number.",
+          note: "APN at this desk. The November 2026 valley median of $476,000 is not your number.",
         },
         {
           name: "Photos and lockbox",
@@ -1246,7 +1246,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "Price comparison",
-          note: "January 2026 valley median cited on this site: $450K. Confirm the week you tour.",
+          note: "November 2026 valley median: $476,000 (Las Vegas REALTORS®). Confirm the week you tour.",
         },
         {
           name: "Trailheads and rec acres",
@@ -1305,8 +1305,8 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   ],
   "/market-report": [
     {
-      h2: "January 2026 medians by ZIP — then a CMA on YOUR APN at the office",
-      body: "Valley snapshot: $450K median, 28 DOM, 4,850 active listings, 2.1 months inventory. Area cards are not a substitute for one address.",
+      h2: "January 2026 area medians — then a CMA on YOUR APN at the office",
+      body: "Las Vegas valley, November 2026 (Las Vegas REALTORS®): $476,000 median, 7,753 single-family homes for sale, nearly a 7-month supply. The area cards below are January 2026 figures and are not a substitute for one address.",
       pins: [
         {
           name: "Summerlin $625K",
@@ -1327,8 +1327,8 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
       ],
     },
     {
-      h2: "Rates, 4,850 listings, and 28 DOM — dated at the office, not a caption",
-      body: "January 2026 snapshot on this page. Apply it to one APN at the office. California inbound is a net-sheet talk, not a slogan.",
+      h2: "Rates, 7,753 homes for sale, and a 7-month supply — dated at the office, not a caption",
+      body: "Las Vegas valley, November 2026 figures on this page. Apply it to one APN at the office. California inbound is a net-sheet talk, not a slogan.",
       pins: [
         {
           name: "California inbound",
@@ -1346,7 +1346,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "Your APN",
-          note: "Valley median $450K is not a CMA.",
+          note: "The $476,000 valley median is not a CMA.",
         },
       ],
     },
@@ -1453,8 +1453,8 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
           note: "Depends on down payment. Run the sheet at the desk.",
         },
         {
-          name: "DOM",
-          note: "January 2026 valley snapshot: 28 days. Your ZIP differs.",
+          name: "Sales pace",
+          note: "Valley-wide, 69.2% of homes sold within 60 days in November 2026. Your ZIP differs.",
         },
         {
           name: "HOA rules",
@@ -1488,7 +1488,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/home-valuation": [
     {
       h2: "Zestimate screenshots stay in the parking lot — comps are pulled at the office",
-      body: "Bring the APN to the office. AVMs miss interiors and HOA packets. A 10% miss on $450K is $45K — we will not invent your number.",
+      body: "Bring the APN to the office. AVMs miss interiors and HOA packets. A 10% miss on a $476,000 home is $47,600 — we will not invent your number.",
       pins: [
         {
           name: "MLS comps",
@@ -1509,8 +1509,8 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
       ],
     },
     {
-      h2: "Square footage, named campuses, HOA dues, 2.1 months inventory — comps at the office",
-      body: "School-zone slogans are not a CMA. Palo Verde, Coronado, Arbor View, and Legacy High School minutes are mapped by address at ccsd.net/zoning. January 2026 inventory cited on this page: 2.1 months.",
+      h2: "Square footage, named campuses, HOA dues, a 7-month valley supply — comps at the office",
+      body: "School-zone slogans are not a CMA. Palo Verde, Coronado, Arbor View, and Legacy High School minutes are mapped by address at ccsd.net/zoning. Valley supply in November 2026: nearly seven months (Las Vegas REALTORS®).",
       pins: [
         {
           name: "ZIP and commute",
@@ -1784,7 +1784,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
       pins: [
         {
           name: "$452,500 median",
-          note: "This week's figure on this page. January 2026 valley median elsewhere on the site is often cited near $450K.",
+          note: "Dated week of January 20, 2026. November 2026 valley figures are on /market-report.",
         },
         {
           name: "847 homes sold",
@@ -2234,7 +2234,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "40–60% lower published prices",
-          note: "January 2026 valley median cited on this site is $450K. Summerlin $625K. Henderson $485K.",
+          note: "November 2026 valley median: $476,000 (Las Vegas REALTORS®). Village figures are on their own pages.",
         },
         {
           name: "$150K+ five-year example",
@@ -2316,24 +2316,24 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   ],
   "/buyers": [
     {
-      h2: "January 2026 buyer snapshot: $450K median, 4,850 listings, 28 DOM — then two ZIPs",
-      body: "Valley figures on this page. Summerlin and Henderson medians live on their community pages. Lender letter at the office before the first showing.",
+      h2: "November 2026 buyer snapshot: $476K valley median, 7,753 homes for sale, nearly a 7-month supply — then two ZIPs",
+      body: "Las Vegas valley figures for November 2026 from Las Vegas REALTORS®. Summerlin and Henderson medians live on their community pages. Lender letter at the office before the first showing.",
       pins: [
         {
-          name: "$450K median",
-          note: "January 2026 valley snapshot cited here. Not a CMA for your offer.",
+          name: "$476K median",
+          note: "Single-family, valley-wide, down 2.7% from a year ago. Not a CMA for your offer.",
         },
         {
-          name: "4,850 active listings",
-          note: "Filter beds, baths, and square footage in RealScout. Do not screenshot 40 cards.",
+          name: "7,753 homes for sale",
+          note: "Up 10.2% from a year ago. Filter beds, baths, and square footage in RealScout. Do not screenshot 40 cards.",
         },
         {
-          name: "28 days on market",
-          note: "Average. Well-priced files move faster. Letter in hand before we drive.",
+          name: "69.2% sold within 60 days",
+          note: "Valley-wide. Well-priced files move faster. Letter in hand before we drive.",
         },
         {
-          name: "+4.2% year over year",
-          note: "Cited on this page. Your ZIP can differ. Two-ZIP tour from",
+          name: "More room to negotiate",
+          note: "Nearly a 7-month supply vs five a year ago. Your ZIP can differ.",
         },
       ],
     },

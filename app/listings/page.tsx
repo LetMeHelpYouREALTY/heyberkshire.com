@@ -299,27 +299,40 @@ export default function ListingsPage() {
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
               <div className="bg-blue-50 rounded-sm p-6 text-center">
                 <div className="text-3xl font-bold text-blue-600 mb-1">
-                  $450K
+                  $476K
                 </div>
-                <div className="text-sm text-slate-600">Median Home Price</div>
-              </div>
-              <div className="bg-blue-50 rounded-sm p-6 text-center">
-                <div className="text-3xl font-bold text-blue-600 mb-1">28</div>
-                <div className="text-sm text-slate-600">Avg Days on Market</div>
-              </div>
-              <div className="bg-blue-50 rounded-sm p-6 text-center">
-                <div className="text-3xl font-bold text-blue-600 mb-1">
-                  4,850
+                <div className="text-sm text-slate-600">
+                  Median Single-Family Price
                 </div>
-                <div className="text-sm text-slate-600">Active Listings</div>
               </div>
               <div className="bg-blue-50 rounded-sm p-6 text-center">
                 <div className="text-3xl font-bold text-blue-600 mb-1">
-                  +4.2%
+                  69.2%
                 </div>
-                <div className="text-sm text-slate-600">Year-Over-Year</div>
+                <div className="text-sm text-slate-600">
+                  Sold Within 60 Days
+                </div>
+              </div>
+              <div className="bg-blue-50 rounded-sm p-6 text-center">
+                <div className="text-3xl font-bold text-blue-600 mb-1">
+                  7,753
+                </div>
+                <div className="text-sm text-slate-600">
+                  Single-Family Homes for Sale
+                </div>
+              </div>
+              <div className="bg-blue-50 rounded-sm p-6 text-center">
+                <div className="text-3xl font-bold text-blue-600 mb-1">
+                  -2.7%
+                </div>
+                <div className="text-sm text-slate-600">
+                  Median Price From a Year Ago
+                </div>
               </div>
             </div>
+            <p className="text-center text-sm text-slate-500 mt-3">
+              Las Vegas valley, November 2026 · Source: Las Vegas REALTORS®
+            </p>
           </section>
 
           <ProcessSteps path="/listings" />

@@ -25,7 +25,7 @@ export const intentFaqs: Record<string, IntentFaqCopy> = {
       },
       {
         q: "What days-on-market did this page last publish for $1 million-plus listings?",
-        a: "This page last published about 45 days for luxury vs about 28 days for the overall market snapshot. Exceptional, priced-to-comps product can move faster. Confirm live MLS the week you list or offer.",
+        a: "Las Vegas REALTORS® does not publish a luxury days-on-market figure. Valley-wide, 69.2% of homes sold within 60 days in November 2026, and $1 million-plus product often takes longer. Exceptional, priced-to-comps product can move faster. Confirm live MLS the week you list or offer.",
       },
       {
         q: "Can a luxury listing stay off public MLS?",
