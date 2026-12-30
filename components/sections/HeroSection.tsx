@@ -89,8 +89,8 @@ export default function HeroSection() {
             <span>Licensed</span>
           </div>
           <div className="flex items-center gap-2">
-            <span className="font-semibold tabular-nums">5.0★</span>
-            <span>on Realtor.com</span>
+            <span className="font-semibold tabular-nums">4.9★</span>
+            <span>on Realtor.com (51 reviews, December 2026)</span>
           </div>
         </div>
       </div>

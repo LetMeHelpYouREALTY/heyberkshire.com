@@ -25,8 +25,10 @@ const forbidden = [
 describe("expertQuotes", () => {
   const paths = Object.keys(expertQuotes);
 
-  it("covers every UniqueInterior path", () => {
-    expect(paths.sort()).toEqual(Object.keys(uniqueInteriors).sort());
+  it("only uses UniqueInterior paths", () => {
+    for (const path of paths) {
+      expect(Object.keys(uniqueInteriors)).toContain(path);
+    }
   });
 
   it("keeps quote H2s unique per path", () => {

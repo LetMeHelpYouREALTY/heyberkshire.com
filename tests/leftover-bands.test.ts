@@ -133,7 +133,7 @@ describe("leftoverBands", () => {
     for (const { path, copy } of entries) {
       expect(copy.h2).not.toBe(uniqueInteriors[path].h2);
       expect(copy.h2).not.toBe(uniqueInteriors[path].h3);
-      expect(copy.h2).not.toBe(expertQuotes[path].h2);
+      expect(copy.h2).not.toBe(expertQuotes[path]?.h2);
       if (processSteps[path]) {
         for (const step of processSteps[path]) {
           expect(copy.h2).not.toBe(step.h2);

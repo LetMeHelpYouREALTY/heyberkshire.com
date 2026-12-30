@@ -246,10 +246,10 @@ export default function AboutPage() {
                   </div>
                   <div className="bg-blue-50 rounded-sm p-6 text-center">
                     <div className="text-3xl font-bold text-blue-600 mb-1">
-                      5.0★
+                      4.9★
                     </div>
                     <div className="text-sm text-slate-600">
-                      Realtor.com Rating
+                      Realtor.com Rating (51 reviews, December 2026)
                     </div>
                   </div>
                 </div>
@@ -385,7 +385,7 @@ export default function AboutPage() {
               Client reviews
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              5.0 stars across 50 reviews on{" "}
+              4.9 stars across 51 reviews (December 2026) on{" "}
               <a
                 href="https://www.realtor.com/realestateagents/63340593275bf055fedf5ff1"
                 target="_blank"

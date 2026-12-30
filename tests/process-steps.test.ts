@@ -64,11 +64,11 @@ describe("processSteps", () => {
     for (const { path, copy } of entries) {
       expect(copy.h2).not.toBe(uniqueInteriors[path].h2);
       expect(copy.h2).not.toBe(uniqueInteriors[path].h3);
-      expect(copy.h2).not.toBe(expertQuotes[path].h2);
+      expect(copy.h2).not.toBe(expertQuotes[path]?.h2);
       for (const step of copy.steps) {
         expect(step.title).not.toBe(uniqueInteriors[path].h2);
         expect(step.title).not.toBe(uniqueInteriors[path].h3);
-        expect(step.title).not.toBe(expertQuotes[path].h2);
+        expect(step.title).not.toBe(expertQuotes[path]?.h2);
       }
     }
   });

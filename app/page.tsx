@@ -111,10 +111,10 @@ export default async function Home() {
               </div>
               <div>
                 <dt className="text-xs uppercase tracking-luxe text-white/70">
-                  Realtor.com
+                  Realtor.com (51 reviews, Dec 2026)
                 </dt>
                 <dd className="font-serif text-3xl text-gold-300 tabular-nums">
-                  5.0★
+                  4.9★
                 </dd>
               </div>
             </dl>

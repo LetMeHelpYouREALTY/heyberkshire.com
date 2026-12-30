@@ -176,11 +176,6 @@ export const expertQuotes: Record<string, ExpertQuoteCopy> = {
     quote:
       "Ridges, Southern Highlands, and Lake Las Vegas windows are confirmed from the office. I do not send luxury addresses on unsecured threads. Call Dr. Jan for a private showing block.",
   },
-  "/sellers": {
-    h2: "Day-one pricing from comps, not from a portal estimate",
-    quote:
-      "We pull comps at the desk, then go on-site for photos. Overpricing from a Zestimate costs days on market. Call Dr. Jan with the APN. ",
-  },
   "/sellers/move-up": {
     h2: "Your current house and the next ZIP share one tour clock",
     quote:
